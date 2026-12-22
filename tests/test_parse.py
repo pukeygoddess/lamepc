@@ -278,5 +278,59 @@ class JsLogicTest(unittest.TestCase):
                                 [6, "記憶體 32G", 2]])
 
 
+def _snapshot(quote_date, items):
+    return {
+        "quote_date": quote_date,
+        "fetched_at": "2026-12-22T10:00:00+08:00",
+        "categories": [{
+            "id": 4, "name": "處理器 CPU",
+            "groups": [{"label": "g", "items": items}],
+        }],
+    }
+
+
+class DiffHistoryTest(unittest.TestCase):
+    def test_diff_added_removed_price_discount(self):
+        old = _snapshot("2026/12/21 19:34", [
+            {"name": "A", "price": 4500, "discount": 0},
+            {"name": "B", "price": 5600, "discount": 100},
+            {"name": "C", "price": 1000, "discount": 0},
+            {"name": "D", "price": 2000, "discount": 0},
+        ])
+        new = _snapshot("2026/12/22 19:34", [
+            {"name": "A", "price": 4200, "discount": 0},
+            {"name": "B", "price": 5600, "discount": 200},
+            {"name": "D", "price": 2000, "discount": 0},
+            {"name": "E", "price": 3000, "discount": 0},
+        ])
+        entry = fetch_parse.diff_snapshots(old, new)
+        self.assertEqual([i["name"] for i in entry["added"]], ["E"])
+        self.assertEqual([i["name"] for i in entry["removed"]], ["C"])
+        self.assertEqual(len(entry["price_changed"]), 1)
+        change = entry["price_changed"][0]
+        self.assertEqual((change["name"], change["old"], change["new"],
+                          change["diff"]), ("A", 4500, 4200, -300))
+        self.assertAlmostEqual(change["pct"], -6.67, places=2)
+        self.assertEqual([i["name"] for i in entry["discount_changed"]], ["B"])
+
+    def test_update_history_baseline_then_diff_and_noop(self):
+        old = _snapshot("2026/12/21 19:34",
+                        [{"name": "A", "price": 4500, "discount": 0}])
+        new = _snapshot("2026/12/22 19:34",
+                        [{"name": "A", "price": 4200, "discount": 0}])
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "history.json"
+            base = fetch_parse.update_history({}, old, path)
+            self.assertTrue(base["baseline"])
+            entry = fetch_parse.update_history(old, new, path)
+            self.assertEqual(len(entry["price_changed"]), 1)
+            # 同一份報價再跑一次不重複記錄
+            self.assertIsNone(fetch_parse.update_history(new, new, path))
+            entries = json.loads(path.read_text(encoding="utf-8"))["entries"]
+            self.assertEqual(len(entries), 2)
+            self.assertEqual(entries[0]["quote_date"], "2026/12/22 19:34")
+            self.assertTrue(entries[1]["baseline"])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -32,12 +32,12 @@ jobs:
 
       - name: 報價有變才 commit
         run: |
-          if git diff --quiet -- docs/data.json; then
+          if git diff --quiet -- docs/data.json docs/history.json; then
             echo "報價無變化，不 commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json
+          git add docs/data.json docs/history.json
           git commit -m "更新原價屋報價快照"
           git push

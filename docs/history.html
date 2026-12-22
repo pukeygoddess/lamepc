@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>lamepc — 報價異動追蹤（非官方）</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header>
+  <h1>lamepc 報價異動追蹤</h1>
+  <p class="sub">每次原價屋報價更新時，跟上一份快照比對的品項新增、刪除與價格異動。
+  非官方個人工具，價格僅供參考，以<a href="https://coolpc.com.tw/evaluate.php" target="_blank" rel="noopener">原價屋官方估價頁</a>為準。
+  <a href="./">← 回乾淨估價頁</a></p>
+  <p id="meta" class="meta">載入異動紀錄中…</p>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="搜尋品名或分類（空白=同時符合，|=擇一）" aria-label="搜尋異動品項">
+    <div class="chips" role="group" aria-label="異動類型">
+      <button type="button" class="chip active" data-type="all">全部</button>
+      <button type="button" class="chip" data-type="added">新增</button>
+      <button type="button" class="chip" data-type="removed">刪除</button>
+      <button type="button" class="chip" data-type="price_changed">價格異動</button>
+      <button type="button" class="chip" data-type="discount_changed">折抵異動</button>
+    </div>
+  </div>
+  <p id="status" class="status" role="status"></p>
+</header>
+
+<main>
+  <p id="error" class="error" hidden></p>
+  <p id="empty" class="empty" hidden>尚無異動紀錄。等下一次原價屋報價更新、每小時抓價比對出差異後，這裡就會出現。</p>
+  <div id="entries"></div>
+</main>
+
+<script src="history.js?v=4"></script>
+</body>
+</html>

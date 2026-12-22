@@ -469,6 +469,127 @@ def build_output(parsed: dict, fetched_at: datetime | None = None) -> dict:
     }
 
 
+def flatten_items(data: dict) -> dict:
+    """攤平快照成 {(分類id, 品名): 品項}；同分類同品名只留第一件。"""
+    flat = {}
+    for cat in data.get("categories") or []:
+        for group in cat.get("groups") or []:
+            for item in group.get("items") or []:
+                key = (cat["id"], item["name"])
+                if key not in flat:
+                    flat[key] = {
+                        "catId": cat["id"],
+                        "catName": cat["name"],
+                        "name": item["name"],
+                        "price": item["price"],
+                        "discount": item.get("discount") or 0,
+                    }
+    return flat
+
+
+def diff_snapshots(old: dict, new: dict) -> dict:
+    """比對前後兩份報價快照：新增、刪除、價格異動、折抵異動。"""
+    old_flat = flatten_items(old)
+    new_flat = flatten_items(new)
+    added = [new_flat[k] for k in new_flat if k not in old_flat]
+    removed = [old_flat[k] for k in old_flat if k not in new_flat]
+    price_changed = []
+    discount_changed = []
+    for key in new_flat:
+        if key not in old_flat:
+            continue
+        before, after = old_flat[key], new_flat[key]
+        if before["price"] != after["price"]:
+            diff = after["price"] - before["price"]
+            price_changed.append({
+                "catId": after["catId"],
+                "catName": after["catName"],
+                "name": after["name"],
+                "old": before["price"],
+                "new": after["price"],
+                "diff": diff,
+                "pct": round(diff / before["price"] * 100, 2)
+                if before["price"] else None,
+                "old_discount": before["discount"],
+                "new_discount": after["discount"],
+            })
+        elif before["discount"] != after["discount"]:
+            discount_changed.append({
+                "catId": after["catId"],
+                "catName": after["catName"],
+                "name": after["name"],
+                "price": after["price"],
+                "old_discount": before["discount"],
+                "new_discount": after["discount"],
+            })
+    added.sort(key=lambda x: (x["catId"], x["name"]))
+    removed.sort(key=lambda x: (x["catId"], x["name"]))
+    price_changed.sort(key=lambda x: -abs(x["pct"] or 0))
+    discount_changed.sort(key=lambda x: (x["catId"], x["name"]))
+    return {
+        "quote_date": new.get("quote_date") or "",
+        "prev_quote_date": old.get("quote_date") or "",
+        "fetched_at": new.get("fetched_at") or "",
+        "total_items": len(new_flat),
+        "prev_total_items": len(old_flat),
+        "added": added,
+        "removed": removed,
+        "price_changed": price_changed,
+        "discount_changed": discount_changed,
+    }
+
+
+def baseline_entry(data: dict) -> dict:
+    """追蹤起點：只有總數、沒有異動的基準快照紀錄。"""
+    return {
+        "quote_date": data.get("quote_date") or "",
+        "prev_quote_date": "",
+        "fetched_at": data.get("fetched_at") or "",
+        "total_items": len(flatten_items(data)),
+        "prev_total_items": 0,
+        "baseline": True,
+        "added": [],
+        "removed": [],
+        "price_changed": [],
+        "discount_changed": [],
+    }
+
+
+def update_history(old: dict, new: dict, history_path: Path,
+                   keep: int = 30) -> dict | None:
+    """報價日期有變才把異動 append 進 history.json（最新在最前）。
+
+    回傳新增的 entry；沒變或無舊快照可比時回傳 None（必要時先種基準）。
+    """
+    entries = []
+    if history_path.exists():
+        try:
+            entries = json.loads(
+                history_path.read_text(encoding="utf-8")).get("entries") or []
+        except (ValueError, OSError):
+            entries = []
+    old_has = bool(old and old.get("categories"))
+    entry = None
+    if old_has and old.get("quote_date") != new.get("quote_date"):
+        if not entries:
+            entries = [baseline_entry(old)]
+        entry = diff_snapshots(old, new)
+        entries = [entry] + entries
+    elif not entries:
+        entries = [baseline_entry(new)]
+        entry = entries[0]
+    else:
+        return None
+    entries = entries[:keep]
+    history_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = history_path.with_suffix(history_path.suffix + ".tmp")
+    tmp_path.write_text(
+        json.dumps({"entries": entries}, ensure_ascii=False, indent=1) + "\n",
+        encoding="utf-8")
+    os.replace(tmp_path, history_path)
+    return entry
+
+
 def write_output(output: dict, out_path: Path, force: bool = False) -> bool:
     """原子寫入。內容（quote_date + categories）沒變且非 force 時不重寫。
 
@@ -522,7 +643,19 @@ def main(argv=None) -> int:
         return 1
 
     output = build_output(parsed)
-    written = write_output(output, Path(args.out), force=args.force)
+    out_path = Path(args.out)
+    old = {}
+    if out_path.exists():
+        try:
+            old = json.loads(out_path.read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            old = {}
+    written = write_output(output, out_path, force=args.force)
+    entry = update_history(old, output, out_path.parent / "history.json")
+    if entry and not entry.get("baseline"):
+        print("異動追蹤: 新增 %d、刪除 %d、價格異動 %d、折抵異動 %d"
+              % (len(entry["added"]), len(entry["removed"]),
+                 len(entry["price_changed"]), len(entry["discount_changed"])))
     diag = parsed["diagnostics"]
     print("報價日期: %s" % (parsed["quote_date"] or "(無)"))
     print("分類 %d、商品 %d、略過 $1 說明列 %d"

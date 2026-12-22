@@ -119,3 +119,29 @@ footer#totals {
   .item-select { max-width: 420px; }
   .total-main { font-size: 0.98rem; gap: 4px 16px; }
 }
+
+/* 報價異動追蹤頁 */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border-radius: 999px !important; padding: 6px 14px !important; }
+.chip.active { background: #2456a6; color: #fff; border-color: #2456a6; }
+.hist-entry {
+  background: #fff; border: 1px solid #ddd; border-radius: 8px;
+  margin: 12px 0; padding: 4px 14px;
+}
+.hist-entry summary {
+  cursor: pointer; font-weight: 600; padding: 10px 0; font-size: 1rem;
+}
+.hist-body { padding-bottom: 12px; }
+.hist-section h3 { margin: 16px 0 6px; font-size: 0.98rem; }
+.hist-badge {
+  font-size: 0.8rem; border-radius: 999px; padding: 2px 10px; color: #fff;
+}
+.hist-badge.added { background: #1e7d32; }
+.hist-badge.removed { background: #757575; }
+.hist-badge.changed { background: #b3261e; }
+.hist-badge.discount { background: #2456a6; }
+.hist-table .cat-name { width: 170px; font-weight: 500; white-space: normal; }
+.hist-price { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.hist-price.up { color: #b3261e; font-weight: 600; }
+.hist-price.down { color: #1e7d32; font-weight: 600; }
+.removed-name { color: #888; text-decoration: line-through; }
