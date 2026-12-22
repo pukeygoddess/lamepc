@@ -15,7 +15,10 @@
   <p id="meta" class="meta">載入報價資料中…</p>
   <p id="stale" class="stale" hidden></p>
   <div class="toolbar">
-    <input id="search" type="search" placeholder="搜尋品名（空白=同時符合，|=擇一，例：RTX5060 16G|5070）" aria-label="搜尋品名">
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="搜尋品名，點下方結果直接選入（空白=同時符合，|=擇一）" aria-label="搜尋品名" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="search-popup">
+      <div id="search-popup" class="search-popup" role="listbox" hidden></div>
+    </div>
     <label class="toggle"><input id="only-selected" type="checkbox"> 只顯示已選</label>
     <button id="clear-all" type="button">全部清空</button>
     <button id="copy-link" type="button">複製分享連結</button>

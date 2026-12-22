@@ -48,6 +48,56 @@ function matchesSearch(text, groups) {
   });
 }
 
+/* 全站搜尋結果（給搜尋 popup 用）：跨分類找符合品項，
+   品名全符合排最前、部分符合其次、只符合分類/群組名最後；
+   同分類同品名（特價區與品牌群組重複）只留一件。
+   回傳 {total, results:[{catId, catName, group, item}]}，results 上限 limit。 */
+function searchResults(data, query, limit) {
+  var groups = parseSearch(query);
+  if (!data || !groups.length) return { total: 0, results: [] };
+  var terms = [];
+  groups.forEach(function (g) { terms = terms.concat(g); });
+  var seen = {};
+  var scored = [];
+  data.categories.forEach(function (cat) {
+    cat.groups.forEach(function (group) {
+      group.items.forEach(function (item) {
+        if (!matchesSearch(cat.name + " " + group.label + " " + item.name, groups)) return;
+        var key = cat.id + "\n" + item.name;
+        if (seen[key]) return;
+        seen[key] = true;
+        var nameLower = item.name.toLowerCase();
+        var inName = terms.filter(function (t) {
+          return nameLower.indexOf(t) !== -1;
+        }).length;
+        var catLower = cat.name.toLowerCase();
+        var inCat = terms.every(function (t) {
+          return catLower.indexOf(t) !== -1;
+        });
+        /* 搜分類名（如 cpu）先給該分類；品名全符合其次。
+           整機/筆電/套裝（分類 1-3）排在零件分類之後，
+           免得搜型號先跳出一堆整機；同分時品名短的較像本體。 */
+        var score = inCat ? -1 : (inName === terms.length ? 0 : (inName > 0 ? 1 : 2));
+        scored.push({
+          score: score, whole: cat.id <= 3 ? 1 : 0,
+          nameLen: item.name.length, catId: cat.id, catName: cat.name,
+          group: group.label || "", item: item
+        });
+      });
+    });
+  });
+  scored.sort(function (a, b) {
+    return a.score - b.score || a.whole - b.whole ||
+      a.nameLen - b.nameLen || a.catId - b.catId;
+  });
+  return {
+    total: scored.length,
+    results: scored.slice(0, limit || 60).map(function (r) {
+      return { catId: r.catId, catName: r.catName, group: r.group, item: r.item };
+    })
+  };
+}
+
 /* 分享連結：[[分類id, 品名, 數量], ...] → base64url(UTF-8 JSON) */
 function encodeShare(rows) {
   var bytes = new TextEncoder().encode(JSON.stringify(rows));
@@ -72,6 +122,7 @@ if (typeof module !== "undefined" && module.exports) {
     computeTotals: computeTotals,
     parseSearch: parseSearch,
     matchesSearch: matchesSearch,
+    searchResults: searchResults,
     encodeShare: encodeShare,
     decodeShare: decodeShare
   };
@@ -86,7 +137,7 @@ if (typeof document !== "undefined") {
     /* selections: Map catId -> {name, qty, item} */
     var selections = new Map();
     var els = {};
-    ["meta", "stale", "search", "only-selected", "clear-all", "copy-link",
+    ["meta", "stale", "search", "search-popup", "only-selected", "clear-all", "copy-link",
      "bring-to-coolpc", "status", "error", "empty", "quote-table", "rows",
      "totals", "total-tax", "total-save", "total-final", "total-watt",
      "installments"].forEach(function (id) {
@@ -179,6 +230,7 @@ if (typeof document !== "undefined") {
         var selected = selections.get(cat.id);
         if (onlySelected && !selected) return;
         var tr = document.createElement("tr");
+        tr.id = "row-cat-" + cat.id;
 
         var tdCat = document.createElement("td");
         tdCat.className = "cat-name";
@@ -299,7 +351,133 @@ if (typeof document !== "undefined") {
       }
     }
 
-    els["search"].addEventListener("input", render);
+    /* ---- 搜尋 popup：打字即列出符合品項，點了直接選入該分類 ---- */
+    var popupResults = [];
+    var popupActive = -1;
+
+    function closePopup() {
+      els["search-popup"].hidden = true;
+      els["search"].setAttribute("aria-expanded", "false");
+      popupResults = [];
+      popupActive = -1;
+    }
+
+    function setPopupActive(index) {
+      var items = els["search-popup"].querySelectorAll(".popup-item");
+      if (!items.length) return;
+      popupActive = (index + items.length) % items.length;
+      items.forEach(function (el, i) {
+        el.classList.toggle("active", i === popupActive);
+        if (i === popupActive) el.scrollIntoView({ block: "nearest" });
+      });
+    }
+
+    function pickResult(result) {
+      var cat = data.categories.find(function (c) { return c.id === result.catId; });
+      if (!cat) return;
+      var prev = selections.get(cat.id);
+      selections.set(cat.id, {
+        name: result.item.name,
+        qty: prev ? prev.qty : 1,
+        item: result.item
+      });
+      closePopup();
+      els["search"].value = "";
+      render();
+      setStatus("已選入 " + cat.id + ". " + cat.name + "：" +
+        result.item.name + "，$" + fmt(result.item.price) +
+        (prev && prev.name !== result.item.name ? "（取代原本選的品項）" : ""));
+      var row = document.getElementById("row-cat-" + cat.id);
+      if (row) {
+        row.scrollIntoView({ behavior: "smooth", block: "center" });
+        row.classList.add("flash");
+        setTimeout(function () { row.classList.remove("flash"); }, 1600);
+      }
+    }
+
+    function updatePopup() {
+      var query = els["search"].value.trim();
+      if (!data || !query) { closePopup(); return; }
+      var found = searchResults(data, query, 60);
+      popupResults = found.results;
+      popupActive = -1;
+      var popup = els["search-popup"];
+      popup.textContent = "";
+      var head = document.createElement("div");
+      head.className = "popup-head";
+      head.textContent = found.total
+        ? "符合 " + fmt(found.total) + " 件" +
+          (found.total > found.results.length
+            ? "，先顯示前 " + found.results.length + " 件，可再加關鍵字縮小範圍"
+            : "") + "。點品項直接選入，↑↓ + Enter 也可。"
+        : "";
+      if (found.total) popup.appendChild(head);
+      if (!found.results.length) {
+        var empty = document.createElement("div");
+        empty.className = "popup-empty";
+        empty.textContent = "沒有符合「" + query + "」的品項。";
+        popup.appendChild(empty);
+      }
+      var lastCat = null;
+      found.results.forEach(function (result, index) {
+        if (result.catId !== lastCat) {
+          lastCat = result.catId;
+          var catHead = document.createElement("div");
+          catHead.className = "popup-cat";
+          catHead.textContent = result.catId + ". " + result.catName +
+            (result.group ? " — " + result.group : "");
+          popup.appendChild(catHead);
+        }
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "popup-item";
+        btn.setAttribute("role", "option");
+        var name = document.createElement("span");
+        name.className = "p-name";
+        name.textContent = result.item.name;
+        if (result.item.flags && result.item.flags.length) {
+          var flags = document.createElement("span");
+          flags.className = "p-flags";
+          flags.textContent = " 【" + result.item.flags.join(" ") + "】";
+          name.appendChild(flags);
+        }
+        var price = document.createElement("span");
+        price.className = "p-price";
+        price.textContent = "$" + fmt(result.item.price) +
+          (result.item.list_price ? "（原 $" + fmt(result.item.list_price) + "）" : "");
+        btn.appendChild(name);
+        btn.appendChild(price);
+        btn.addEventListener("mousedown", function (ev) {
+          ev.preventDefault(); /* 避免搜尋框先 blur 把 popup 關掉 */
+          pickResult(result);
+        });
+        btn.addEventListener("mouseenter", function () { setPopupActive(index); });
+        popup.appendChild(btn);
+      });
+      popup.hidden = false;
+      els["search"].setAttribute("aria-expanded", "true");
+    }
+
+    els["search"].addEventListener("input", function () {
+      render();       /* 表格下拉同步過濾，方便對照 */
+      updatePopup();  /* 同時跳出結果清單可直接點選 */
+    });
+    els["search"].addEventListener("focus", updatePopup);
+    els["search"].addEventListener("keydown", function (ev) {
+      if (els["search-popup"].hidden) return;
+      if (ev.key === "ArrowDown") {
+        ev.preventDefault(); setPopupActive(popupActive + 1);
+      } else if (ev.key === "ArrowUp") {
+        ev.preventDefault(); setPopupActive(popupActive - 1);
+      } else if (ev.key === "Enter" && popupActive >= 0 && popupResults[popupActive]) {
+        ev.preventDefault(); pickResult(popupResults[popupActive]);
+      } else if (ev.key === "Escape") {
+        closePopup();
+      }
+    });
+    document.addEventListener("mousedown", function (ev) {
+      if (!ev.target.closest || !ev.target.closest(".search-wrap")) closePopup();
+    });
     els["only-selected"].addEventListener("change", render);
     els["clear-all"].addEventListener("click", function () {
       selections.clear();
