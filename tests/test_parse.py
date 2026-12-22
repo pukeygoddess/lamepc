@@ -380,5 +380,40 @@ class DiffHistoryTest(unittest.TestCase):
             self.assertTrue(entries[1]["baseline"])
 
 
+spec_notify = importlib.util.spec_from_file_location(
+    "notify_telegram", ROOT / "scripts" / "notify_telegram.py")
+notify_telegram = importlib.util.module_from_spec(spec_notify)
+spec_notify.loader.exec_module(notify_telegram)
+
+
+class NotifyTelegramTest(unittest.TestCase):
+    def test_build_message_summary(self):
+        entry = {
+            "quote_date": "2026/12/22 12:04",
+            "prev_quote_date": "2026/12/22 10:45",
+            "added": [{"name": "新品", "price": 1000}],
+            "removed": [],
+            "price_changed": [
+                {"name": "｛Seagate Expansion 24TB｝", "old": 27490,
+                 "new": 20479, "diff": -7011, "pct": -25.5},
+                {"name": "漲價品", "old": 1000, "new": 1100,
+                 "diff": 100, "pct": 10.0},
+            ],
+            "discount_changed": [],
+            "renamed": [{"name": "改名品", "price": 500}],
+        }
+        message = notify_telegram.build_message(entry)
+        self.assertIn("新增 1・刪除 0・價格異動 2・折抵異動 0・改名 1", message)
+        self.assertIn("$27,490→$20,479（-25.5%）", message)
+        self.assertIn("▲ 漲價重點", message)
+        self.assertIn("history.html", message)
+
+    def test_build_message_none_for_baseline_or_empty(self):
+        self.assertIsNone(notify_telegram.build_message({"baseline": True}))
+        self.assertIsNone(notify_telegram.build_message({
+            "added": [], "removed": [], "price_changed": [],
+            "discount_changed": [], "renamed": []}))
+
+
 if __name__ == "__main__":
     unittest.main()

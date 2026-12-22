@@ -764,7 +764,13 @@ def main(argv=None) -> int:
         except (ValueError, OSError):
             old = {}
     written = write_output(output, out_path, force=args.force)
+    diff_path = out_path.parent.parent / ".last_diff.json"
+    diff_path.unlink(missing_ok=True)
     entry = update_history(old, output, out_path.parent / "history.json")
+    if entry and not entry.get("baseline"):
+        # 給 notify_telegram.py 判斷「這次 run 有新異動」用，不進版控
+        diff_path.write_text(
+            json.dumps(entry, ensure_ascii=False), encoding="utf-8")
     if entry and not entry.get("baseline"):
         print("異動追蹤: 新增 %d、刪除 %d、價格異動 %d、折抵異動 %d、改名 %d"
               % (len(entry["added"]), len(entry["removed"]),

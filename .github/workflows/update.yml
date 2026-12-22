@@ -30,6 +30,15 @@ jobs:
       - name: 抓取並解析原價屋報價
         run: python3 scripts/fetch_parse.py
 
+      # 有新異動才推送 Telegram 總結；未設定 secrets 時自動略過，
+      # 推送失敗不擋後面的 commit。
+      - name: 推送異動總結到 Telegram
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 scripts/notify_telegram.py
+
       - name: 報價有變才 commit
         run: |
           if git diff --quiet -- docs/data.json docs/history.json; then
