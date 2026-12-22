@@ -1,6 +1,178 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/22 10:45",
+   "prev_quote_date": "2026/12/21 19:34",
+   "fetched_at": "2026-12-22T11:07:45+08:00",
+   "total_items": 6425,
+   "prev_total_items": 6426,
+   "added": [
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
+     "price": 27490,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
+     "price": 6088,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
+     "price": 6088,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
+     "price": 6088,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9070XT 16G-E OC UV 紅魔[遺物典藏版]｝3060MHz/36cm/三風扇/註五年/MIT台灣製",
+     "price": 38990,
+     "discount": 190
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉",
+     "price": 6588,
+     "discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新",
+     "price": 4099,
+     "discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新▼下殺到 12/24 23:59",
+     "price": 6999,
+     "discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)▼下殺到 12/31 23:59",
+     "price": 11999,
+     "discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)▼下殺到 12/31 23:59",
+     "price": 22999,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/21 23:59",
+     "price": 20479,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
+     "price": 4889,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
+     "price": 4889,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
+     "price": 4889,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉▼下殺到 12/21 23:59",
+     "price": 5988,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛酷碼 MasterCase MC500｝顯卡長41/CPU高19/玻璃透側/沖孔面板/E-ATX",
+     "price": 2990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛Antec NE750GM(750W)｝雙8/金牌/全模/全日系/智慧溫控風扇/10年保",
+     "price": 2290,
+     "discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新▼下殺到 12/21 23:59",
+     "price": 3999,
+     "discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新",
+     "price": 7999,
+     "discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)",
+     "price": 12349,
+     "discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)",
+     "price": 23999,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ RD240Q｝〈1H1P1C/IPS/含喇叭〉光智慧2.0.可升降旋轉",
+     "old": 8988,
+     "new": 9688,
+     "diff": 700,
+     "pct": 7.79,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": []
+  },
+  {
    "quote_date": "2026/12/21 19:34",
    "prev_quote_date": "",
    "fetched_at": "2026-12-22T10:07:06+08:00",

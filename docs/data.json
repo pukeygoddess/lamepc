@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/21 19:34",
- "fetched_at": "2026-12-22T10:07:06+08:00",
+ "quote_date": "2026/12/22 10:45",
+ "fetched_at": "2026-12-22T11:07:45+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -15032,37 +15032,28 @@
        "flags": []
       },
       {
-       "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
-       "price": 4889,
-       "list_price": 6088,
+       "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
+       "price": 6088,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
-       "price": 4889,
-       "list_price": 6088,
+       "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
+       "price": 6088,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
-       "price": 4889,
-       "list_price": 6088,
+       "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
+       "price": 6088,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Seagate One Touch 5T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
@@ -15161,15 +15152,12 @@
        "flags": []
       },
       {
-       "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/21 23:59",
-       "price": 20479,
-       "list_price": 27490,
+       "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
+       "price": 27490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       }
      ]
     }
@@ -20910,6 +20898,16 @@
        "flags": [
         "任搭折190"
        ]
+      },
+      {
+       "name": "｛撼訊 RX9070XT 16G-E OC UV 紅魔[遺物典藏版]｝3060MHz/36cm/三風扇/註五年/MIT台灣製",
+       "price": 38990,
+       "list_price": null,
+       "discount": 190,
+       "watt": 304,
+       "flags": [
+        "任搭折190"
+       ]
       }
      ]
     },
@@ -21933,7 +21931,7 @@
      "items": [
       {
        "name": "｛BenQ RD240Q｝〈1H1P1C/IPS/含喇叭〉光智慧2.0.可升降旋轉",
-       "price": 8988,
+       "price": 9688,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -25836,15 +25834,13 @@
      "label": "34吋(3440*1440)(21:9)〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉▼下殺到 12/21 23:59",
-       "price": 5988,
-       "list_price": 6588,
+       "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉",
+       "price": 6588,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
@@ -32096,14 +32092,6 @@
        "flags": []
       },
       {
-       "name": "｛酷碼 MasterCase MC500｝顯卡長41/CPU高19/玻璃透側/沖孔面板/E-ATX",
-       "price": 2990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛酷碼 MasterFrame 360 舞台(封閉式前玻璃)｝顯卡長43/U高14.5/PCIe5延長線/背插/ATX",
        "price": 6490,
        "list_price": null,
@@ -36341,14 +36329,6 @@
       {
        "name": "｛Antec GSK 1000W｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/溫控風扇/壓紋線/10年保",
        "price": 3790,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Antec NE750GM(750W)｝雙8/金牌/全模/全日系/智慧溫控風扇/10年保",
-       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -52003,15 +51983,12 @@
        "flags": []
       },
       {
-       "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新▼下殺到 12/21 23:59",
-       "price": 3999,
-       "list_price": 4099,
+       "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新",
+       "price": 4099,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛華碩 RT-BE82U｝BE6500/Wi-Fi 7/雙頻/4*2.5Gb/三年換新-[內洽驚喜價]",
@@ -52022,12 +51999,15 @@
        "flags": []
       },
       {
-       "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新",
-       "price": 7999,
-       "list_price": null,
+       "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新▼下殺到 12/24 23:59",
+       "price": 6999,
+       "list_price": 7999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華碩 RT-BE88U｝BE7200/Wi-Fi 7/雙頻/4*2.5Gb/4*1Gb/1*10Gb RJ45&SFP+",
@@ -53368,20 +53348,26 @@
        ]
       },
       {
-       "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)",
-       "price": 12349,
-       "list_price": null,
+       "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)▼下殺到 12/31 23:59",
+       "price": 11999,
+       "list_price": 12349,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)",
-       "price": 23999,
-       "list_price": null,
+       "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)▼下殺到 12/31 23:59",
+       "price": 22999,
+       "list_price": 23999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華芸 AS-HK1 M.2 散熱片｝三片組/1組可覆蓋二個 M.2/適用機型: FS67、AS-T10G3",
@@ -60875,7 +60861,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6544,
+  "item_count": 6543,
   "skipped_le1_total": 13,
   "arrays_found": {
    "c": [
@@ -61011,7 +60997,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1797852872,
+  "ftime": 1797907539,
   "categories": [
    {
     "id": 1,
@@ -61126,11 +61112,11 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 199,
+    "declared": 200,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 199,
-    "expected": 199,
+    "parsed": 200,
+    "expected": 200,
     "count_match": true
    },
    {
@@ -61146,21 +61132,21 @@
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 723,
+    "declared": 722,
     "skipped_le1": 0,
     "disabled": 21,
-    "parsed": 723,
-    "expected": 723,
+    "parsed": 722,
+    "expected": 722,
     "count_match": true
    },
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 355,
+    "declared": 354,
     "skipped_le1": 0,
     "disabled": 32,
-    "parsed": 355,
-    "expected": 355,
+    "parsed": 354,
+    "expected": 354,
     "count_match": true
    },
    {
