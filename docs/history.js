@@ -39,13 +39,15 @@ if (typeof document !== "undefined") {
       { key: "added", label: "新增品項", cls: "added" },
       { key: "removed", label: "刪除品項", cls: "removed" },
       { key: "price_changed", label: "價格異動", cls: "changed" },
-      { key: "discount_changed", label: "折抵異動（任搭/酷幣）", cls: "discount" }
+      { key: "discount_changed", label: "折抵異動（任搭/酷幣）", cls: "discount" },
+      { key: "renamed", label: "改名（同品項、同價）", cls: "renamed" }
     ];
     var ROW_CAP = 500;
 
     function priceCell(section, item) {
       if (section.key === "added") return "$" + fmt(item.price);
       if (section.key === "removed") return "原 $" + fmt(item.price);
+      if (section.key === "renamed") return "$" + fmt(item.price);
       if (section.key === "discount_changed") {
         return "$" + fmt(item.price) + "，折抵 " +
           fmt(item.old_discount) + " → " + fmt(item.new_discount);
@@ -92,7 +94,17 @@ if (typeof document !== "undefined") {
         tdCat.className = "cat-name";
         tdCat.textContent = item.catId + ". " + item.catName;
         var tdName = document.createElement("td");
-        tdName.textContent = item.name;
+        if (item.old_name && item.old_name !== item.name) {
+          var oldName = document.createElement("div");
+          oldName.className = "old-name";
+          oldName.textContent = item.old_name;
+          tdName.appendChild(oldName);
+          var newName = document.createElement("div");
+          newName.textContent = "→ " + item.name;
+          tdName.appendChild(newName);
+        } else {
+          tdName.textContent = item.name;
+        }
         if (section.key === "removed") tdName.className = "removed-name";
         var tdPrice = document.createElement("td");
         tdPrice.className = "num hist-price";
@@ -142,6 +154,7 @@ if (typeof document !== "undefined") {
             "・刪除 " + fmt(entry.removed.length) +
             "・價格異動 " + fmt(entry.price_changed.length) +
             "・折抵異動 " + fmt(entry.discount_changed.length) +
+            "・改名 " + fmt((entry.renamed || []).length) +
             "　共 " + fmt(entry.total_items) + " 件";
         }
         details.appendChild(summary);

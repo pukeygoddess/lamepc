@@ -145,3 +145,6 @@ footer#totals {
 .hist-price.up { color: #b3261e; font-weight: 600; }
 .hist-price.down { color: #1e7d32; font-weight: 600; }
 .removed-name { color: #888; text-decoration: line-through; }
+
+.hist-badge.renamed { background: #6a5acd; }
+.old-name { color: #888; text-decoration: line-through; font-size: 0.88em; }

@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import codecs
+import difflib
 import gzip
 import html as html_lib
 import json
@@ -487,6 +488,84 @@ def flatten_items(data: dict) -> dict:
     return flat
 
 
+_PROMO_TAIL = re.compile(r"[▼▲].*$")
+_PROMO_WORDS = re.compile(
+    r"(下殺到|下殺|限時特價|特價到|促銷到|加送|贈送|現省\$?\d+|原價\$?\d+).*$")
+_COND_PREFIX = re.compile(
+    r"^(限搭機|限組裝|組裝價|裝機價|搭板專案|【主機搭購】|【搭購】)+")
+
+
+def normalize_name(name: str) -> str:
+    """比對用正規化：拿掉促銷尾巴（▼下殺到 12/24…）與條件前綴（限搭機…），
+    統一全半形與空白。原價屋常只改這類內文就變成「新品項」，
+    正規化後相同/高度相似的，視為同一品項改名。"""
+    text = name.strip()
+    text = _COND_PREFIX.sub("", text)
+    text = _PROMO_TAIL.sub("", text)
+    text = _PROMO_WORDS.sub("", text)
+    text = text.translate(str.maketrans(
+        "０１２３４５６７８９ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ"
+        "ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ／（）",
+        "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+        "abcdefghijklmnopqrstuvwxyz/()"))
+    return re.sub(r"\s+", "", text).lower()
+
+
+def _brace_title(name: str) -> str:
+    match = re.search(r"｛([^｝]*)｝", name)
+    return normalize_name(match.group(1)) if match else ""
+
+
+def _numeric_tokens(text: str) -> list:
+    return re.findall(r"\d+(?:\.\d+)?[a-z%]*", text)
+
+
+def pair_renamed(added: list, removed: list):
+    """把新增/刪除清單裡「其實是同一品項改名」的配成對。
+
+    判定（同分類才配）：正規化後相同，或｛｝內品名相同且整體相似度夠高，
+    或相似度極高；數字規格（容量/瓦數/型號數字）不同一律不配，
+    避免把 650W/750W、不同顏色版本誤判成同一件。
+    回傳 (pairs, remaining_added, remaining_removed)，
+    pairs 是 [(removed_item, added_item), ...]。
+    """
+    candidates = []
+    for ri, old_item in enumerate(removed):
+        old_norm = normalize_name(old_item["name"])
+        old_brace = _brace_title(old_item["name"])
+        for ai, new_item in enumerate(added):
+            if old_item["catId"] != new_item["catId"]:
+                continue
+            new_norm = normalize_name(new_item["name"])
+            if _numeric_tokens(old_norm) != _numeric_tokens(new_norm):
+                continue
+            ratio = difflib.SequenceMatcher(None, old_norm, new_norm).ratio()
+            new_brace = _brace_title(new_item["name"])
+            same_brace = bool(old_brace) and old_brace == new_brace
+            if old_norm == new_norm:
+                score = 1.0
+            elif same_brace and ratio >= 0.72:
+                score = ratio
+            elif not old_brace and not new_brace and ratio >= 0.92:
+                score = ratio
+            elif ratio >= 0.97:
+                score = ratio
+            else:
+                continue
+            candidates.append((score, ri, ai))
+    candidates.sort(reverse=True)
+    used_r, used_a, pairs = set(), set(), []
+    for _score, ri, ai in candidates:
+        if ri in used_r or ai in used_a:
+            continue
+        used_r.add(ri)
+        used_a.add(ai)
+        pairs.append((removed[ri], added[ai]))
+    remaining_added = [a for i, a in enumerate(added) if i not in used_a]
+    remaining_removed = [r for i, r in enumerate(removed) if i not in used_r]
+    return pairs, remaining_added, remaining_removed
+
+
 def diff_snapshots(old: dict, new: dict) -> dict:
     """比對前後兩份報價快照：新增、刪除、價格異動、折抵異動。"""
     old_flat = flatten_items(old)
@@ -522,10 +601,42 @@ def diff_snapshots(old: dict, new: dict) -> dict:
                 "old_discount": before["discount"],
                 "new_discount": after["discount"],
             })
+    # 同一品項只改內文（加▼下殺到…、拿掉限搭機前綴等）會同時出現在
+    # 新增與刪除裡；配對成功就歸類成價格異動（有改價）或改名（同價），
+    # 不要誤報成下架 + 新品。
+    pairs, added, removed = pair_renamed(added, removed)
+    renamed = []
+    for before, after in pairs:
+        if before["price"] != after["price"]:
+            diff = after["price"] - before["price"]
+            price_changed.append({
+                "catId": after["catId"],
+                "catName": after["catName"],
+                "name": after["name"],
+                "old_name": before["name"],
+                "old": before["price"],
+                "new": after["price"],
+                "diff": diff,
+                "pct": round(diff / before["price"] * 100, 2)
+                if before["price"] else None,
+                "old_discount": before["discount"],
+                "new_discount": after["discount"],
+            })
+        else:
+            renamed.append({
+                "catId": after["catId"],
+                "catName": after["catName"],
+                "name": after["name"],
+                "old_name": before["name"],
+                "price": after["price"],
+                "old_discount": before["discount"],
+                "new_discount": after["discount"],
+            })
     added.sort(key=lambda x: (x["catId"], x["name"]))
     removed.sort(key=lambda x: (x["catId"], x["name"]))
     price_changed.sort(key=lambda x: -abs(x["pct"] or 0))
     discount_changed.sort(key=lambda x: (x["catId"], x["name"]))
+    renamed.sort(key=lambda x: (x["catId"], x["name"]))
     return {
         "quote_date": new.get("quote_date") or "",
         "prev_quote_date": old.get("quote_date") or "",
@@ -536,6 +647,7 @@ def diff_snapshots(old: dict, new: dict) -> dict:
         "removed": removed,
         "price_changed": price_changed,
         "discount_changed": discount_changed,
+        "renamed": renamed,
     }
 
 
@@ -552,6 +664,7 @@ def baseline_entry(data: dict) -> dict:
         "removed": [],
         "price_changed": [],
         "discount_changed": [],
+        "renamed": [],
     }
 
 
@@ -653,9 +766,10 @@ def main(argv=None) -> int:
     written = write_output(output, out_path, force=args.force)
     entry = update_history(old, output, out_path.parent / "history.json")
     if entry and not entry.get("baseline"):
-        print("異動追蹤: 新增 %d、刪除 %d、價格異動 %d、折抵異動 %d"
+        print("異動追蹤: 新增 %d、刪除 %d、價格異動 %d、折抵異動 %d、改名 %d"
               % (len(entry["added"]), len(entry["removed"]),
-                 len(entry["price_changed"]), len(entry["discount_changed"])))
+                 len(entry["price_changed"]), len(entry["discount_changed"]),
+                 len(entry.get("renamed") or [])))
     diag = parsed["diagnostics"]
     print("報價日期: %s" % (parsed["quote_date"] or "(無)"))
     print("分類 %d、商品 %d、略過 $1 說明列 %d"

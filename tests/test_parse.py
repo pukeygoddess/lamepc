@@ -313,6 +313,54 @@ class DiffHistoryTest(unittest.TestCase):
         self.assertAlmostEqual(change["pct"], -6.67, places=2)
         self.assertEqual([i["name"] for i in entry["discount_changed"]], ["B"])
 
+    def test_renamed_promo_suffix_is_price_change(self):
+        # 原價屋常只在品名尾巴加「▼下殺到…」並降價，要判成同一品項改價
+        old = _snapshot("2026/12/22 10:45", [
+            {"name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
+             "price": 27490, "discount": 0}])
+        new = _snapshot("2026/12/22 12:04", [
+            {"name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保"
+                     "▼下殺到 12/24 23:59",
+             "price": 20479, "discount": 0}])
+        entry = fetch_parse.diff_snapshots(old, new)
+        self.assertEqual(entry["added"], [])
+        self.assertEqual(entry["removed"], [])
+        self.assertEqual(len(entry["price_changed"]), 1)
+        change = entry["price_changed"][0]
+        self.assertEqual((change["old"], change["new"]), (27490, 20479))
+        self.assertIn("下殺到", change["name"])
+        self.assertNotIn("下殺到", change["old_name"])
+
+    def test_renamed_condition_prefix_same_price(self):
+        old = _snapshot("a", [
+            {"name": "限搭機｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm",
+             "price": 63990, "discount": 0}])
+        new = _snapshot("b", [
+            {"name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm",
+             "price": 63990, "discount": 0}])
+        entry = fetch_parse.diff_snapshots(old, new)
+        self.assertEqual(entry["added"], [])
+        self.assertEqual(entry["removed"], [])
+        self.assertEqual(len(entry["renamed"]), 1)
+
+    def test_no_pairing_across_capacity_or_color(self):
+        # 數字規格不同（650W vs 750W）不配對；顏色版本不同也不配對
+        old = _snapshot("a", [
+            {"name": "｛海韻 CORE GX-650 ATX3(650W) 白色版｝金牌/全模組",
+             "price": 3090, "discount": 0},
+            {"name": "｛Seagate One Touch 4T冰川藍｝Type-A / 3年保",
+             "price": 6088, "discount": 0}])
+        new = _snapshot("b", [
+            {"name": "｛海韻 CORE GX-750 ATX3(750W) 白色版｝金牌/全模組",
+             "price": 3390, "discount": 0},
+            {"name": "｛Seagate One Touch 4T太空灰｝Type-A / 3年保▼下殺到 12/24",
+             "price": 4889, "discount": 0}])
+        entry = fetch_parse.diff_snapshots(old, new)
+        self.assertEqual(len(entry["added"]), 2)
+        self.assertEqual(len(entry["removed"]), 2)
+        self.assertEqual(entry["price_changed"], [])
+        self.assertEqual(entry["renamed"], [])
+
     def test_update_history_baseline_then_diff_and_noop(self):
         old = _snapshot("2026/12/21 19:34",
                         [{"name": "A", "price": 4500, "discount": 0}])

@@ -8,94 +8,10 @@
    "prev_total_items": 6425,
    "added": [
     {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/24 23:59",
-     "price": 20479,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-     "price": 4889,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-     "price": 4889,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-     "price": 4889,
-     "discount": 0
-    },
-    {
      "catId": 10,
      "catName": "散熱器｜散熱墊｜散熱膏",
      "name": "｛振華 ST4 ARGB 黑 散熱器｝4導管/高15.3cm/黑化版/鋁製上蓋【WXZ】",
      "price": 590,
-     "discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭風扇*1",
-     "price": 2590,
-     "discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2590",
-     "price": 1490,
-     "discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2990",
-     "price": 1790,
-     "discount": 0
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
-     "price": 63990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
-     "price": 61990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
-     "price": 64990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
-     "price": 63990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
-     "price": 61990,
      "discount": 0
     },
     {
@@ -129,90 +45,6 @@
    ],
    "removed": [
     {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
-     "price": 27490,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
-     "price": 6088,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
-     "price": 6088,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
-     "price": 6088,
-     "discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭扇*1",
-     "price": 2990,
-     "discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2590",
-     "price": 1790,
-     "discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2990",
-     "price": 2190,
-     "discount": 0
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
-     "price": 63990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
-     "price": 61990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
-     "price": 64990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
-     "price": 63990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
-     "price": 61990,
-     "discount": 0
-    },
-    {
      "catId": 12,
      "catName": "顯示卡VGA",
      "name": "｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年",
@@ -243,6 +75,90 @@
    ],
    "price_changed": [
     {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/24 23:59",
+     "old_name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
+     "old": 27490,
+     "new": 20479,
+     "diff": -7011,
+     "pct": -25.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+     "old_name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
+     "old": 6088,
+     "new": 4889,
+     "diff": -1199,
+     "pct": -19.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+     "old_name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
+     "old": 6088,
+     "new": 4889,
+     "diff": -1199,
+     "pct": -19.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+     "old_name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
+     "old": 6088,
+     "new": 4889,
+     "diff": -1199,
+     "pct": -19.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2990",
+     "old_name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2990",
+     "old": 2190,
+     "new": 1790,
+     "diff": -400,
+     "pct": -18.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2590",
+     "old_name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2590",
+     "old": 1790,
+     "new": 1490,
+     "diff": -300,
+     "pct": -16.76,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭風扇*1",
+     "old_name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭扇*1",
+     "old": 2990,
+     "new": 2590,
+     "diff": -400,
+     "pct": -13.38,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
      "catId": 13,
      "catName": "螢幕｜投影機｜壁掛",
      "name": "｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
@@ -254,7 +170,54 @@
      "new_discount": 0
     }
    ],
-   "discount_changed": []
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
+     "old_name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
+     "price": 61990,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
+     "old_name": "限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
+     "price": 63990,
+     "old_discount": 190,
+     "new_discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
+     "old_name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
+     "price": 64990,
+     "old_discount": 190,
+     "new_discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
+     "old_name": "限搭機｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
+     "price": 61990,
+     "old_discount": 190,
+     "new_discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
+     "old_name": "限搭機｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
+     "price": 63990,
+     "old_discount": 190,
+     "new_discount": 190
+    }
+   ]
   },
   {
    "quote_date": "2026/12/22 10:45",
@@ -264,112 +227,14 @@
    "prev_total_items": 6426,
    "added": [
     {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
-     "price": 27490,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
-     "price": 6088,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
-     "price": 6088,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
-     "price": 6088,
-     "discount": 0
-    },
-    {
      "catId": 12,
      "catName": "顯示卡VGA",
      "name": "｛撼訊 RX9070XT 16G-E OC UV 紅魔[遺物典藏版]｝3060MHz/36cm/三風扇/註五年/MIT台灣製",
      "price": 38990,
      "discount": 190
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉",
-     "price": 6588,
-     "discount": 0
-    },
-    {
-     "catId": 19,
-     "catName": "IP分享器｜網卡｜網通設備",
-     "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新",
-     "price": 4099,
-     "discount": 0
-    },
-    {
-     "catId": 19,
-     "catName": "IP分享器｜網卡｜網通設備",
-     "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新▼下殺到 12/24 23:59",
-     "price": 6999,
-     "discount": 0
-    },
-    {
-     "catId": 20,
-     "catName": "網路NAS｜網路IPCAM",
-     "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)▼下殺到 12/31 23:59",
-     "price": 11999,
-     "discount": 0
-    },
-    {
-     "catId": 20,
-     "catName": "網路NAS｜網路IPCAM",
-     "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)▼下殺到 12/31 23:59",
-     "price": 22999,
-     "discount": 0
     }
    ],
    "removed": [
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/21 23:59",
-     "price": 20479,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
-     "price": 4889,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
-     "price": 4889,
-     "discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
-     "price": 4889,
-     "discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉▼下殺到 12/21 23:59",
-     "price": 5988,
-     "discount": 0
-    },
     {
      "catId": 14,
      "catName": "CASE 機殼(+電源)",
@@ -383,37 +248,81 @@
      "name": "｛Antec NE750GM(750W)｝雙8/金牌/全模/全日系/智慧溫控風扇/10年保",
      "price": 2290,
      "discount": 0
-    },
-    {
-     "catId": 19,
-     "catName": "IP分享器｜網卡｜網通設備",
-     "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新▼下殺到 12/21 23:59",
-     "price": 3999,
-     "discount": 0
-    },
-    {
-     "catId": 19,
-     "catName": "IP分享器｜網卡｜網通設備",
-     "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新",
-     "price": 7999,
-     "discount": 0
-    },
-    {
-     "catId": 20,
-     "catName": "網路NAS｜網路IPCAM",
-     "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)",
-     "price": 12349,
-     "discount": 0
-    },
-    {
-     "catId": 20,
-     "catName": "網路NAS｜網路IPCAM",
-     "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)",
-     "price": 23999,
-     "discount": 0
     }
    ],
    "price_changed": [
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
+     "old_name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/21 23:59",
+     "old": 20479,
+     "new": 27490,
+     "diff": 7011,
+     "pct": 34.24,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
+     "old_name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
+     "old": 4889,
+     "new": 6088,
+     "diff": 1199,
+     "pct": 24.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
+     "old_name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
+     "old": 4889,
+     "new": 6088,
+     "diff": 1199,
+     "pct": 24.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
+     "old_name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/21 23:59",
+     "old": 4889,
+     "new": 6088,
+     "diff": 1199,
+     "pct": 24.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新▼下殺到 12/24 23:59",
+     "old_name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新",
+     "old": 7999,
+     "new": 6999,
+     "diff": -1000,
+     "pct": -12.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉",
+     "old_name": "｛MSI PRO MP341CQW E12｝〈2H1P/VA曲面/1500R/120Hz/含喇叭/白色〉▼下殺到 12/21 23:59",
+     "old": 5988,
+     "new": 6588,
+     "diff": 600,
+     "pct": 10.02,
+     "old_discount": 0,
+     "new_discount": 0
+    },
     {
      "catId": 13,
      "catName": "螢幕｜投影機｜壁掛",
@@ -424,9 +333,46 @@
      "pct": 7.79,
      "old_discount": 0,
      "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)▼下殺到 12/31 23:59",
+     "old_name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)",
+     "old": 23999,
+     "new": 22999,
+     "diff": -1000,
+     "pct": -4.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)▼下殺到 12/31 23:59",
+     "old_name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)",
+     "old": 12349,
+     "new": 11999,
+     "diff": -350,
+     "pct": -2.83,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新",
+     "old_name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新▼下殺到 12/21 23:59",
+     "old": 3999,
+     "new": 4099,
+     "diff": 100,
+     "pct": 2.5,
+     "old_discount": 0,
+     "new_discount": 0
     }
    ],
-   "discount_changed": []
+   "discount_changed": [],
+   "renamed": []
   },
   {
    "quote_date": "2026/12/21 19:34",
@@ -438,7 +384,8 @@
    "added": [],
    "removed": [],
    "price_changed": [],
-   "discount_changed": []
+   "discount_changed": [],
+   "renamed": []
   }
  ]
 }
