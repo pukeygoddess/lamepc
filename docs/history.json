@@ -1,6 +1,180 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/22 16:31",
+   "prev_quote_date": "2026/12/22 14:39",
+   "fetched_at": "2026-12-22T17:06:26+08:00",
+   "total_items": 6427,
+   "prev_total_items": 6426,
+   "added": [
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "MSI 微星｛M480PRO 2TB｝/Gen4/讀7400/寫7000/3D TLC顆粒/DRAM快取【五年保】",
+     "price": 10890,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛Acer Nitro VG240Y P6｝〈1H1P/IPS/144Hz/含喇叭〉【優惠洽門市】",
+     "price": 2511,
+     "discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛Acer Nitro VG270K L1｝〈2H1P/IPS/含喇叭〉4K-72Hz/FHD-144Hz切換【9成新 拆封品】",
+     "price": 4588,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI 5 1M 607TW｝Core 3 100U / 8G / 512G / WIN11",
+     "price": 19900,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "MSI 微星｛M480PRO 4TB｝/Gen4/讀7400/寫7000/3D TLC顆粒/DRAM快取【五年保】",
+     "price": 23690,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI MAG 271KPD7｝〈2H1P1C/IPS/HDR400/HDMI 2.1〉5K-75Hz/2K-300Hz切換",
+     "old": 15900,
+     "new": 11111,
+     "diff": -4789,
+     "pct": -30.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "WD 8TB【藍標】(256M/5640轉/3年保)｛WD80EAAZ｝【少量到貨】",
+     "old": 12890,
+     "new": 9891,
+     "diff": -2999,
+     "pct": -23.27,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
+     "old": 6600,
+     "new": 7288,
+     "diff": 688,
+     "pct": 10.42,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "WD 18TB【金標】512MB/7200轉/5年保｛WD181KRYZ｝",
+     "old": 39890,
+     "new": 35991,
+     "diff": -3899,
+     "pct": -9.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "WD 26TB【金標】512MB/7200轉/5年保｛WD261KRYZ｝【少量到貨】",
+     "old": 39888,
+     "new": 35991,
+     "diff": -3897,
+     "pct": -9.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛Acer EK220Q J0｝〈1A1H/VA/120Hz〉▼下殺到 1/10 23:59",
+     "old_name": "｛Acer EK220Q J0｝〈1A1H/VA/120Hz〉",
+     "old": 1899,
+     "new": 1777,
+     "diff": -122,
+     "pct": -6.42,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛Acer Predator X32 X2｝〈2H1P/OLED/240Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉▼下殺到 1/10 23:59",
+     "old_name": "｛Acer Predator X32 X2｝〈2H1P/OLED/240Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉",
+     "old": 18888,
+     "new": 17688,
+     "diff": -1200,
+     "pct": -6.35,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
+     "old": 4070,
+     "new": 4288,
+     "diff": 218,
+     "pct": 5.36,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉【9成新 拆封品】",
+     "old": 2288,
+     "new": 2188,
+     "diff": -100,
+     "pct": -4.37,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉",
+     "old": 2388,
+     "new": 2288,
+     "diff": -100,
+     "pct": -4.19,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛Acer EK220Q E3｝〈1A1H/IPS/100Hz〉▼下殺到 1/10 23:59",
+     "old_name": "｛Acer EK220Q E3｝〈1A1H/IPS/100Hz〉",
+     "old": 1811,
+     "new": 1799,
+     "diff": -12,
+     "pct": -0.66,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/22 14:39",
    "prev_quote_date": "2026/12/22 12:04",
    "fetched_at": "2026-12-22T15:30:17+08:00",

@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/22 14:39",
- "fetched_at": "2026-12-22T15:30:17+08:00",
+ "quote_date": "2026/12/22 16:31",
+ "fetched_at": "2026-12-22T17:06:26+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -865,14 +865,6 @@
       {
        "name": "｛MSI CUBI 5 1MA 655TW｝Core 5 120U / 16G / 1T / WIN11 Pro",
        "price": 29900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛MSI CUBI 5 1M 607TW｝Core 3 100U / 8G / 512G / WIN11",
-       "price": 19900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -12395,12 +12387,15 @@
        "flags": []
       },
       {
-       "name": "MSI 微星｛M480PRO 4TB｝/Gen4/讀7400/寫7000/3D TLC顆粒/DRAM快取【五年保】",
-       "price": 23690,
-       "list_price": null,
+       "name": "MSI 微星｛M480PRO 2TB｝/Gen4/讀7400/寫7000/3D TLC顆粒/DRAM快取【五年保】",
+       "price": 10890,
+       "list_price": 12490,
        "discount": 0,
        "watt": 3,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "WD 藍標｛SN5100 1TB｝/Gen4 PCIe 4.0/讀7100/寫6700/QLC【五年保】",
@@ -12813,11 +12808,14 @@
       },
       {
        "name": "WD 8TB【藍標】(256M/5640轉/3年保)｛WD80EAAZ｝【少量到貨】",
-       "price": 12890,
-       "list_price": null,
+       "price": 9891,
+       "list_price": 12890,
        "discount": 0,
        "watt": 20,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "WD 10TB【藍標】(512M/7200轉/3年保)｛WD100EAGZ｝【少量到貨】",
@@ -13452,7 +13450,7 @@
       },
       {
        "name": "WD 18TB【金標】512MB/7200轉/5年保｛WD181KRYZ｝",
-       "price": 39890,
+       "price": 35991,
        "list_price": null,
        "discount": 0,
        "watt": 20,
@@ -13476,11 +13474,14 @@
       },
       {
        "name": "WD 26TB【金標】512MB/7200轉/5年保｛WD261KRYZ｝【少量到貨】",
-       "price": 39888,
-       "list_price": null,
+       "price": 35991,
+       "list_price": 39888,
        "discount": 0,
        "watt": 20,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -21191,9 +21192,9 @@
        ]
       },
       {
-       "name": "｛Acer EK220Q E3｝〈1A1H/IPS/100Hz〉",
-       "price": 1811,
-       "list_price": 1888,
+       "name": "｛Acer EK220Q E3｝〈1A1H/IPS/100Hz〉▼下殺到 1/10 23:59",
+       "price": 1799,
+       "list_price": 1811,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -21202,12 +21203,15 @@
        ]
       },
       {
-       "name": "｛Acer EK220Q J0｝〈1A1H/VA/120Hz〉",
-       "price": 1899,
-       "list_price": null,
+       "name": "｛Acer EK220Q J0｝〈1A1H/VA/120Hz〉▼下殺到 1/10 23:59",
+       "price": 1777,
+       "list_price": 1899,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Acer KA222Q J0｝〈1A1H/VA/120Hz/含喇叭〉",
@@ -21405,6 +21409,17 @@
       },
       {
        "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉",
+       "price": 2288,
+       "list_price": 2388,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Acer Nitro KG241Y X3｝〈1H1P/VA/200Hz/HDR10〉",
        "price": 2388,
        "list_price": null,
        "discount": 0,
@@ -21412,8 +21427,8 @@
        "flags": []
       },
       {
-       "name": "｛Acer Nitro KG241Y X3｝〈1H1P/VA/200Hz/HDR10〉",
-       "price": 2388,
+       "name": "｛Acer Nitro VG240Y P6｝〈1H1P/IPS/144Hz/含喇叭〉【優惠洽門市】",
+       "price": 2511,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -23685,25 +23700,19 @@
       },
       {
        "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
-       "price": 4070,
-       "list_price": 4288,
+       "price": 4288,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
-       "price": 6600,
-       "list_price": 6999,
+       "price": 7288,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛AOC Q27G40XMN｝〈2H1P/VA/180Hz/Mini-LED〉",
@@ -24826,11 +24835,14 @@
      "items": [
       {
        "name": "｛MSI MAG 271KPD7｝〈2H1P1C/IPS/HDR400/HDMI 2.1〉5K-75Hz/2K-300Hz切換",
-       "price": 15900,
-       "list_price": null,
+       "price": 11111,
+       "list_price": 13900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Samsung ViewFinity S8 S27H802EFA｝〈1H1P1C/IPS/HDR10〉",
@@ -25423,12 +25435,15 @@
        ]
       },
       {
-       "name": "｛Acer Predator X32 X2｝〈2H1P/OLED/240Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉",
-       "price": 18888,
-       "list_price": null,
+       "name": "｛Acer Predator X32 X2｝〈2H1P/OLED/240Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉▼下殺到 1/10 23:59",
+       "price": 17688,
+       "list_price": 18888,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Acer ProCreator PE320QK P｝〈2H1P1C/OLED/165Hz/含喇叭/HDR400/專業色彩認證〉",
@@ -60835,7 +60850,7 @@
       },
       {
        "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉【9成新 拆封品】",
-       "price": 2288,
+       "price": 2188,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60885,6 +60900,14 @@
        ]
       },
       {
+       "name": "｛Acer Nitro VG270K L1｝〈2H1P/IPS/含喇叭〉4K-72Hz/FHD-144Hz切換【9成新 拆封品】",
+       "price": 4588,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛ASUS ZenBeam Latte L2｝可攜式LED投影機*附Android TV BOX【9成新 原廠整新品】",
        "price": 7999,
        "list_price": null,
@@ -60899,7 +60922,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6544,
+  "item_count": 6545,
   "skipped_le1_total": 13,
   "arrays_found": {
    "c": [
@@ -61035,16 +61058,16 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1797921561,
+  "ftime": 1797928293,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 171,
+    "declared": 170,
     "skipped_le1": 0,
-    "disabled": 66,
-    "parsed": 171,
-    "expected": 171,
+    "disabled": 65,
+    "parsed": 170,
+    "expected": 170,
     "count_match": true
    },
    {
@@ -61160,11 +61183,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 763,
+    "declared": 764,
     "skipped_le1": 0,
     "disabled": 136,
-    "parsed": 763,
-    "expected": 763,
+    "parsed": 764,
+    "expected": 764,
     "count_match": true
    },
    {
@@ -61330,11 +61353,11 @@
    {
     "id": 30,
     "name": "福利品出清",
-    "declared": 38,
+    "declared": 39,
     "skipped_le1": 0,
     "disabled": 4,
-    "parsed": 38,
-    "expected": 38,
+    "parsed": 39,
+    "expected": 39,
     "count_match": true
    }
   ],
