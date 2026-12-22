@@ -1,0 +1,9 @@
+# 原價屋原始頁面下載檔（抓價中間產物，不進版控）
+evaluate.php
+evaluate.*.php
+*.html.bak
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

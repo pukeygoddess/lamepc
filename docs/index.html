@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>lamepc — 乾淨估價頁（非官方）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>lamepc 乾淨估價頁</h1>
+  <p class="sub">原價屋含稅報價的乾淨呈現：只有表格跟總和，沒有廣告、沒有彈窗。
+  非官方個人工具，價格僅供參考，以<a href="https://coolpc.com.tw/evaluate.php" target="_blank" rel="noopener">原價屋官方估價頁</a>為準。</p>
+  <p id="meta" class="meta">載入報價資料中…</p>
+  <p id="stale" class="stale" hidden></p>
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="搜尋品名（空白=同時符合，|=擇一，例：RTX5060 16G|5070）" aria-label="搜尋品名">
+    <label class="toggle"><input id="only-selected" type="checkbox"> 只顯示已選</label>
+    <button id="clear-all" type="button">全部清空</button>
+    <button id="copy-link" type="button">複製分享連結</button>
+    <button id="bring-to-coolpc" type="button">帶到原價屋估價頁</button>
+  </div>
+  <p id="status" class="status" role="status"></p>
+</header>
+
+<main>
+  <p id="error" class="error" hidden></p>
+  <p id="empty" class="empty" hidden>尚無報價資料。等 GitHub Actions 第一次抓價完成後，這裡就會出現 30 個分類的品項。</p>
+  <div class="table-wrap">
+    <table id="quote-table" hidden>
+      <thead>
+        <tr>
+          <th class="col-cat">分類</th>
+          <th class="col-item">品名</th>
+          <th class="col-qty">數量</th>
+          <th class="col-price">單價</th>
+          <th class="col-subtotal">小計</th>
+          <th class="col-clear"></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</main>
+
+<footer id="totals" hidden>
+  <div class="total-main">
+    <span>含稅價 <strong id="total-tax">0</strong></span>
+    <span>省 <strong id="total-save">0</strong></span>
+    <span>優惠價 <strong id="total-final">0</strong></span>
+    <span>耗電 <strong id="total-watt">0</strong> 瓦（估算下限）</span>
+  </div>
+  <div class="total-installment" id="installments"></div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
