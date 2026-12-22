@@ -352,6 +352,16 @@ if (typeof document !== "undefined") {
     }
 
     /* ---- 搜尋 popup：打字即列出符合品項，點了直接選入該分類 ---- */
+    if (!els["search-popup"]) {
+      /* 舊版 index.html 被快取、沒有 popup 容器時，自己補一個 */
+      var popupEl = document.createElement("div");
+      popupEl.id = "search-popup";
+      popupEl.className = "search-popup";
+      popupEl.setAttribute("role", "listbox");
+      popupEl.hidden = true;
+      els["search"].parentNode.appendChild(popupEl);
+      els["search-popup"] = popupEl;
+    }
     var popupResults = [];
     var popupActive = -1;
 
