@@ -1,6 +1,262 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/22 12:04",
+   "prev_quote_date": "2026/12/22 10:45",
+   "fetched_at": "2026-12-22T12:06:55+08:00",
+   "total_items": 6426,
+   "prev_total_items": 6425,
+   "added": [
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/24 23:59",
+     "price": 20479,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+     "price": 4889,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+     "price": 4889,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+     "price": 4889,
+     "discount": 0
+    },
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛振華 ST4 ARGB 黑 散熱器｝4導管/高15.3cm/黑化版/鋁製上蓋【WXZ】",
+     "price": 590,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭風扇*1",
+     "price": 2590,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2590",
+     "price": 1490,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2990",
+     "price": 1790,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
+     "price": 63990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
+     "price": 61990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
+     "price": 64990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
+     "price": 63990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
+     "price": 61990,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛藍寶石 AI PRO R9700 32GB｝2920MHz/27cm/鼓風扇/註五年/專為AI應用打造",
+     "price": 71990,
+     "discount": 490
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛海韻 CORE GX-650 ATX3(650W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
+     "price": 3090,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛海韻 CORE GX-750 ATX3(750W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
+     "price": 3390,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛海韻 CORE GX-850 ATX3(850W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
+     "price": 3890,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
+     "price": 27490,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
+     "price": 6088,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
+     "price": 6088,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
+     "price": 6088,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭扇*1",
+     "price": 2990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2590",
+     "price": 1790,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2990",
+     "price": 2190,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "限搭機｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
+     "price": 63990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "限搭機｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
+     "price": 61990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
+     "price": 64990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
+     "price": 63990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
+     "price": 61990,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年",
+     "price": 16690,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "【主機搭購】｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
+     "price": 2388,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "XPG VALOR MESH NANO 白/M-ATX+XPG REACTOR II VE 750W金牌/全模 現省$400",
+     "price": 4290,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "XPG VALOR MESH NANO 黑/M-ATX+XPG REACTOR II VE 750W金牌/全模 現省$400",
+     "price": 4290,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
+     "old": 2488,
+     "new": 2388,
+     "diff": -100,
+     "pct": -4.02,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": []
+  },
+  {
    "quote_date": "2026/12/22 10:45",
    "prev_quote_date": "2026/12/21 19:34",
    "fetched_at": "2026-12-22T11:07:45+08:00",

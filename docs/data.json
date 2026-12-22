@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/22 10:45",
- "fetched_at": "2026-12-22T11:07:45+08:00",
+ "quote_date": "2026/12/22 12:04",
+ "fetched_at": "2026-12-22T12:06:55+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -15032,28 +15032,37 @@
        "flags": []
       },
       {
-       "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 6088,
-       "list_price": null,
+       "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+       "price": 4889,
+       "list_price": 6088,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 6088,
-       "list_price": null,
+       "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+       "price": 4889,
+       "list_price": 6088,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 6088,
-       "list_price": null,
+       "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
+       "price": 4889,
+       "list_price": 6088,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Seagate One Touch 5T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
@@ -15152,12 +15161,15 @@
        "flags": []
       },
       {
-       "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
-       "price": 27490,
-       "list_price": null,
+       "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/24 23:59",
+       "price": 20479,
+       "list_price": 27490,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     }
@@ -16316,6 +16328,19 @@
       {
        "name": "｛SAMA A60L 散熱器｝6導管(6mm)高15.7cm/雙塔雙扇/回流焊工藝/TDP:265【WXZ】",
        "price": 1390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "label": "振華 Super Flower",
+     "items": [
+      {
+       "name": "｛振華 ST4 ARGB 黑 散熱器｝4導管/高15.3cm/黑化版/鋁製上蓋【WXZ】",
+       "price": 590,
        "list_price": null,
        "discount": 0,
        "watt": 5,
@@ -18245,7 +18270,17 @@
        "flags": []
       },
       {
-       "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2590",
+       "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2590",
+       "price": 1490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 10,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2990",
        "price": 1790,
        "list_price": null,
        "discount": 0,
@@ -18255,18 +18290,8 @@
        ]
       },
       {
-       "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2990",
-       "price": 2190,
-       "list_price": null,
-       "discount": 0,
-       "watt": 10,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭扇*1",
-       "price": 2990,
+       "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭風扇*1",
+       "price": 2590,
        "list_price": null,
        "discount": 0,
        "watt": 10,
@@ -19342,14 +19367,6 @@
      "label": "NVIDIA RTX5060-8GB(GDDR7)",
      "items": [
       {
-       "name": "｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年",
-       "price": 16690,
-       "list_price": null,
-       "discount": 0,
-       "watt": 165,
-       "flags": []
-      },
-      {
        "name": "｛技嘉 RTX5060 WINDFORCE MAX OC 8G｝2512MHz/20cm/雙風扇/註冊四年",
        "price": 17490,
        "list_price": null,
@@ -20221,34 +20238,30 @@
      "label": "NVIDIA RTX5080-16GB(GDDR7)",
      "items": [
       {
-       "name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
+       "name": "｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
        "price": 61990,
        "list_price": null,
        "discount": 0,
        "watt": 360,
-       "flags": [
-        "限搭機"
-       ]
+       "flags": []
       },
       {
-       "name": "限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
+       "name": "｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
        "price": 63990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
-        "限搭機",
         "任搭折190"
        ]
       },
       {
-       "name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
+       "name": "｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
        "price": 64990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
-        "限搭機",
         "任搭折190"
        ]
       },
@@ -20264,25 +20277,23 @@
        ]
       },
       {
-       "name": "限搭機｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
+       "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
        "price": 61990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
-        "限搭機",
         "任搭折190"
        ]
       },
       {
-       "name": "限搭機｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
+       "name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
        "price": 63990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
         "熱賣",
-        "限搭機",
         "任搭折190"
        ]
       },
@@ -20933,6 +20944,16 @@
        ]
       },
       {
+       "name": "｛藍寶石 AI PRO R9700 32GB｝2920MHz/27cm/鼓風扇/註五年/專為AI應用打造",
+       "price": 71990,
+       "list_price": null,
+       "discount": 490,
+       "watt": 300,
+       "flags": [
+        "任搭折490"
+       ]
+      },
+      {
        "name": "｛撼訊 AI PRO R9700 32G-B｝2920MHz/27cm/鼓風扇/三年保/專業級繪圖卡",
        "price": 71990,
        "list_price": null,
@@ -21094,14 +21115,6 @@
       {
        "name": "【主機搭購】｛Acer PD243Y E｝〈23.8吋/1H2C/IPS/100Hz/含喇叭〉可攜式雙螢幕",
        "price": 8599,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "【主機搭購】｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
-       "price": 2388,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -21463,11 +21476,14 @@
       },
       {
        "name": "｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
-       "price": 2488,
-       "list_price": null,
+       "price": 2388,
+       "list_price": 2488,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛BenQ GW2490P｝〈1H1P/IPS/120Hz/含喇叭〉",
@@ -32298,32 +32314,12 @@
        "flags": []
       },
       {
-       "name": "XPG VALOR MESH NANO 黑/M-ATX+XPG REACTOR II VE 750W金牌/全模 現省$400",
-       "price": 4290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "｛XPG VALOR MESH NANO 白｝顯卡長37/CPU高17/四面金屬網孔/顯卡支架/M-ATX",
        "price": 1890,
        "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "XPG VALOR MESH NANO 白/M-ATX+XPG REACTOR II VE 750W金牌/全模 現省$400",
-       "price": 4290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
       },
       {
        "name": "｛XPG VALOR AIR PRO 黑｝顯卡長40/CPU高16.7/玻璃透側/磁吸面板/E-ATX",
@@ -34951,6 +34947,30 @@
       {
        "name": "｛海韻 CORE GX-850 ATX3(850W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
        "price": 3790,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛海韻 CORE GX-650 ATX3(650W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
+       "price": 3090,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛海韻 CORE GX-750 ATX3(750W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
+       "price": 3390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛海韻 CORE GX-850 ATX3(850W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
+       "price": 3890,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60861,7 +60881,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6543,
+  "item_count": 6544,
   "skipped_le1_total": 13,
   "arrays_found": {
    "c": [
@@ -60997,7 +61017,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1797907539,
+  "ftime": 1797912290,
   "categories": [
    {
     "id": 1,
@@ -61092,11 +61112,11 @@
    {
     "id": 10,
     "name": "散熱器｜散熱墊｜散熱膏",
-    "declared": 181,
+    "declared": 182,
     "skipped_le1": 2,
-    "disabled": 17,
-    "parsed": 179,
-    "expected": 179,
+    "disabled": 18,
+    "parsed": 180,
+    "expected": 180,
     "count_match": true
    },
    {
@@ -61122,31 +61142,31 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 764,
+    "declared": 763,
     "skipped_le1": 0,
     "disabled": 136,
-    "parsed": 764,
-    "expected": 764,
+    "parsed": 763,
+    "expected": 763,
     "count_match": true
    },
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 722,
+    "declared": 720,
     "skipped_le1": 0,
-    "disabled": 21,
-    "parsed": 722,
-    "expected": 722,
+    "disabled": 16,
+    "parsed": 720,
+    "expected": 720,
     "count_match": true
    },
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 354,
+    "declared": 357,
     "skipped_le1": 0,
     "disabled": 32,
-    "parsed": 354,
-    "expected": 354,
+    "parsed": 357,
+    "expected": 357,
     "count_match": true
    },
    {
