@@ -80,7 +80,13 @@ th { background: #eef2f7; white-space: nowrap; }
 .col-cat { width: 150px; }
 .col-qty { width: 76px; }
 .col-price, .col-subtotal { width: 96px; }
-.col-clear { width: 72px; }
+.col-clear { width: 48px; }
+.clear-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; padding: 0; white-space: nowrap;
+  color: #555;
+}
+.clear-btn:hover { color: #b3261e; background: #fdecea; }
 .cat-name { font-weight: 600; white-space: nowrap; }
 .num { text-align: right; font-variant-numeric: tabular-nums; }
 .item-select { width: 100%; max-width: 640px; padding: 6px; font-size: 0.95rem; }
