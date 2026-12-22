@@ -5,6 +5,11 @@ on:
     # 每小時第 17 分（避開整點壅塞；GitHub 排程仍可能延後或跳過）
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      test_telegram:
+        description: "用最新一筆異動試推 Telegram"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -37,7 +42,12 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python3 scripts/notify_telegram.py
+        run: |
+          if [ "${{ inputs.test_telegram }}" = "true" ]; then
+            python3 scripts/notify_telegram.py --latest
+          else
+            python3 scripts/notify_telegram.py
+          fi
 
       - name: 報價有變才 commit
         run: |
