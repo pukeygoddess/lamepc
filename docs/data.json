@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/22 12:04",
- "fetched_at": "2026-12-22T12:06:55+08:00",
+ "quote_date": "2026/12/22 14:39",
+ "fetched_at": "2026-12-22T15:30:17+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -87,6 +87,14 @@
       {
        "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
        "price": 294250,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -6537,16 +6545,6 @@
      "label": "Intel Z890/W880工作站級(1851腳位/DDR5)",
      "items": [
       {
-       "name": "｛華碩 PRO WS Z890-ACE SE｝/ATX/M10G+2.5G+R 1G/16+2+1+2相/BMC遠端管理",
-       "price": 18990,
-       "list_price": null,
-       "discount": 290,
-       "watt": 150,
-       "flags": [
-        "任搭折290"
-       ]
-      },
-      {
        "name": "｛華碩 PRO WS W880-ACE SE｝/ATX/雙2.5G+LAN 1G/8+1+2+2相.支援VPRO",
        "price": 17990,
        "list_price": null,
@@ -9505,16 +9503,6 @@
        ]
       },
       {
-       "name": "｛微星 MPG X870E CARBON MAX WIFI｝/ATX/5G+2.5G+Wi-Fi7/18+2+1相",
-       "price": 18490,
-       "list_price": null,
-       "discount": 500,
-       "watt": 125,
-       "flags": [
-        "任搭折500"
-       ]
-      },
-      {
        "name": "｛微星 MEG X870E UNIFY-X MAX｝/ATX/5G+Wi-Fi7/註五年/18+2+1相",
        "price": 19990,
        "list_price": null,
@@ -10547,19 +10535,25 @@
       },
       {
        "name": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30黑｛F5-6000J3036F48GX2-FX5｝",
-       "price": 59980,
-       "list_price": null,
+       "price": 63500,
+       "list_price": 59980,
        "discount": 0,
        "watt": 4,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "漲價"
+       ]
       },
       {
        "name": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30白｛F5-6000J3036F48GX2-FX5W｝",
-       "price": 59980,
-       "list_price": null,
+       "price": 63500,
+       "list_price": 59980,
        "discount": 0,
        "watt": 4,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "漲價"
+       ]
       },
       {
        "name": "芝奇 Ripjaws S5焰刃32GB(雙通16G*2)D5-6000/CL36黑｛ F5-6000J3636F16GX2-RS5K｝",
@@ -10638,11 +10632,14 @@
       },
       {
        "name": "芝奇 焰鋒戟RGB 128GB(雙通64GB*2)D5-6000/CL34黑｛F5-6000J3444F64GX2-TZ5NR｝",
-       "price": 98000,
-       "list_price": null,
+       "price": 103000,
+       "list_price": 98000,
        "discount": 0,
        "watt": 4,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "漲價"
+       ]
       },
       {
        "name": "芝奇 皇家戟RGB 48GB(雙通24GB*2)D5-6000 CL28銀｛F5-6000J2836F24GX2-TR5NS｝",
@@ -10654,7 +10651,7 @@
       },
       {
        "name": "芝奇 皇家戟RGB 64GB(雙通32GB*2)D5-6000/CL28銀｛F5-6000J2836G32GX2-TR5NS｝",
-       "price": 48800,
+       "price": 53600,
        "list_price": 45800,
        "discount": 0,
        "watt": 4,
@@ -10665,7 +10662,7 @@
       },
       {
        "name": "芝奇Flare X5 烈焰槍256GB(\"雙通\"四根64G*4)D5-6000 CL34黑｛F5-6000J3444F64GX4-FX5｝",
-       "price": 193500,
+       "price": 205000,
        "list_price": 189000,
        "discount": 0,
        "watt": 8,
@@ -20223,6 +20220,17 @@
        ]
       },
       {
+       "name": "限搭機｛微星 RTX5070Ti 16G VENTUS 3X OC｝2497MHz/31cm/三風扇/註四年",
+       "price": 50990,
+       "list_price": null,
+       "discount": 190,
+       "watt": 300,
+       "flags": [
+        "限搭機",
+        "任搭折190"
+       ]
+      },
+      {
        "name": "｛ZOTAC RTX5070Ti 16GB 天啟 OC｝2572MHz/36cm/三風扇/免註冊五年保 [獨家版]",
        "price": 52990,
        "list_price": null,
@@ -20238,30 +20246,34 @@
      "label": "NVIDIA RTX5080-16GB(GDDR7)",
      "items": [
       {
-       "name": "｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
+       "name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
        "price": 61990,
        "list_price": null,
        "discount": 0,
        "watt": 360,
-       "flags": []
+       "flags": [
+        "限搭機"
+       ]
       },
       {
-       "name": "｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
+       "name": "限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
        "price": 63990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
+        "限搭機",
         "任搭折190"
        ]
       },
       {
-       "name": "｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
+       "name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
        "price": 64990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
+        "限搭機",
         "任搭折190"
        ]
       },
@@ -23673,23 +23685,29 @@
       },
       {
        "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
-       "price": 4288,
-       "list_price": null,
+       "price": 4070,
+       "list_price": 4288,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
-       "price": 6999,
-       "list_price": null,
+       "price": 6600,
+       "list_price": 6999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛AOC Q27G40XMN｝〈2H1P/VA/180Hz/Mini-LED〉",
-       "price": 7388,
+       "price": 7111,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -35368,14 +35386,6 @@
        "flags": []
       },
       {
-       "name": "｛Apexgaming GTR Plus-1000MW(1000W) 白色｝白金/全模/ATX3.1(PCIe 5.1)10年 原價$5790",
-       "price": 3590,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛Apexgaming(首利) ODIN 1200W｝雙8/白金/全模組/ATX3.0(PCIe 5.0)/全日系/10年保",
        "price": 4390,
        "list_price": null,
@@ -35720,6 +35730,14 @@
       },
       {
        "name": "｛酷碼 ELITE PLATINUM 850W 黑色｝雙8/白金牌/全模組/ATX3.1(PCIe 5.1)全日系/12年",
+       "price": 3890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛酷碼 ELITE PLATINUM 850W 白色｝雙8/白金牌/全模組/ATX3.1(PCIe 5.1)全日系/12年",
        "price": 3890,
        "list_price": null,
        "discount": 0,
@@ -61017,16 +61035,16 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1797912290,
+  "ftime": 1797921561,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 170,
+    "declared": 171,
     "skipped_le1": 0,
     "disabled": 66,
-    "parsed": 170,
-    "expected": 170,
+    "parsed": 171,
+    "expected": 171,
     "count_match": true
    },
    {
@@ -61062,11 +61080,11 @@
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 335,
+    "declared": 333,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 335,
-    "expected": 335,
+    "parsed": 333,
+    "expected": 333,
     "count_match": true
    },
    {
@@ -61132,11 +61150,11 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 200,
+    "declared": 201,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 200,
-    "expected": 200,
+    "parsed": 201,
+    "expected": 201,
     "count_match": true
    },
    {
