@@ -403,9 +403,10 @@ class NotifyTelegramTest(unittest.TestCase):
             "renamed": [{"name": "改名品", "price": 500}],
         }
         message = notify_telegram.build_message(entry)
-        self.assertIn("新增 1・刪除 0・價格異動 2・折抵異動 0・改名 1", message)
-        self.assertIn("$27,490→$20,479（-25.5%）", message)
-        self.assertIn("▲ 漲價重點", message)
+        self.assertIn("新增 <b>1</b>", message)
+        self.assertIn("價格異動 <b>2</b>", message)
+        self.assertIn("<s>$27,490</s> → <b>$20,479</b>（-25.5%）", message)
+        self.assertIn("🔴 <b>漲價重點</b>", message)
         self.assertIn("history.html", message)
 
     def test_build_message_none_for_baseline_or_empty(self):

@@ -14,6 +14,7 @@
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import sys
@@ -34,7 +35,7 @@ def short(name: str, limit: int = 56) -> str:
 
 
 def build_message(entry: dict) -> str | None:
-    """組異動總結訊息；基準快照或完全沒異動時回傳 None（不推送）。"""
+    """組異動總結訊息（Telegram HTML 排版）；基準或無異動回傳 None。"""
     if not entry or entry.get("baseline"):
         return None
     added = entry.get("added") or []
@@ -45,10 +46,14 @@ def build_message(entry: dict) -> str | None:
     if not (added or removed or changed or discount or renamed):
         return None
 
+    def esc(name: str) -> str:
+        return html.escape(short(name))
+
     lines = [
-        "lamepc 報價異動 %s（上一版 %s）"
+        "📊 <b>lamepc 報價異動 %s</b>（上一版 %s）"
         % (entry.get("quote_date") or "?", entry.get("prev_quote_date") or "—"),
-        "新增 %d・刪除 %d・價格異動 %d・折抵異動 %d・改名 %d"
+        "🆕 新增 <b>%d</b>・🗑 刪除 <b>%d</b>・💲 價格異動 <b>%d</b>"
+        "・🎟 折抵 <b>%d</b>・✏️ 改名 <b>%d</b>"
         % (len(added), len(removed), len(changed), len(discount), len(renamed)),
     ]
 
@@ -56,32 +61,32 @@ def build_message(entry: dict) -> str | None:
     rises = [c for c in changed if c["diff"] > 0][:3]
     if drops:
         lines.append("")
-        lines.append("▼ 降價重點")
+        lines.append("🟢 <b>降價重點</b>")
         for c in drops:
-            lines.append("・%s $%s→$%s（%s%%）" % (
-                short(c["name"]), fmt(c["old"]), fmt(c["new"]), c["pct"]))
+            lines.append("▼ %s\n　<s>$%s</s> → <b>$%s</b>（%s%%）" % (
+                esc(c["name"]), fmt(c["old"]), fmt(c["new"]), c["pct"]))
     if rises:
         lines.append("")
-        lines.append("▲ 漲價重點")
+        lines.append("🔴 <b>漲價重點</b>")
         for c in rises:
-            lines.append("・%s $%s→$%s（+%s%%）" % (
-                short(c["name"]), fmt(c["old"]), fmt(c["new"]), c["pct"]))
+            lines.append("▲ %s\n　<s>$%s</s> → <b>$%s</b>（+%s%%）" % (
+                esc(c["name"]), fmt(c["old"]), fmt(c["new"]), c["pct"]))
     if added:
         lines.append("")
-        lines.append("新增品項")
+        lines.append("🆕 <b>新增品項</b>")
         for i in added[:5]:
-            lines.append("・%s $%s" % (short(i["name"]), fmt(i["price"])))
+            lines.append("・%s <b>$%s</b>" % (esc(i["name"]), fmt(i["price"])))
         if len(added) > 5:
             lines.append("・…等共 %d 件" % len(added))
     if removed:
         lines.append("")
-        lines.append("刪除品項")
+        lines.append("🗑 <b>刪除品項</b>")
         for i in removed[:5]:
-            lines.append("・%s 原 $%s" % (short(i["name"]), fmt(i["price"])))
+            lines.append("・<s>%s</s> 原 $%s" % (esc(i["name"]), fmt(i["price"])))
         if len(removed) > 5:
             lines.append("・…等共 %d 件" % len(removed))
     lines.append("")
-    lines.append("完整異動：" + HISTORY_URL)
+    lines.append('🔗 <a href="%s">完整異動</a>' % HISTORY_URL)
     message = "\n".join(lines)
     return message[:4096]
 
@@ -91,6 +96,7 @@ def send_telegram(token: str, chat_id: str, message: str) -> None:
         "chat_id": chat_id,
         "text": message,
         "disable_web_page_preview": "true",
+        "parse_mode": "HTML",
     }).encode()
     request = urllib.request.Request(
         "https://api.telegram.org/bot%s/sendMessage" % token, data=data)
