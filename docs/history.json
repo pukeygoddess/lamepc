@@ -1,6 +1,269 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/23 17:37",
+   "prev_quote_date": "2026/12/23 15:03",
+   "fetched_at": "2026-12-23T18:06:02+08:00",
+   "total_items": 6421,
+   "prev_total_items": 6424,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+     "price": 2290,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+     "price": 2290,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+     "price": 2290,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+     "price": 2290,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+     "price": 2290,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
+     "price": 11200,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
+     "price": 3999,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
+     "price": 3999,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
+     "price": 3999,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
+     "price": 3999,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
+     "price": 3999,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華擎 B850M Pro RS WiFi｝M-ATX/2.5G+無線/註五年/8+2+1相",
+     "price": 4590,
+     "discount": 100
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5050 OC Low Profile 8G｝2632MHz/18cm/三風扇/註冊四年保",
+     "price": 13990,
+     "discount": 190
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
+     "price": 4990,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash S100 12cm 白 效能扇｝1800RPM/FDB軸/PWM可串接/10年保",
+     "price": 189,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛COUGAR POSEIDON-GT 240 水冷｝90度直角式鰭片/5年保【WXZ】原價$3290",
+     "old_name": "｛COUGAR POSEIDON-GT 240 水冷｝90度直角式鰭片/5年保【WXYZ】原價$3290",
+     "old": 2290,
+     "new": 1790,
+     "diff": -500,
+     "pct": -21.83,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 UMAX NB 16G D4-3200 (一台限購1)",
+     "old": 3499,
+     "new": 2990,
+     "diff": -509,
+     "pct": -14.55,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛SONY DualSense｝無線控制器(午夜黑)/藍牙+Type-c連接線/觸覺回饋/自適應扳機",
+     "old": 2380,
+     "new": 2080,
+     "diff": -300,
+     "pct": -12.61,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛保銳 Cyberbron II 700W｝雙8/銅牌/直出扁線/主日系/5年",
+     "old": 1690,
+     "new": 1490,
+     "diff": -200,
+     "pct": -11.83,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛Acer EK241Y P6｝〈1A1H/IPS/144Hz〉",
+     "old": 2111,
+     "new": 2288,
+     "diff": 177,
+     "pct": 8.38,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC CU34G4H｝〈2H1P/VA/曲面/1500R/200Hz〉可升降 支援 PIP/PBP 智慧分割",
+     "old": 6500,
+     "new": 6880,
+     "diff": 380,
+     "pct": 5.85,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "金士頓16G 5600MT/s D5 ECC Reg CL46 DIMM 1R*8 Hynix A Rambus｛KSM56R46BS8/16HA｝",
+     "old": 22300,
+     "new": 23200,
+     "diff": 900,
+     "pct": 4.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/16吋/銀｛AL16-74P-5985｝",
+     "old": 26900,
+     "new": 25900,
+     "diff": -1000,
+     "pct": -3.72,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【組合優惠】｛274BTW｝+｛Intel i5-14400｝+ ｛UMAX 16GB DDR4-3200(MSI NUC用)｝ + ｛致態 ZhiTai Ti600 500G｝",
+     "old": 18599,
+     "new": 17990,
+     "diff": -609,
+     "pct": -3.27,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC CU34G4｝〈2H1P/VA/曲面/1500R/180Hz/HDR10〉可升降",
+     "old": 6390,
+     "new": 6190,
+     "diff": -200,
+     "pct": -3.13,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
+     "old": 46000,
+     "new": 47000,
+     "diff": 1000,
+     "pct": 2.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "金士頓32G 6400MT/s D5 ECC Reg CL52 DIMM 2R*8 Micron H｛KSM64R52BD8/32MH｝",
+     "old": 46500,
+     "new": 47500,
+     "diff": 1000,
+     "pct": 2.15,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛COUGAR POSEIDON-GT 360 水冷｝90度直角式鰭片/5年保【WXZ】原價$4290",
+     "old_name": "｛COUGAR POSEIDON-GT 360 水冷｝90度直角式鰭片/5年保【WXYZ】原價$4290",
+     "price": 3290,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/23 15:03",
    "prev_quote_date": "2026/12/23 13:14",
    "fetched_at": "2026-12-23T15:30:29+08:00",

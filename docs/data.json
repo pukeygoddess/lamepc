@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/23 15:03",
- "fetched_at": "2026-12-23T15:30:29+08:00",
+ "quote_date": "2026/12/23 17:37",
+ "fetched_at": "2026-12-23T18:06:02+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -647,8 +647,8 @@
      "label": "微星 MSI 迷你小主機 / 準系統 / 主機 系列",
      "items": [
       {
-       "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-       "price": 3999,
+       "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -666,8 +666,8 @@
        "flags": []
       },
       {
-       "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-       "price": 3999,
+       "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -678,7 +678,7 @@
       },
       {
        "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 UMAX NB 16G D4-3200 (一台限購1)",
-       "price": 3499,
+       "price": 2990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -718,8 +718,8 @@
        "flags": []
       },
       {
-       "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-       "price": 3999,
+       "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -748,8 +748,8 @@
        "flags": []
       },
       {
-       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-       "price": 3999,
+       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -817,8 +817,8 @@
        ]
       },
       {
-       "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-       "price": 3999,
+       "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -860,7 +860,7 @@
       },
       {
        "name": "【組合優惠】｛274BTW｝+｛Intel i5-14400｝+ ｛UMAX 16GB DDR4-3200(MSI NUC用)｝ + ｛致態 ZhiTai Ti600 500G｝",
-       "price": 18599,
+       "price": 17990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -962,7 +962,9 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛MSI PRO DP21 AI 8HG-041TW｝U5 225 / 16G / 1T / WIN11 Pro",
@@ -2162,7 +2164,7 @@
      "items": [
       {
        "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/16吋/銀｛AL16-74P-5985｝",
-       "price": 26900,
+       "price": 25900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -9088,16 +9090,6 @@
        ]
       },
       {
-       "name": "｛華擎 B850M Pro RS WiFi｝M-ATX/2.5G+無線/註五年/8+2+1相",
-       "price": 4590,
-       "list_price": null,
-       "discount": 100,
-       "watt": 125,
-       "flags": [
-        "任搭折100"
-       ]
-      },
-      {
        "name": "｛華擎 B850M Pro RS WiFi White｝M-ATX/2.5G+無線/註五年/8+2+1相/白",
        "price": 4990,
        "list_price": null,
@@ -11283,7 +11275,7 @@
      "items": [
       {
        "name": "金士頓16G 5600MT/s D5 ECC Reg CL46 DIMM 1R*8 Hynix A Rambus｛KSM56R46BS8/16HA｝",
-       "price": 22300,
+       "price": 23200,
        "list_price": 21300,
        "discount": 0,
        "watt": 2,
@@ -11294,7 +11286,7 @@
       },
       {
        "name": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
-       "price": 46000,
+       "price": 47000,
        "list_price": 44500,
        "discount": 0,
        "watt": 2,
@@ -11305,7 +11297,7 @@
       },
       {
        "name": "金士頓32G 6400MT/s D5 ECC Reg CL52 DIMM 2R*8 Micron H｛KSM64R52BD8/32MH｝",
-       "price": 46500,
+       "price": 47500,
        "list_price": 45000,
        "discount": 0,
        "watt": 2,
@@ -12557,6 +12549,14 @@
       {
        "name": "三星 Samsung｛990 EVO Plus 1TB｝/PCIe 4.0 x4/讀7150/寫6300/TLC【五年保】",
        "price": 6666,
+       "list_price": null,
+       "discount": 0,
+       "watt": 3,
+       "flags": []
+      },
+      {
+       "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
+       "price": 11200,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -17216,15 +17216,17 @@
      "label": "美洲獅 COUGAR",
      "items": [
       {
-       "name": "｛COUGAR POSEIDON-GT 240 水冷｝90度直角式鰭片/5年保【WXYZ】原價$3290",
-       "price": 2290,
+       "name": "｛COUGAR POSEIDON-GT 240 水冷｝90度直角式鰭片/5年保【WXZ】原價$3290",
+       "price": 1790,
        "list_price": null,
        "discount": 0,
        "watt": 10,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
-       "name": "｛COUGAR POSEIDON-GT 360 水冷｝90度直角式鰭片/5年保【WXYZ】原價$4290",
+       "name": "｛COUGAR POSEIDON-GT 360 水冷｝90度直角式鰭片/5年保【WXZ】原價$4290",
        "price": 3290,
        "list_price": null,
        "discount": 0,
@@ -19317,16 +19319,6 @@
      "label": "NVIDIA RTX5050-8GB(GDDR6)",
      "items": [
       {
-       "name": "｛技嘉 RTX5050 OC Low Profile 8G｝2632MHz/18cm/三風扇/註冊四年保",
-       "price": 13990,
-       "list_price": null,
-       "discount": 190,
-       "watt": 130,
-       "flags": [
-        "任搭折190"
-       ]
-      },
-      {
        "name": "｛技嘉 RTX5050 GAMING OC 8G｝2632MHz/28cm/三風扇/註冊五年保",
        "price": 14290,
        "list_price": null,
@@ -21369,14 +21361,11 @@
       },
       {
        "name": "｛Acer EK241Y P6｝〈1A1H/IPS/144Hz〉",
-       "price": 2111,
-       "list_price": 2188,
+       "price": 2288,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Acer SA243Y P0｝〈1A1H/VA/144Hz〉",
@@ -23065,14 +23054,6 @@
       {
        "name": "｛MSI PRO MP273QP E14｝〈2H1P/IPS/144Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 4388,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
-       "price": 4990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -26056,7 +26037,7 @@
       },
       {
        "name": "｛AOC CU34G4｝〈2H1P/VA/曲面/1500R/180Hz/HDR10〉可升降",
-       "price": 6390,
+       "price": 6190,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -26064,7 +26045,7 @@
       },
       {
        "name": "｛AOC CU34G4H｝〈2H1P/VA/曲面/1500R/200Hz〉可升降 支援 PIP/PBP 智慧分割",
-       "price": 6500,
+       "price": 6880,
        "list_price": 6888,
        "discount": 0,
        "watt": 0,
@@ -36200,11 +36181,14 @@
       },
       {
        "name": "｛保銳 Cyberbron II 700W｝雙8/銅牌/直出扁線/主日系/5年",
-       "price": 1690,
-       "list_price": null,
+       "price": 1490,
+       "list_price": 1690,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛保銳 CyberG II 650W｝雙8/金牌/直出扁線/ATX3.1/全日系/7年",
@@ -38155,14 +38139,6 @@
     {
      "label": "大飛 darkFlash 風扇",
      "items": [
-      {
-       "name": "｛darkFlash S100 12cm 白 效能扇｝1800RPM/FDB軸/PWM可串接/10年保",
-       "price": 189,
-       "list_price": null,
-       "discount": 0,
-       "watt": 2,
-       "flags": []
-      },
       {
        "name": "｛darkFlash S101 12cm 白 效能扇｝A.RGB/1800RPM/FDB軸/PWM可串接",
        "price": 199,
@@ -46205,12 +46181,14 @@
       },
       {
        "name": "｛SONY DualSense｝無線控制器(午夜黑)/藍牙+Type-c連接線/觸覺回饋/自適應扳機",
-       "price": 2380,
-       "list_price": null,
+       "price": 2080,
+       "list_price": 2380,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -60949,7 +60927,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6542,
+  "item_count": 6539,
   "skipped_le1_total": 13,
   "arrays_found": {
    "c": [
@@ -61085,14 +61063,14 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798009421,
+  "ftime": 1798018640,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
     "declared": 173,
     "skipped_le1": 0,
-    "disabled": 65,
+    "disabled": 67,
     "parsed": 173,
     "expected": 173,
     "count_match": true
@@ -61130,11 +61108,11 @@
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 333,
+    "declared": 332,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 333,
-    "expected": 333,
+    "parsed": 332,
+    "expected": 332,
     "count_match": true
    },
    {
@@ -61150,11 +61128,11 @@
    {
     "id": 7,
     "name": "固態硬碟 M.2｜SSD",
-    "declared": 140,
+    "declared": 141,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 140,
-    "expected": 140,
+    "parsed": 141,
+    "expected": 141,
     "count_match": true
    },
    {
@@ -61172,7 +61150,7 @@
     "name": "隨身碟｜隨身硬碟｜記憶卡",
     "declared": 181,
     "skipped_le1": 0,
-    "disabled": 15,
+    "disabled": 14,
     "parsed": 181,
     "expected": 181,
     "count_match": true
@@ -61200,21 +61178,21 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 198,
+    "declared": 197,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 198,
-    "expected": 198,
+    "parsed": 197,
+    "expected": 197,
     "count_match": true
    },
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 763,
+    "declared": 762,
     "skipped_le1": 0,
-    "disabled": 136,
-    "parsed": 763,
-    "expected": 763,
+    "disabled": 133,
+    "parsed": 762,
+    "expected": 762,
     "count_match": true
    },
    {
@@ -61240,11 +61218,11 @@
    {
     "id": 16,
     "name": "機殼風扇｜機殼配件",
-    "declared": 308,
+    "declared": 307,
     "skipped_le1": 0,
     "disabled": 9,
-    "parsed": 308,
-    "expected": 308,
+    "parsed": 307,
+    "expected": 307,
     "count_match": true
    },
    {
