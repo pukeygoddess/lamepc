@@ -1,6 +1,290 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/23 10:18",
+   "prev_quote_date": "2026/12/22 16:31",
+   "fetched_at": "2026-12-23T11:04:56+08:00",
+   "total_items": 6419,
+   "prev_total_items": 6427,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【組合優惠】｛274BTW｝+｛Intel i5-14400｝+ ｛UMAX 16GB DDR4-3200(MSI NUC用)｝ + ｛致態 ZhiTai Ti600 500G｝",
+     "price": 18599,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI NUC AI+ 3MG 018BTW｝Intel Core Ultra 5 322 (RAM.DISK.OS選購)",
+     "price": 16900,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇Flare X5 烈焰槍128GB(雙通64G*2)D5-6000 CL34黑｛F5-6000J3444F64GX2-FX5｝",
+     "price": 102500,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 TUF GAMING 1000W Gold｝雙8/金牌/全模組/ATX3.0(PCIe 5.0)/防潮塗層/10年保",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛華碩 TUF Gaming TR120 ARGB(黑) 風扇/單顆裝｝厚28mm/高風壓(量)/PWM/二年保",
+     "price": 569,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Gigantus V2｝巨甲蟲滑鼠墊(中)/細緻編織紋理布料表面/防滑底部/360x275x3",
+     "price": 330,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI N ADL 265BTW｝Intel N100 準系統 (RAM.DISK.OS選購) / 黑色",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Go AI Ultra 7-258V/32G/1T/16吋/黑｛SFG16-74-79T3｝",
+     "price": 48900,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "｛威剛 PR100-BK｝黑 / 最大20W / USB(1A1C) / 雙孔無線【10000mAh】",
+     "price": 999,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 白色散熱片",
+     "price": 30888,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "美光 Micron Crucial｛T705 1TB｝含散熱片 Gen5 PCIe 5.0 讀13000/寫10200/TLC【五年保】",
+     "price": 6750,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛XPG LEVANTE II 360(黑) 水冷｝無限鏡一體式風扇/高效雙腔水泵/厚:5.4/5年【WXZ】",
+     "price": 2790,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
+     "price": 64990,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛華碩 PRIME-RX9070XT-O16G｝3030MHz/32cm/三風扇/五年保",
+     "price": 32000,
+     "discount": 200
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛技嘉 MO27Q28G｝〈2H1P1C/WOLED/280Hz/含喇叭/HDR500/HDMI 2.1/霧面面板〉可升降旋轉",
+     "price": 14990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛XPG CORE REACTOR II 850W｝雙8/金牌/全模組/ATX3.0(PCIe 5.0)/全日系/10年保",
+     "price": 3690,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛酷碼 V Platinum V2 1600W｝雙8/白金/全模組/ATX3.1(PCIe 5.1垂直線)/12年",
+     "price": 10750,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛海盜船 iCUE LINK 200mm 連接線(兩入)｝2年(CL-9011120)",
+     "price": 690,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛海盜船 iCUE LINK 600mm 連接線｝2年(CL-9011119)",
+     "price": 690,
+     "discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "Razer BlackShark V2 X 電競耳機(黑)+Razer Seiren V3 Mini 麥克風(三色擇一)(組合優惠)",
+     "price": 2190,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI MAG 271KPD7｝〈2H1P1C/IPS/HDR400/HDMI 2.1〉5K-75Hz/2K-300Hz切換",
+     "old": 11111,
+     "new": 15900,
+     "diff": 4789,
+     "pct": 43.1,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Lite Core 5-315/16G/512G/14吋/灰｛SFL14-57M-55SC｝▼下殺到 1/3 23:59",
+     "old_name": "Acer Swift Lite Core 5-315/16G/512G/14吋/灰｛SFL14-57M-55SC｝",
+     "old": 27900,
+     "new": 24900,
+     "diff": -3000,
+     "pct": -10.75,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛曜越 Toughpower GF3 1350W ATX3.0(PCIe 5.0)｝雙8/金牌/全模組/10年保",
+     "old": 4390,
+     "new": 3990,
+     "diff": -400,
+     "pct": -9.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Nitro V Ryzen AI 9 465/RTX5070/16G/512G/16吋/黑｛ANV16-A71-R2A2｝▼下殺到 1/3 23:59",
+     "old_name": "Acer Nitro V Ryzen AI 9 465/RTX5070/16G/512G/16吋/黑｛ANV16-A71-R2A2｝",
+     "old": 66900,
+     "new": 63900,
+     "diff": -3000,
+     "pct": -4.48,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Blade Core 5-315/16G/512G/14吋/銀｛SFB14-51M-585Y｝【極致輕960克】▼下殺到 1/3 23:59",
+     "old_name": "Acer Swift Blade Core 5-315/16G/512G/14吋/銀｛SFB14-51M-585Y｝【極致輕960克】",
+     "old": 31300,
+     "new": 29900,
+     "diff": -1400,
+     "pct": -4.47,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /帶內顯 /65w 【代理盒裝】",
+     "old": 5800,
+     "new": 5580,
+     "diff": -220,
+     "pct": -3.79,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Air Ryzen AI 5 330/16G/512G/14吋/勃根地紅｛SFA14-61M-R30L｝▼下殺到 1/3 23:59",
+     "old_name": "Acer Swift Air Ryzen AI 5 330/16G/512G/14吋/勃根地紅｛SFA14-61M-R30L｝",
+     "old": 30900,
+     "new": 29900,
+     "diff": -1000,
+     "pct": -3.24,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝▼下殺到 12/27 23:59",
+     "old_name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝",
+     "old": 32900,
+     "new": 31900,
+     "diff": -1000,
+     "pct": -3.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/勃根地紅｛SFA14-71M-54EF｝▼下殺到 12/27 23:59",
+     "old_name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/勃根地紅｛SFA14-71M-54EF｝",
+     "old": 32900,
+     "new": 31900,
+     "diff": -1000,
+     "pct": -3.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Nitro V Core 5-210H/RTX5050/16G/512G/15.6吋/黑｛ANV15-52-5679｝▼下殺到 1/3 23:59",
+     "old_name": "Acer Nitro V Core 5-210H/RTX5050/16G/512G/15.6吋/黑｛ANV15-52-5679｝",
+     "old": 43900,
+     "new": 42900,
+     "diff": -1000,
+     "pct": -2.28,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Lite R5-240/16G/512G/16吋/銀｛SFL16-41M-R10R｝▼下殺到 1/3 23:59",
+     "old_name": "Acer Swift Lite R5-240/16G/512G/16吋/銀｛SFL16-41M-R10R｝",
+     "old": 29111,
+     "new": 28900,
+     "diff": -211,
+     "pct": -0.72,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/22 16:31",
    "prev_quote_date": "2026/12/22 14:39",
    "fetched_at": "2026-12-22T17:06:26+08:00",
