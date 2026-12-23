@@ -1,6 +1,117 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/23 15:03",
+   "prev_quote_date": "2026/12/23 13:14",
+   "fetched_at": "2026-12-23T15:30:29+08:00",
+   "total_items": 6424,
+   "prev_total_items": 6424,
+   "added": [],
+   "removed": [],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/圓偏光護眼〉",
+     "old": 5988,
+     "new": 4999,
+     "diff": -989,
+     "pct": -16.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ MOBIUZ EX271QMZ｝〈2H1P/OLED/240Hz/HDR10〉▼下殺到 1/1 23:59",
+     "old_name": "｛BenQ MOBIUZ EX271QMZ｝〈2H1P/OLED/240Hz/HDR10〉",
+     "old": 14888,
+     "new": 12888,
+     "diff": -2000,
+     "pct": -13.43,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC 24G11ZE｝〈1H1P/IPS/240Hz〉",
+     "old": 3290,
+     "new": 2990,
+     "diff": -300,
+     "pct": -9.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
+     "old": 4288,
+     "new": 3999,
+     "diff": -289,
+     "pct": -6.74,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛PHILIPS Evnia 27M2N3500PF｝〈2H1P/IPS/260Hz/HDR10〉",
+     "old": 4988,
+     "new": 4688,
+     "diff": -300,
+     "pct": -6.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC U27B35｝〈2H1P/IPS/HDR10〉",
+     "old": 5190,
+     "new": 4999,
+     "diff": -191,
+     "pct": -3.68,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉",
+     "old": 2250,
+     "new": 2190,
+     "diff": -60,
+     "pct": -2.67,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC U27B3CF｝〈1H1C/IPS/HDR10/含喇叭〉可升降支架",
+     "old": 6070,
+     "new": 5999,
+     "diff": -71,
+     "pct": -1.17,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛UNITEK Y-C166K｝HDMI 2.0 公-母 延長線 / 鍍金頭 / 支援4K60Hz / 3米",
+     "price": 299,
+     "old_discount": 0,
+     "new_discount": 19
+    }
+   ],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/23 13:14",
    "prev_quote_date": "2026/12/23 10:18",
    "fetched_at": "2026-12-23T14:02:10+08:00",

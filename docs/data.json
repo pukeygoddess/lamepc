@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/23 13:14",
- "fetched_at": "2026-12-23T14:02:10+08:00",
+ "quote_date": "2026/12/23 15:03",
+ "fetched_at": "2026-12-23T15:30:29+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -21592,11 +21592,14 @@
       },
       {
        "name": "｛AOC 24G11ZE｝〈1H1P/IPS/240Hz〉",
-       "price": 3290,
-       "list_price": null,
+       "price": 2990,
+       "list_price": 3290,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛AOC 24G50Z｝〈1H1P/IPS/260Hz〉",
@@ -23615,12 +23618,15 @@
        ]
       },
       {
-       "name": "｛BenQ MOBIUZ EX271QMZ｝〈2H1P/OLED/240Hz/HDR10〉",
-       "price": 14888,
-       "list_price": null,
+       "name": "｛BenQ MOBIUZ EX271QMZ｝〈2H1P/OLED/240Hz/HDR10〉▼下殺到 1/1 23:59",
+       "price": 12888,
+       "list_price": 14888,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛BenQ MOBIUZ EX271QZ｝〈2H1P/OLED/500Hz/HDR500〉",
@@ -23675,15 +23681,18 @@
       },
       {
        "name": "｛PHILIPS Evnia 27M2N3500PF｝〈2H1P/IPS/260Hz/HDR10〉",
-       "price": 4988,
-       "list_price": null,
+       "price": 4688,
+       "list_price": 4988,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/圓偏光護眼〉",
-       "price": 5988,
+       "price": 4999,
        "list_price": 6288,
        "discount": 0,
        "watt": 0,
@@ -23706,11 +23715,14 @@
       },
       {
        "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
-       "price": 4288,
-       "list_price": null,
+       "price": 3999,
+       "list_price": 4288,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
@@ -24388,15 +24400,18 @@
       },
       {
        "name": "｛AOC U27B35｝〈2H1P/IPS/HDR10〉",
-       "price": 5190,
-       "list_price": null,
+       "price": 4999,
+       "list_price": 5190,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛AOC U27B3CF｝〈1H1C/IPS/HDR10/含喇叭〉可升降支架",
-       "price": 6070,
+       "price": 5999,
        "list_price": 6399,
        "discount": 0,
        "watt": 0,
@@ -26495,7 +26510,7 @@
       },
       {
        "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉",
-       "price": 2250,
+       "price": 2190,
        "list_price": 2388,
        "discount": 0,
        "watt": 0,
@@ -59442,9 +59457,11 @@
        "name": "｛UNITEK Y-C166K｝HDMI 2.0 公-母 延長線 / 鍍金頭 / 支援4K60Hz / 3米",
        "price": 299,
        "list_price": null,
-       "discount": 0,
+       "discount": 19,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "酷幣19"
+       ]
       },
       {
        "name": "｛UNITEK Y-C138M｝HDMI 2.0 公-公 / 鍍金頭 / 支援4K60Hz / 2米",
@@ -61068,7 +61085,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798002871,
+  "ftime": 1798009421,
   "categories": [
    {
     "id": 1,
