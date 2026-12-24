@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/24 12:50",
- "fetched_at": "2026-12-24T13:10:56+08:00",
+ "quote_date": "2026/12/24 13:52",
+ "fetched_at": "2026-12-24T14:05:20+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -20419,23 +20419,25 @@
        ]
       },
       {
-       "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
+       "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年*限購一張",
        "price": 61990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
+        "限購",
         "任搭折190"
        ]
       },
       {
-       "name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
+       "name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保*限購一張",
        "price": 63990,
        "list_price": null,
        "discount": 190,
        "watt": 360,
        "flags": [
         "熱賣",
+        "限購",
         "任搭折190"
        ]
       },
@@ -21628,7 +21630,7 @@
       },
       {
        "name": "｛BenQ GW2490C｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧2.0",
-       "price": 2749,
+       "price": 2988,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -24615,14 +24617,11 @@
       },
       {
        "name": "｛BenQ MA270U｝〈2H1C/IPS/含喇叭/HDR400〉可升降旋轉.即插即準的Mac顯色",
-       "price": 14100,
-       "list_price": 14888,
+       "price": 14888,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛BenQ MA270UP｝〈2H1C/IPS/含喇叭/HDR400/鏡面面板〉可升降旋轉.即插即準的Mac顯色",
@@ -61138,7 +61137,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798087849,
+  "ftime": 1798091539,
   "categories": [
    {
     "id": 1,
