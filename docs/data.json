@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/24 10:58",
- "fetched_at": "2026-12-24T11:06:35+08:00",
+ "quote_date": "2026/12/24 12:07",
+ "fetched_at": "2026-12-24T12:09:59+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -346,6 +346,16 @@
     {
      "label": "微星 MSI 電競主機專區",
      "items": [
+      {
+       "name": "【組合優惠】｛MSI Infinite S3 14NVNL5 3484TW｝+｛MSI MAG 274QRFW E20｝",
+       "price": 49900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
       {
        "name": "｛MSI Infinite S AI 2NVM5 024TW｝U5 225F / 16G / 1T / WIN11 / RTX 5060 Ti 8G",
        "price": 52900,
@@ -5513,6 +5523,107 @@
      ]
     },
     {
+     "label": "酷！PC × 靜音專案系列特仕機",
+     "items": [
+      {
+       "name": "酷！PC【分析師】U5 250K/B860/32G DDR5/1TB SSD/850W電供/RTX5060",
+       "price": 49900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【分析師】U5 250K/B860/32G DDR5/1TB SSD/850W電供/RTX5070",
+       "price": 64300,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【精算師】R7 7800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5060",
+       "price": 54900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【精算師】R7 7800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5070",
+       "price": 69300,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【研究院】U7 270K/B860/32G DDR5/1TB SSD/850W電供/RTX5060",
+       "price": 56900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【研究院】U7 270K/B860/32G DDR5/1TB SSD/850W電供/RTX5070TI",
+       "price": 92900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【設計家】R7 9800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5060",
+       "price": 57900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【設計家】R7 9800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5070TI",
+       "price": 93900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【創作者】U7 270K/Z890/32G DDR5/1TB SSD/850W電供/RTX5060",
+       "price": 57900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【創作者】U7 270K/Z890/32G DDR5/1TB SSD/850W電供/RTX5070",
+       "price": 72400,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【探索者】R7 9800X3D/X870/32G DDR5/1TB SSD/850W電供/RTX5060",
+       "price": 59900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【探索者】R7 9800X3D/X870/32G DDR5/1TB SSD/850W電供/RTX5070",
+       "price": 74400,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      }
+     ]
+    },
+    {
      "label": "酷！PC × ITX專案系列小主機",
      "items": [
       {
@@ -6259,14 +6370,6 @@
        "flags": [
         "熱賣"
        ]
-      },
-      {
-       "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /帶內顯.K版無扇【代理盒裝】",
-       "price": 21500,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       }
      ]
     },
@@ -23062,14 +23165,6 @@
       {
        "name": "｛MSI PRO MP273QP E14｝〈2H1P/IPS/144Hz/含喇叭/HDR400〉可升降旋轉",
        "price": 4388,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
-       "price": 4990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60931,8 +61026,8 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6541,
-  "skipped_le1_total": 14,
+  "item_count": 6552,
+  "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
     1,
@@ -61067,23 +61162,23 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798081122,
+  "ftime": 1798085258,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 173,
+    "declared": 174,
     "skipped_le1": 0,
-    "disabled": 67,
-    "parsed": 173,
-    "expected": 173,
+    "disabled": 68,
+    "parsed": 174,
+    "expected": 174,
     "count_match": true
    },
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 342,
-    "skipped_le1": 6,
+    "declared": 343,
+    "skipped_le1": 7,
     "disabled": 83,
     "parsed": 336,
     "expected": 336,
@@ -61095,18 +61190,18 @@
     "declared": null,
     "skipped_le1": 0,
     "disabled": 26,
-    "parsed": 119,
+    "parsed": 131,
     "expected": null,
     "count_match": null
    },
    {
     "id": 4,
     "name": "處理器 CPU",
-    "declared": 34,
+    "declared": 33,
     "skipped_le1": 0,
     "disabled": 1,
-    "parsed": 34,
-    "expected": 34,
+    "parsed": 33,
+    "expected": 33,
     "count_match": true
    },
    {
@@ -61192,11 +61287,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 764,
+    "declared": 763,
     "skipped_le1": 0,
-    "disabled": 134,
-    "parsed": 764,
-    "expected": 764,
+    "disabled": 137,
+    "parsed": 763,
+    "expected": 763,
     "count_match": true
    },
    {

@@ -1,6 +1,125 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/24 12:07",
+   "prev_quote_date": "2026/12/24 10:58",
+   "fetched_at": "2026-12-24T12:09:59+08:00",
+   "total_items": 6434,
+   "prev_total_items": 6423,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【組合優惠】｛MSI Infinite S3 14NVNL5 3484TW｝+｛MSI MAG 274QRFW E20｝",
+     "price": 49900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【分析師】U5 250K/B860/32G DDR5/1TB SSD/850W電供/RTX5060",
+     "price": 49900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【分析師】U5 250K/B860/32G DDR5/1TB SSD/850W電供/RTX5070",
+     "price": 64300,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【創作者】U7 270K/Z890/32G DDR5/1TB SSD/850W電供/RTX5060",
+     "price": 57900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【創作者】U7 270K/Z890/32G DDR5/1TB SSD/850W電供/RTX5070",
+     "price": 72400,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【探索者】R7 9800X3D/X870/32G DDR5/1TB SSD/850W電供/RTX5060",
+     "price": 59900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【探索者】R7 9800X3D/X870/32G DDR5/1TB SSD/850W電供/RTX5070",
+     "price": 74400,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【研究院】U7 270K/B860/32G DDR5/1TB SSD/850W電供/RTX5060",
+     "price": 56900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【研究院】U7 270K/B860/32G DDR5/1TB SSD/850W電供/RTX5070TI",
+     "price": 92900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【精算師】R7 7800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5060",
+     "price": 54900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【精算師】R7 7800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5070",
+     "price": 69300,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【設計家】R7 9800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5060",
+     "price": 57900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【設計家】R7 9800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5070TI",
+     "price": 93900,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /帶內顯.K版無扇【代理盒裝】",
+     "price": 21500,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
+     "price": 4990,
+     "discount": 0
+    }
+   ],
+   "price_changed": [],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/24 10:58",
    "prev_quote_date": "2026/12/23 17:37",
    "fetched_at": "2026-12-24T11:06:35+08:00",
