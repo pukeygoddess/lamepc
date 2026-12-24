@@ -1,6 +1,48 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/24 12:50",
+   "prev_quote_date": "2026/12/24 12:07",
+   "fetched_at": "2026-12-24T13:10:56+08:00",
+   "total_items": 6432,
+   "prev_total_items": 6434,
+   "added": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "HP OmniBook 3 Core 5-325/16G/512G/16吋/ 冰川銀｛16-bs0017TU｝",
+     "price": 39900,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/96G/4T/18吋 天龍座｛A2WJ-1215TW｝",
+     "price": 229900,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛LG UltraGear 45GX950A-B｝〈2H1P1C/OLED曲面/800R/含喇叭/HDR400/5K-165Hz/WFHD-330Hz 雙模式",
+     "price": 49900,
+     "discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛華碩 TUF Gaming VG279Q5A-W｝〈2H1P/IPS/200Hz/含喇叭/HDR10/白色〉【9成新 拆封品】",
+     "price": 3190,
+     "discount": 0
+    }
+   ],
+   "price_changed": [],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/24 12:07",
    "prev_quote_date": "2026/12/24 10:58",
    "fetched_at": "2026-12-24T12:09:59+08:00",

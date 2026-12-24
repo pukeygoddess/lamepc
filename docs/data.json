@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/24 12:07",
- "fetched_at": "2026-12-24T12:09:59+08:00",
+ "quote_date": "2026/12/24 12:50",
+ "fetched_at": "2026-12-24T13:10:56+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -4680,14 +4680,6 @@
        "flags": [
         "酷幣3900"
        ]
-      },
-      {
-       "name": "微星 Titan 18 HX Ultra 9-290HX+/RTX5090/96G/4T/18吋 天龍座｛A2WJ-1215TW｝",
-       "price": 229900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       }
      ]
     },
@@ -4772,6 +4764,14 @@
       {
        "name": "HP OmniBook 3 Core 5-120U/16G/512G/16吋 冰川銀｛16-bu0029TU｝",
        "price": 34900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "HP OmniBook 3 Core 5-325/16G/512G/16吋/ 冰川銀｛16-bs0017TU｝",
+       "price": 39900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -26405,22 +26405,6 @@
        "name": "｛三星 Smart M7 S43FM703UC-FollowMe Pro｝〈2H1C/VA/含喇叭/HDR10/白色〉移動式智慧聯網螢幕組",
        "price": 16800,
        "list_price": 17600,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      }
-     ]
-    },
-    {
-     "label": "45吋(5120x2160)(21:9)〈亮暗點保固視廠商保固條款而定〉",
-     "items": [
-      {
-       "name": "｛LG UltraGear 45GX950A-B｝〈2H1P1C/OLED曲面/800R/含喇叭/HDR400/5K-165Hz/WFHD-330Hz 雙模式",
-       "price": 49900,
-       "list_price": 52900,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -60728,14 +60712,6 @@
        "flags": []
       },
       {
-       "name": "｛華碩 TUF Gaming VG279Q5A-W｝〈2H1P/IPS/200Hz/含喇叭/HDR10/白色〉【9成新 拆封品】",
-       "price": 3190,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛華碩 ProArt PA278QGV｝〈1H1P/IPS/120Hz/含喇叭/無亮點〉可升降旋轉【左下角暗點】",
        "price": 4990,
        "list_price": null,
@@ -61026,8 +61002,8 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6552,
-  "skipped_le1_total": 15,
+  "item_count": 6550,
+  "skipped_le1_total": 14,
   "arrays_found": {
    "c": [
     1,
@@ -61162,7 +61138,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798085258,
+  "ftime": 1798087849,
   "categories": [
    {
     "id": 1,
@@ -61177,8 +61153,8 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 343,
-    "skipped_le1": 7,
+    "declared": 342,
+    "skipped_le1": 6,
     "disabled": 83,
     "parsed": 336,
     "expected": 336,
@@ -61287,11 +61263,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 763,
+    "declared": 762,
     "skipped_le1": 0,
     "disabled": 137,
-    "parsed": 763,
-    "expected": 763,
+    "parsed": 762,
+    "expected": 762,
     "count_match": true
    },
    {
@@ -61457,11 +61433,11 @@
    {
     "id": 30,
     "name": "福利品出清",
-    "declared": 39,
+    "declared": 38,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 39,
-    "expected": 39,
+    "parsed": 38,
+    "expected": 38,
     "count_match": true
    }
   ],
