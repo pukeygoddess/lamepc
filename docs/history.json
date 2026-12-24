@@ -1,6 +1,217 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/24 15:37",
+   "prev_quote_date": "2026/12/24 13:52",
+   "fetched_at": "2026-12-24T17:08:22+08:00",
+   "total_items": 6432,
+   "prev_total_items": 6432,
+   "added": [
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白 *活動到12/31",
+     "price": 17490,
+     "discount": 190
+    }
+   ],
+   "removed": [
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白",
+     "price": 18990,
+     "discount": 190
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870E CARBON WIFI｝/ATX/5G+2.5G+Wi-Fi7/18+2+1相*任搭到12/27止",
+     "old": 15490,
+     "new": 14350,
+     "diff": -1140,
+     "pct": -7.36,
+     "old_discount": 500,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B550M GAMING X WIFI6｝M-ATX/LAN 1G+無線/註五年/5+3相 *優惠至12/31",
+     "old": 3490,
+     "new": 3300,
+     "diff": -190,
+     "pct": -5.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060 GAMING OC V2 8G｝2602MHz/28cm/三風扇/註冊五年",
+     "old": 18490,
+     "new": 17490,
+     "diff": -1000,
+     "pct": -5.41,
+     "old_discount": 500,
+     "new_discount": 500
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M GAMING PLUS WIFI DDR4｝M-ATX/1G+無線/註五年/4+1+1相*優惠到12/31",
+     "old": 3790,
+     "new": 3600,
+     "diff": -190,
+     "pct": -5.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060Ti GAMING OC 8G｝2647MHz/28cm/三風扇/註冊五年保*任搭優惠中",
+     "old": 21990,
+     "new": 20990,
+     "diff": -1000,
+     "pct": -4.55,
+     "old_discount": 500,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850M EDGE TI MAX WIFI｝M-ATX/5G+Wi-Fi7/註五年/14+2+1相*任搭優惠12/27止",
+     "old": 8690,
+     "new": 8350,
+     "diff": -340,
+     "pct": -3.91,
+     "old_discount": 190,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850 EDGE TI WIFI｝/ATX/5G+Wi-Fi7/雪白版/14+2+1相*任搭優惠12/27止",
+     "old": 8690,
+     "new": 8350,
+     "diff": -340,
+     "pct": -3.91,
+     "old_discount": 290,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI MPG 321URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1〉PD 90W",
+     "old": 19900,
+     "new": 20588,
+     "diff": 688,
+     "pct": 3.46,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MAG X870E TOMAHAWK WIFI｝/ATX/5G+Wi-Fi7/14+2+1相",
+     "old": 11990,
+     "new": 11600,
+     "diff": -390,
+     "pct": -3.25,
+     "old_discount": 290,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛DELL U2725QE｝〈1H1P1C/IPS/120Hz/HDR600/HDMI 2.1/無亮點/四年保〉RJ-45介面.可升降旋轉",
+     "old": 24888,
+     "new": 24111,
+     "diff": -777,
+     "pct": -3.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870I EDGE TI EVO WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相*任搭到12/27止",
+     "old": 12990,
+     "new": 12600,
+     "diff": -390,
+     "pct": -3.0,
+     "old_discount": 400,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870E EDGE TI WIFI｝/ATX/5G+Wi-Fi7/註五年/14+2+1相/銀白*任搭到12/27止",
+     "old": 12490,
+     "new": 12150,
+     "diff": -340,
+     "pct": -2.72,
+     "old_discount": 500,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060Ti WINDFORCE MAX OC 8G｝2587MHz/21cm/雙風扇/註四年*任搭優惠中",
+     "old": 19990,
+     "new": 19490,
+     "diff": -500,
+     "pct": -2.5,
+     "old_discount": 500,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060Ti EAGLE OC 8G｝2617MHz/22cm/雙風扇/註冊五年保*任搭優惠中",
+     "old": 20490,
+     "new": 19990,
+     "diff": -500,
+     "pct": -2.44,
+     "old_discount": 500,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "三星 Samsung T7 Shield SSD碟 2TB(奶茶棕)Type-C傳輸 讀取1050MB/s 三年保",
+     "old_name": "三星 Samsung T7 Shield SSD碟 2TB(奶茶棕)Type-C傳輸 讀取1050MB/s~加送玻璃杯~",
+     "price": 12988,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "三星 Samsung T7 Shield SSD碟 2TB(星空黑)Type-C傳輸 讀取1050MB/s 三年保",
+     "old_name": "三星 Samsung T7 Shield SSD碟 2TB(星空黑)Type-C傳輸 讀取1050MB/s~加送玻璃杯~",
+     "price": 11988,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "三星 Samsung T7 Shield SSD碟 2TB(靛青藍)Type-C傳輸 讀取1050MB/s 三年保",
+     "old_name": "三星 Samsung T7 Shield SSD碟 2TB(靛青藍)Type-C傳輸 讀取1050MB/s~加送玻璃杯~",
+     "price": 11988,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/24 13:52",
    "prev_quote_date": "2026/12/24 12:50",
    "fetched_at": "2026-12-24T14:05:20+08:00",

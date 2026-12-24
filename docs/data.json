@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/24 13:52",
- "fetched_at": "2026-12-24T14:05:20+08:00",
+ "quote_date": "2026/12/24 15:37",
+ "fetched_at": "2026-12-24T17:08:22+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -7019,7 +7019,7 @@
       },
       {
        "name": "｛技嘉 B760M GAMING PLUS WIFI DDR4｝M-ATX/1G+無線/註五年/4+1+1相*優惠到12/31",
-       "price": 3790,
+       "price": 3600,
        "list_price": null,
        "discount": 0,
        "watt": 125,
@@ -8435,7 +8435,7 @@
       },
       {
        "name": "｛技嘉 B550M GAMING X WIFI6｝M-ATX/LAN 1G+無線/註五年/5+3相 *優惠至12/31",
-       "price": 3490,
+       "price": 3300,
        "list_price": null,
        "discount": 0,
        "watt": 75,
@@ -9094,13 +9094,11 @@
       },
       {
        "name": "｛微星 MPG B850M EDGE TI MAX WIFI｝M-ATX/5G+Wi-Fi7/註五年/14+2+1相*任搭優惠12/27止",
-       "price": 8690,
+       "price": 8350,
        "list_price": null,
-       "discount": 190,
+       "discount": 0,
        "watt": 125,
-       "flags": [
-        "任搭折190"
-       ]
+       "flags": []
       },
       {
        "name": "｛微星 PRO B850-P WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
@@ -9142,13 +9140,11 @@
       },
       {
        "name": "｛微星 MPG B850 EDGE TI WIFI｝/ATX/5G+Wi-Fi7/雪白版/14+2+1相*任搭優惠12/27止",
-       "price": 8690,
+       "price": 8350,
        "list_price": null,
-       "discount": 290,
+       "discount": 0,
        "watt": 125,
-       "flags": [
-        "任搭折290"
-       ]
+       "flags": []
       },
       {
        "name": "｛華擎 B850M-X｝M-ATX/2.5G/註五年/2DIMM/6+1+1相",
@@ -9544,13 +9540,11 @@
       },
       {
        "name": "｛微星 MPG X870I EDGE TI EVO WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相*任搭到12/27止",
-       "price": 12990,
+       "price": 12600,
        "list_price": null,
-       "discount": 400,
+       "discount": 0,
        "watt": 125,
-       "flags": [
-        "任搭折400"
-       ]
+       "flags": []
       },
       {
        "name": "｛微星 PRO X870E-S EVO WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
@@ -9602,12 +9596,13 @@
       },
       {
        "name": "｛微星 MAG X870E TOMAHAWK WIFI｝/ATX/5G+Wi-Fi7/14+2+1相",
-       "price": 11990,
-       "list_price": null,
-       "discount": 290,
+       "price": 11600,
+       "list_price": 11990,
+       "discount": 0,
        "watt": 125,
        "flags": [
-        "任搭折290"
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -9622,23 +9617,19 @@
       },
       {
        "name": "｛微星 MPG X870E EDGE TI WIFI｝/ATX/5G+Wi-Fi7/註五年/14+2+1相/銀白*任搭到12/27止",
-       "price": 12490,
+       "price": 12150,
        "list_price": null,
-       "discount": 500,
+       "discount": 0,
        "watt": 125,
-       "flags": [
-        "任搭折500"
-       ]
+       "flags": []
       },
       {
        "name": "｛微星 MPG X870E CARBON WIFI｝/ATX/5G+2.5G+Wi-Fi7/18+2+1相*任搭到12/27止",
-       "price": 15490,
+       "price": 14350,
        "list_price": null,
-       "discount": 500,
+       "discount": 0,
        "watt": 125,
-       "flags": [
-        "任搭折500"
-       ]
+       "flags": []
       },
       {
        "name": "｛微星 MEG X870E UNIFY-X MAX｝/ATX/5G+Wi-Fi7/註五年/18+2+1相",
@@ -14913,7 +14904,7 @@
        ]
       },
       {
-       "name": "三星 Samsung T7 Shield SSD碟 2TB(奶茶棕)Type-C傳輸 讀取1050MB/s~加送玻璃杯~",
+       "name": "三星 Samsung T7 Shield SSD碟 2TB(奶茶棕)Type-C傳輸 讀取1050MB/s 三年保",
        "price": 12988,
        "list_price": null,
        "discount": 0,
@@ -14921,26 +14912,20 @@
        "flags": []
       },
       {
-       "name": "三星 Samsung T7 Shield SSD碟 2TB(靛青藍)Type-C傳輸 讀取1050MB/s~加送玻璃杯~",
+       "name": "三星 Samsung T7 Shield SSD碟 2TB(靛青藍)Type-C傳輸 讀取1050MB/s 三年保",
        "price": 11988,
-       "list_price": 12988,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "三星 Samsung T7 Shield SSD碟 2TB(星空黑)Type-C傳輸 讀取1050MB/s~加送玻璃杯~",
+       "name": "三星 Samsung T7 Shield SSD碟 2TB(星空黑)Type-C傳輸 讀取1050MB/s 三年保",
        "price": 11988,
-       "list_price": 12988,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       }
      ]
     },
@@ -19567,17 +19552,19 @@
       },
       {
        "name": "｛技嘉 RTX5060 GAMING OC V2 8G｝2602MHz/28cm/三風扇/註冊五年",
-       "price": 18490,
-       "list_price": null,
+       "price": 17490,
+       "list_price": 18490,
        "discount": 500,
        "watt": 165,
        "flags": [
+        "價格異動",
+        "下殺",
         "任搭折500"
        ]
       },
       {
-       "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白",
-       "price": 18990,
+       "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白 *活動到12/31",
+       "price": 17490,
        "list_price": null,
        "discount": 190,
        "watt": 165,
@@ -19795,24 +19782,21 @@
       },
       {
        "name": "｛技嘉 RTX5060Ti WINDFORCE MAX OC 8G｝2587MHz/21cm/雙風扇/註四年*任搭優惠中",
-       "price": 19990,
+       "price": 19490,
        "list_price": null,
-       "discount": 500,
+       "discount": 0,
        "watt": 180,
        "flags": [
-        "熱賣",
-        "任搭折500"
+        "熱賣"
        ]
       },
       {
        "name": "｛技嘉 RTX5060Ti EAGLE OC 8G｝2617MHz/22cm/雙風扇/註冊五年保*任搭優惠中",
-       "price": 20490,
+       "price": 19990,
        "list_price": null,
-       "discount": 500,
+       "discount": 0,
        "watt": 180,
-       "flags": [
-        "任搭折500"
-       ]
+       "flags": []
       },
       {
        "name": "｛技嘉 RTX5060Ti EAGLE MAX OC 8G｝2617MHz/28cm/三風扇/註冊五年保",
@@ -19836,13 +19820,11 @@
       },
       {
        "name": "｛技嘉 RTX5060Ti GAMING OC 8G｝2647MHz/28cm/三風扇/註冊五年保*任搭優惠中",
-       "price": 21990,
+       "price": 20990,
        "list_price": null,
-       "discount": 500,
+       "discount": 0,
        "watt": 180,
-       "flags": [
-        "任搭折500"
-       ]
+       "flags": []
       },
       {
        "name": "｛技嘉 RTX5060Ti AERO OC 8G｝2647MHz/28cm/三風扇/註冊五年保/白",
@@ -24714,11 +24696,14 @@
       },
       {
        "name": "｛DELL U2725QE｝〈1H1P1C/IPS/120Hz/HDR600/HDMI 2.1/無亮點/四年保〉RJ-45介面.可升降旋轉",
-       "price": 24888,
-       "list_price": null,
+       "price": 24111,
+       "list_price": 24888,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛DELL Alienware AW2725Q｝〈2H1P/OLED/240Hz/HDR400/HDMI 2.1/無亮點〉可升降旋轉",
@@ -25431,7 +25416,7 @@
       },
       {
        "name": "｛MSI MPG 321URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1〉PD 90W",
-       "price": 19900,
+       "price": 20588,
        "list_price": 20888,
        "discount": 0,
        "watt": 0,
@@ -61137,7 +61122,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798091539,
+  "ftime": 1798097828,
   "categories": [
    {
     "id": 1,
