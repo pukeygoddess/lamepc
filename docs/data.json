@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/24 15:37",
- "fetched_at": "2026-12-24T17:08:22+08:00",
+ "quote_date": "2026/12/24 17:58",
+ "fetched_at": "2026-12-24T18:06:12+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -666,6 +666,14 @@
         "熱賣",
         "限購"
        ]
+      },
+      {
+       "name": "｛MSI CUBI N ADL 265BTW｝Intel N100 準系統 (RAM.DISK.OS選購) / 黑色",
+       "price": 6990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
       },
       {
        "name": "｛MSI CUBI N ADL 264BTW｝Intel N200 準系統 (RAM.DISK.OS選購) / 黑色",
@@ -4434,7 +4442,7 @@
       },
       {
        "name": "微星 Katana 15 HX i7-14650HX/RTX5060/16G/512G/15.6吋 黑｛C14WFOK-047TW｝",
-       "price": 59900,
+       "price": 56869,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -4878,11 +4886,14 @@
      "items": [
       {
        "name": "HP Victus Gaming i5-14450HX/RTX3050/16G/512G/15.6吋 黑｛15-fa2312TX｝",
-       "price": 37999,
-       "list_price": null,
+       "price": 34999,
+       "list_price": 37999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "HP HyperX OMEN i7-14650HX/RTX5060/16G/1T/15.3吋 究極黑｛15-ga0008TX｝",
@@ -9101,6 +9112,14 @@
        "flags": []
       },
       {
+       "name": "｛微星 PRO B850-S EVO WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
+       "price": 5390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 125,
+       "flags": []
+      },
+      {
        "name": "｛微星 PRO B850-P WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
        "price": 5990,
        "list_price": null,
@@ -13162,16 +13181,23 @@
        "flags": []
       },
       {
-       "name": "Toshiba 10TB【NAS碟】512M/7200轉/3年保｛HDWG71AAZSTA｝【限搭機】",
-       "price": 14899,
-       "list_price": 16900,
+       "name": "Toshiba 10TB【NAS碟】512M/7200轉/3年保｛HDWG71AAZSTA｝【少量到貨】",
+       "price": 16900,
+       "list_price": null,
        "discount": 0,
        "watt": 20,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺",
-        "限搭機"
+        "熱賣"
+       ]
+      },
+      {
+       "name": "Toshiba 10TB【NAS碟】512M/7200轉/3年保｛HDWG71AAZSTA｝【搭機價】",
+       "price": 14899,
+       "list_price": null,
+       "discount": 0,
+       "watt": 20,
+       "flags": [
+        "熱賣"
        ]
       },
       {
@@ -13202,6 +13228,22 @@
         "熱賣",
         "限搭機"
        ]
+      },
+      {
+       "name": "Toshiba 16TB【NAS碟】1024M/7200轉/3年保｛MN11ACA16TS｝裝機版【少量到貨】",
+       "price": 19990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 20,
+       "flags": []
+      },
+      {
+       "name": "Toshiba 16TB【NAS碟】1024M/7200轉/3年保｛MN11ACA16TS｝裝機版【搭機價】",
+       "price": 18990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 20,
+       "flags": []
       },
       {
        "name": "Toshiba 18TB【NAS碟】512M/7200轉/3年保｛HDWG51JAZSTA｝【限搭機】",
@@ -18096,7 +18138,7 @@
        "flags": []
       },
       {
-       "name": "｛Antec Ultra 360 ARGB 水冷｝多層次鏡面燈效冷頭/厚:5.2cm/3年【WXZ】",
+       "name": "｛Antec Ultra 360 ARGB 黑 水冷｝多層次鏡面燈效冷頭/厚:5.2cm/3年【WXZ】",
        "price": 1490,
        "list_price": null,
        "discount": 0,
@@ -30655,6 +30697,16 @@
      "label": "安鈦克 Antec 機殼",
      "items": [
       {
+       "name": "｛Antec DP505 白｝顯卡37.5/U高17/玻璃透側/E-ATX 送darkFlash DM12 Pro(白)風扇*1",
+       "price": 1590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "｛Antec CX200M 定光RGB 黑｝顯卡長33/CPU高16.4/風扇*5/全景玻璃透側/M-ATX",
        "price": 1390,
        "list_price": null,
@@ -30703,14 +30755,20 @@
        "flags": []
       },
       {
-       "name": "｛Antec DP505 白｝顯卡37.5/U高17/玻璃透側/E-ATX 送darkFlash DM12 Pro(白)風扇*1",
+       "name": "｛Antec C2M ARGB 黑｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX",
        "price": 1590,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
+      },
+      {
+       "name": "｛Antec C2M ARGB 白｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX",
+       "price": 1690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
       },
       {
        "name": "｛Antec FLUX M｝顯卡長40.5/CPU高17.5/風扇*6/玻璃透側/分艙設計/M-ATX",
@@ -30753,7 +30811,7 @@
        "flags": []
       },
       {
-       "name": "｛Antec FLUX PRO 黑｝顯卡長45.5/U高19/溫度顯示/胡桃木混搭面板/玻璃透側/E-ATX",
+       "name": "｛Antec FLUX PRO 黑｝顯卡長45.5/U高19/溫度顯示/胡桃木飾板/玻璃透側/E-ATX",
        "price": 4990,
        "list_price": null,
        "discount": 0,
@@ -30761,7 +30819,7 @@
        "flags": []
       },
       {
-       "name": "｛Antec FLUX PRO 白｝顯卡長45.5/U高19/溫度顯示/樺木混搭面板/玻璃透側/E-ATX",
+       "name": "｛Antec FLUX PRO 白｝顯卡長45.5/U高19/溫度顯示/樺木飾板/玻璃透側/E-ATX",
        "price": 4990,
        "list_price": null,
        "discount": 0,
@@ -30777,22 +30835,6 @@
        "flags": [
         "熱賣"
        ]
-      },
-      {
-       "name": "｛Antec C2M ARGB 黑｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX",
-       "price": 1590,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Antec C2M ARGB 白｝顯卡長41.5/CPU高16.5/全景玻璃透側/M-ATX",
-       "price": 1690,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       },
       {
        "name": "｛Antec C3 ARGB 黑｝顯卡長41.5/CPU高16/全景玻璃透側/ATX",
@@ -36269,7 +36311,9 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛保銳 Cyberbron II 700W｝雙8/銅牌/直出扁線/主日系/5年",
@@ -45365,75 +45409,93 @@
       },
       {
        "name": "｛irocks T03｝ 電競椅(灰)/高彈力網布/3D扶手/四級氣壓棒/兩年保",
-       "price": 9590,
+       "price": 8990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛Irocks T03 Neo｝ 電競椅(白框灰布)/高彈力網布/4D扶手/3D可調頭枕",
-       "price": 9590,
+       "price": 8990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛Irocks T03 Neo｝ 電競椅(黑)/高彈力網布/4D扶手/3D可調頭枕",
-       "price": 9590,
+       "price": 8990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T05｝ 電競椅(黑)/尼龍網布/金屬托盤/27°可調椅背/4D/五年保",
-       "price": 14500,
+       "price": 13500,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T05｝ 電競椅(灰)/尼龍網布/金屬托盤/27°可調椅背/4D/五年保",
-       "price": 14500,
+       "price": 13500,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T05 Plus｝ 電競椅(黑)/人性化托盤改良/尼龍網布/可調椅背/4D/五年保",
-       "price": 15800,
+       "price": 14800,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T05 Plus｝ 電競椅(灰)/人性化托盤改良/尼龍網布/可調椅背/4D/五年保",
-       "price": 15800,
+       "price": 14800,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T07｝ 電競椅(黑)/傾仰21度/高彈力網布/4D/五星椅腳/四級桿/兩年保",
-       "price": 11500,
+       "price": 9900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T07｝ 電競椅(灰)/傾仰21度/高彈力網布/4D/五星椅腳/四級桿/兩年保",
-       "price": 11500,
+       "price": 9900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T07-SE｝電競椅(琥珀白)/傾仰21度/高彈力網布/4D/五星椅腳/四級桿/兩年保",
@@ -45557,67 +45619,83 @@
       },
       {
        "name": "｛irocks T09｝ 電競椅-質感布面/鋼製骨架/4D/Z字托盤/五星椅腳/PU椅輪/一年保",
-       "price": 8990,
+       "price": 7990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T22｝旗艦級電競椅(黑)/寬版舒適泡棉坐墊/磁吸記憶棉頭枕/4D大面積扶手",
-       "price": 8990,
+       "price": 8541,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T22｝旗艦級電競椅(藍)/寬版舒適泡棉坐墊/磁吸記憶棉頭枕/4D大面積扶手",
-       "price": 8990,
+       "price": 8541,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T22｝旗艦級電競椅(灰)/寬版舒適泡棉坐墊/磁吸記憶棉頭枕/4D大面積扶手",
-       "price": 8990,
+       "price": 8541,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T25NS｝電競椅(黑)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/高強度尼龍椅腳",
-       "price": 10900,
+       "price": 9900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T25NS｝電競椅(灰)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/高強度尼龍椅腳",
+       "price": 9900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛irocks T25ES｝電競椅(黑)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/鋁合金椅腳",
        "price": 10900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛irocks T25ES｝電競椅(黑)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/鋁合金椅腳",
-       "price": 11900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T25ES｝電競椅(灰)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/鋁合金椅腳",
-       "price": 11900,
+       "price": 10900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T27｝電競椅(黑色)/雲岩網布/4D多段頭枕-扶手/三段追蹤腰靠",
@@ -45685,43 +45763,53 @@
       },
       {
        "name": "｛irocks T28 Plus｝電競椅-貓抓布 布面(灰色)/防潑水/4D/PU穩重椅輪/特殊編織布料",
-       "price": 9900,
+       "price": 8990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T28 Plus｝電競椅-貓抓布 布面(米色)/防潑水/4D/PU穩重椅輪/特殊編織布料",
-       "price": 9900,
+       "price": 8990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T28 Plus｝電競椅-貓抓布 布面(孔雀綠)/防潑水/4D/PU穩重椅輪/特殊編織布料",
+       "price": 8990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛irocks T29｝旗艦工學電競椅(黑色)/4D/寬版坐墊/彈性針織布面/防水/防污/防油/磁吸記憶棉頸枕",
        "price": 9900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛irocks T29｝旗艦工學電競椅(黑色)/4D/寬版坐墊/彈性針織布面/防水/防污/防油/磁吸記憶棉頸枕",
-       "price": 10900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛irocks T29｝旗艦工學電競椅(灰色)/4D/寬版坐墊/彈性針織布面/防水/防污/防油/磁吸記憶棉頸枕",
-       "price": 10900,
+       "price": 9900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛iRocks x hololive｝白上吹雪 聯名款 T29 人體工學椅/水盾革皮面 親膚/耐磨/防刮",
@@ -50684,6 +50772,50 @@
    "name": "IP分享器｜網卡｜網通設備",
    "groups": [
     {
+     "label": "【網通促銷專區】",
+     "items": [
+      {
+       "name": "｛ZyXEL合勤 USG Lite 60AX｝AX6000/2*2.5Gb/4*1Gb/支援防火牆/內建基礎資安防禦",
+       "price": 5927,
+       "list_price": 5990,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛TP-LINK Archer BE805｝BE19000/Wi-Fi 7/三頻/320MHz頻道/2*10Gb/4*1Gb",
+       "price": 12999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛TP-LINK Archer GE800｝BE19000/Wi-Fi 7/三頻/8*隱藏天線/2*10Gb/遊戲加速技術",
+       "price": 16999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛TP-LINK Deco BE85 兩入組｝BE22000/三頻/Mesh WiFi 7/2.5Gb*2/10Gb*2",
+       "price": 32999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      }
+     ]
+    },
+    {
      "label": "智慧家庭 (Tapo T110 T100 須搭配 Tapo 智慧網關)",
      "items": [
       {
@@ -50752,7 +50884,7 @@
       },
       {
        "name": "｛TP-LINK Tapo H110｝ 智慧紅外線與IoT網關 兩入價",
-       "price": 1200,
+       "price": 1298,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -50904,7 +51036,7 @@
       },
       {
        "name": "｛ZyXEL合勤 XGN100C｝【10Gb】單埠網路卡 / RJ45 / PCIe介面",
-       "price": 1520,
+       "price": 1699,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -51677,16 +51809,6 @@
        "flags": []
       },
       {
-       "name": "｛MERCUSYS水星 MB115-4G｝300M/四天線/3*100M/4G LTE 無線路由器",
-       "price": 1199,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
        "name": "｛MERCUSYS水星 MT110｝150M/行動WiFi/4G LTE/內含2200mAh電池方便攜帶",
        "price": 969,
        "list_price": null,
@@ -52422,7 +52544,7 @@
        "flags": []
       },
       {
-       "name": "｛華碩 ZENWIFI XD4 Plus 兩入組｝AX1800/AX Mesh/隱藏雙天線/可壁掛-[內洽驚喜價]",
+       "name": "｛華碩 ZENWIFI XD4 Plus 兩入組｝AX1800/AX Mesh/隱藏雙天線/可壁掛",
        "price": 3999,
        "list_price": null,
        "discount": 0,
@@ -60986,8 +61108,8 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6550,
-  "skipped_le1_total": 14,
+  "item_count": 6558,
+  "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
     1,
@@ -61122,16 +61244,16 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798097828,
+  "ftime": 1798106315,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 174,
+    "declared": 175,
     "skipped_le1": 0,
-    "disabled": 68,
-    "parsed": 174,
-    "expected": 174,
+    "disabled": 69,
+    "parsed": 175,
+    "expected": 175,
     "count_match": true
    },
    {
@@ -61167,11 +61289,11 @@
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 331,
+    "declared": 332,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 331,
-    "expected": 331,
+    "parsed": 332,
+    "expected": 332,
     "count_match": true
    },
    {
@@ -61197,11 +61319,11 @@
    {
     "id": 8,
     "name": "2.5/3.5 傳統內接硬碟HDD",
-    "declared": 91,
+    "declared": 94,
     "skipped_le1": 0,
     "disabled": 2,
-    "parsed": 91,
-    "expected": 91,
+    "parsed": 94,
+    "expected": 94,
     "count_match": true
    },
    {
@@ -61269,7 +61391,7 @@
     "name": "電源供應器",
     "declared": 357,
     "skipped_le1": 0,
-    "disabled": 32,
+    "disabled": 33,
     "parsed": 357,
     "expected": 357,
     "count_match": true
@@ -61287,8 +61409,8 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 723,
-    "skipped_le1": 4,
+    "declared": 724,
+    "skipped_le1": 5,
     "disabled": 129,
     "parsed": 719,
     "expected": 719,
@@ -61307,11 +61429,11 @@
    {
     "id": 19,
     "name": "IP分享器｜網卡｜網通設備",
-    "declared": 253,
+    "declared": 256,
     "skipped_le1": 0,
-    "disabled": 8,
-    "parsed": 253,
-    "expected": 253,
+    "disabled": 12,
+    "parsed": 256,
+    "expected": 256,
     "count_match": true
    },
    {

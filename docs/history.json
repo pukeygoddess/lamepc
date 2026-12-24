@@ -1,6 +1,395 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/24 17:58",
+   "prev_quote_date": "2026/12/24 15:37",
+   "fetched_at": "2026-12-24T18:06:12+08:00",
+   "total_items": 6436,
+   "prev_total_items": 6432,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI N ADL 265BTW｝Intel N100 準系統 (RAM.DISK.OS選購) / 黑色",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 PRO B850-S EVO WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
+     "price": 5390,
+     "discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "Toshiba 10TB【NAS碟】512M/7200轉/3年保｛HDWG71AAZSTA｝【少量到貨】",
+     "price": 16900,
+     "discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "Toshiba 16TB【NAS碟】1024M/7200轉/3年保｛MN11ACA16TS｝裝機版【少量到貨】",
+     "price": 19990,
+     "discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "Toshiba 16TB【NAS碟】1024M/7200轉/3年保｛MN11ACA16TS｝裝機版【搭機價】",
+     "price": 18990,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛MERCUSYS水星 MB115-4G｝300M/四天線/3*100M/4G LTE 無線路由器",
+     "price": 1199,
+     "discount": 100
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T07｝ 電競椅(黑)/傾仰21度/高彈力網布/4D/五星椅腳/四級桿/兩年保",
+     "old": 11500,
+     "new": 9900,
+     "diff": -1600,
+     "pct": -13.91,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T07｝ 電競椅(灰)/傾仰21度/高彈力網布/4D/五星椅腳/四級桿/兩年保",
+     "old": 11500,
+     "new": 9900,
+     "diff": -1600,
+     "pct": -13.91,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛ZyXEL合勤 XGN100C｝【10Gb】單埠網路卡 / RJ45 / PCIe介面",
+     "old": 1520,
+     "new": 1699,
+     "diff": 179,
+     "pct": 11.78,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T09｝ 電競椅-質感布面/鋼製骨架/4D/Z字托盤/五星椅腳/PU椅輪/一年保",
+     "old": 8990,
+     "new": 7990,
+     "diff": -1000,
+     "pct": -11.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T28 Plus｝電競椅-貓抓布 布面(灰色)/防潑水/4D/PU穩重椅輪/特殊編織布料",
+     "old": 9900,
+     "new": 8990,
+     "diff": -910,
+     "pct": -9.19,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T28 Plus｝電競椅-貓抓布 布面(米色)/防潑水/4D/PU穩重椅輪/特殊編織布料",
+     "old": 9900,
+     "new": 8990,
+     "diff": -910,
+     "pct": -9.19,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T28 Plus｝電競椅-貓抓布 布面(孔雀綠)/防潑水/4D/PU穩重椅輪/特殊編織布料",
+     "old": 9900,
+     "new": 8990,
+     "diff": -910,
+     "pct": -9.19,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T25NS｝電競椅(黑)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/高強度尼龍椅腳",
+     "old": 10900,
+     "new": 9900,
+     "diff": -1000,
+     "pct": -9.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T25NS｝電競椅(灰)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/高強度尼龍椅腳",
+     "old": 10900,
+     "new": 9900,
+     "diff": -1000,
+     "pct": -9.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T29｝旗艦工學電競椅(黑色)/4D/寬版坐墊/彈性針織布面/防水/防污/防油/磁吸記憶棉頸枕",
+     "old": 10900,
+     "new": 9900,
+     "diff": -1000,
+     "pct": -9.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T29｝旗艦工學電競椅(灰色)/4D/寬版坐墊/彈性針織布面/防水/防污/防油/磁吸記憶棉頸枕",
+     "old": 10900,
+     "new": 9900,
+     "diff": -1000,
+     "pct": -9.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T25ES｝電競椅(黑)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/鋁合金椅腳",
+     "old": 11900,
+     "new": 10900,
+     "diff": -1000,
+     "pct": -8.4,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T25ES｝電競椅(灰)/高彈力網布/2D腰靠/5D後仰聯動扶手/舒適腳靠/鋁合金椅腳",
+     "old": 11900,
+     "new": 10900,
+     "diff": -1000,
+     "pct": -8.4,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK Tapo H110｝ 智慧紅外線與IoT網關 兩入價",
+     "old": 1200,
+     "new": 1298,
+     "diff": 98,
+     "pct": 8.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "HP Victus Gaming i5-14450HX/RTX3050/16G/512G/15.6吋 黑｛15-fa2312TX｝",
+     "old": 37999,
+     "new": 34999,
+     "diff": -3000,
+     "pct": -7.89,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T05｝ 電競椅(黑)/尼龍網布/金屬托盤/27°可調椅背/4D/五年保",
+     "old": 14500,
+     "new": 13500,
+     "diff": -1000,
+     "pct": -6.9,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T05｝ 電競椅(灰)/尼龍網布/金屬托盤/27°可調椅背/4D/五年保",
+     "old": 14500,
+     "new": 13500,
+     "diff": -1000,
+     "pct": -6.9,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T05 Plus｝ 電競椅(黑)/人性化托盤改良/尼龍網布/可調椅背/4D/五年保",
+     "old": 15800,
+     "new": 14800,
+     "diff": -1000,
+     "pct": -6.33,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T05 Plus｝ 電競椅(灰)/人性化托盤改良/尼龍網布/可調椅背/4D/五年保",
+     "old": 15800,
+     "new": 14800,
+     "diff": -1000,
+     "pct": -6.33,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T03｝ 電競椅(灰)/高彈力網布/3D扶手/四級氣壓棒/兩年保",
+     "old": 9590,
+     "new": 8990,
+     "diff": -600,
+     "pct": -6.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Irocks T03 Neo｝ 電競椅(白框灰布)/高彈力網布/4D扶手/3D可調頭枕",
+     "old": 9590,
+     "new": 8990,
+     "diff": -600,
+     "pct": -6.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Irocks T03 Neo｝ 電競椅(黑)/高彈力網布/4D扶手/3D可調頭枕",
+     "old": 9590,
+     "new": 8990,
+     "diff": -600,
+     "pct": -6.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "微星 Katana 15 HX i7-14650HX/RTX5060/16G/512G/15.6吋 黑｛C14WFOK-047TW｝",
+     "old": 59900,
+     "new": 56869,
+     "diff": -3031,
+     "pct": -5.06,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T22｝旗艦級電競椅(黑)/寬版舒適泡棉坐墊/磁吸記憶棉頭枕/4D大面積扶手",
+     "old": 8990,
+     "new": 8541,
+     "diff": -449,
+     "pct": -4.99,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T22｝旗艦級電競椅(藍)/寬版舒適泡棉坐墊/磁吸記憶棉頭枕/4D大面積扶手",
+     "old": 8990,
+     "new": 8541,
+     "diff": -449,
+     "pct": -4.99,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛irocks T22｝旗艦級電競椅(灰)/寬版舒適泡棉坐墊/磁吸記憶棉頭枕/4D大面積扶手",
+     "old": 8990,
+     "new": 8541,
+     "diff": -449,
+     "pct": -4.99,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "Toshiba 10TB【NAS碟】512M/7200轉/3年保｛HDWG71AAZSTA｝【搭機價】",
+     "old_name": "Toshiba 10TB【NAS碟】512M/7200轉/3年保｛HDWG71AAZSTA｝【限搭機】",
+     "price": 14899,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛Antec Ultra 360 ARGB 黑 水冷｝多層次鏡面燈效冷頭/厚:5.2cm/3年【WXZ】",
+     "old_name": "｛Antec Ultra 360 ARGB 水冷｝多層次鏡面燈效冷頭/厚:5.2cm/3年【WXZ】",
+     "price": 1490,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Antec FLUX PRO 白｝顯卡長45.5/U高19/溫度顯示/樺木飾板/玻璃透側/E-ATX",
+     "old_name": "｛Antec FLUX PRO 白｝顯卡長45.5/U高19/溫度顯示/樺木混搭面板/玻璃透側/E-ATX",
+     "price": 4990,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Antec FLUX PRO 黑｝顯卡長45.5/U高19/溫度顯示/胡桃木飾板/玻璃透側/E-ATX",
+     "old_name": "｛Antec FLUX PRO 黑｝顯卡長45.5/U高19/溫度顯示/胡桃木混搭面板/玻璃透側/E-ATX",
+     "price": 4990,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 ZENWIFI XD4 Plus 兩入組｝AX1800/AX Mesh/隱藏雙天線/可壁掛",
+     "old_name": "｛華碩 ZENWIFI XD4 Plus 兩入組｝AX1800/AX Mesh/隱藏雙天線/可壁掛-[內洽驚喜價]",
+     "price": 3999,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/24 15:37",
    "prev_quote_date": "2026/12/24 13:52",
    "fetched_at": "2026-12-24T17:08:22+08:00",
