@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/23 17:37",
- "fetched_at": "2026-12-23T18:06:02+08:00",
+ "quote_date": "2026/12/24 10:58",
+ "fetched_at": "2026-12-24T11:06:35+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -1930,6 +1930,14 @@
        "discount": 0,
        "watt": 0,
        "flags": []
+      },
+      {
+       "name": "【福利品】華碩 ROG Ultra 9-386H/RTX5060/32G/1T/16吋 鉑月銀｛GU606AM｝省$5222",
+       "price": 104777,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
       }
      ]
     },
@@ -2107,12 +2115,15 @@
        ]
       },
       {
-       "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝",
-       "price": 25900,
-       "list_price": null,
+       "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝▼下殺到 12/24 23:59",
+       "price": 24900,
+       "list_price": 25900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "Acer Aspire Lite Ultra 5-125H/32G/512G/15.6吋/銀｛AL15-74P-589G｝",
@@ -3471,6 +3482,14 @@
     {
      "label": "16 吋 華碩 TUF Gaming / ROG / Zephyrus 電競系列",
      "items": [
+      {
+       "name": "華碩 TUF Core 5 205H/RTX3050/16G/512G/16吋 月影灰｛FX607VJG-0123A205H｝",
+       "price": 37999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
       {
        "name": "華碩 TUF Core 5 210H/RTX4050/16G/512G/16吋 月影灰｛FX607VU-0103A210H｝",
        "price": 43999,
@@ -7755,14 +7774,11 @@
       },
       {
        "name": "｛華碩 PRIME Z890-P WIFI-CSM｝/ATX/2.5G+Wi-Fi7/註四年/14+1+2相",
-       "price": 6990,
-       "list_price": 7490,
+       "price": 7490,
+       "list_price": null,
        "discount": 0,
        "watt": 125,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛華碩 Z890 AYW GAMING WIFI W｝/ATX/2.5G+無線/註五年/白色/12+1+2相.獨家",
@@ -8363,16 +8379,6 @@
        "discount": 0,
        "watt": 75,
        "flags": []
-      },
-      {
-       "name": "｛華擎 B550M-ITX/ac｝ITX/1H1P/LAN 1G/ac+BT/註四年/8相",
-       "price": 3990,
-       "list_price": null,
-       "discount": 100,
-       "watt": 75,
-       "flags": [
-        "任搭折100"
-       ]
       },
       {
        "name": "｛華擎 B550M-HDV｝M-ATX/1A1D1H/LAN 1G/註四年/6相",
@@ -13063,12 +13069,14 @@
       },
       {
        "name": "Toshiba 10TB【NAS碟】512M/7200轉/3年保｛HDWG71AAZSTA｝【限搭機】",
-       "price": 16900,
-       "list_price": null,
+       "price": 14899,
+       "list_price": 16900,
        "discount": 0,
        "watt": 20,
        "flags": [
         "熱賣",
+        "價格異動",
+        "下殺",
         "限搭機"
        ]
       },
@@ -23060,6 +23068,14 @@
        "flags": []
       },
       {
+       "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
+       "price": 4990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛MSI PRO MAX 271QPHW E14｝〈2H1P1C/IPS/144Hz/含喇叭/白色〉可升降旋轉",
        "price": 5990,
        "list_price": null,
@@ -23672,15 +23688,12 @@
        ]
       },
       {
-       "name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/圓偏光護眼〉",
+       "name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/護眼圓偏光〉",
        "price": 4999,
-       "list_price": 6288,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛AOC Q27B36X｝〈1H1P/IPS/144Hz/HDR10〉",
@@ -23706,7 +23719,7 @@
        ]
       },
       {
-       "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
+       "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/護眼圓偏光/白色〉",
        "price": 7288,
        "list_price": null,
        "discount": 0,
@@ -24240,6 +24253,14 @@
       {
        "name": "｛華碩 ROG Strix XG27ACDMS｝〈1H1P1C/OLED/280Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 13888,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛華碩 ROG Strix XG27AQDNG｝〈2H1P/OLED/360Hz/HDR400/HDMI 2.1〉",
+       "price": 17888,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -35633,6 +35654,14 @@
       {
        "name": "｛酷碼 MWE BRONZE V2 450W｝銅牌/DC-DC+LLC/5年保/2020年版",
        "price": 1490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛酷碼 MWE GOLD V3 550W 黑色｝雙8/金牌/直出線/ATX3.1/5年",
+       "price": 1690,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -51567,14 +51596,13 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Archer NX200｝AX1800/1Gb/5G＆4G LTE 無線路由器▼下殺到 12/23 23:59",
-       "price": 7699,
-       "list_price": 7999,
-       "discount": 0,
+       "name": "｛TP-LINK Archer NX200｝AX1800/1Gb/5G＆4G LTE 無線路由器",
+       "price": 7999,
+       "list_price": null,
+       "discount": 500,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺"
+        "酷幣500"
        ]
       },
       {
@@ -51867,15 +51895,12 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Archer BE225｝BE3600/Wi-Fi 7/雙頻/4*天線/4*1Gb/2.5Gb▼下殺到 12/23 23:59",
-       "price": 2599,
-       "list_price": 2799,
+       "name": "｛TP-LINK Archer BE225｝BE3600/Wi-Fi 7/雙頻/4*天線/4*1Gb/2.5Gb",
+       "price": 2799,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛TP-LINK Archer BE230｝BE3600/Wi-Fi 7/雙頻/4*天線/3*1Gb/2.5Gb",
@@ -52244,26 +52269,20 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Deco BE22 三入組｝BE3600/雙頻/Mesh WiFi 7隱藏四天線/1Gb*2▼下殺到 12/23 23:59",
-       "price": 6499,
-       "list_price": 6799,
+       "name": "｛TP-LINK Deco BE22 三入組｝BE3600/雙頻/Mesh WiFi 7隱藏四天線/1Gb*2",
+       "price": 6799,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛TP-LINK Deco BE25 兩入組｝BE5000/雙頻/Mesh WiFi 7/隱藏四天線/2.5Gb*2▼下殺到 12/23 23:59",
-       "price": 5499,
-       "list_price": 5699,
+       "name": "｛TP-LINK Deco BE25 兩入組｝BE5000/雙頻/Mesh WiFi 7/隱藏四天線/2.5Gb*2",
+       "price": 5699,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛TP-LINK Deco BE25 三入組｝BE5000/雙頻/Mesh WiFi 7/隱藏四天線/2.5Gb*2",
@@ -52364,12 +52383,15 @@
        "flags": []
       },
       {
-       "name": "｛華碩 ZENWIFI BD5 三入組｝BE5000/Wi-Fi 7/雙頻/MESH/隱藏四天線/2.5Gb-[內洽驚喜價]",
-       "price": 7999,
-       "list_price": null,
+       "name": "｛華碩 ZENWIFI BD5 三入組｝BE5000/Wi-Fi 7/雙頻/MESH/隱藏四天線/2.5Gb▼下殺到 12/31 23:59",
+       "price": 7699,
+       "list_price": 7999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華碩 ZENWIFI BT8 單入組｝BE14000/Wi-Fi 7/三頻/MESH/隱藏八天線/2.5Gb",
@@ -52963,23 +52985,23 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Tapo C225｝Wi-Fi 攝影機 / 2K QHD / 四百萬畫素 星光全彩",
-       "price": 1399,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛TP-LINK Tapo C250｝Wi-Fi 攝影機 / 智慧AI偵測與通知 / 4K 8MP / AI自動變焦追蹤▼下殺到 12/23 23:59",
+       "name": "｛TP-LINK Tapo C225｝Wi-Fi 攝影機 / 2K QHD / 四百萬畫素 星光全彩▼下殺到 12/31 23:59",
        "price": 1299,
-       "list_price": 1499,
+       "list_price": 1399,
        "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺"
        ]
+      },
+      {
+       "name": "｛TP-LINK Tapo C250｝Wi-Fi 攝影機 / 智慧AI偵測與通知 / 4K 8MP / AI自動變焦追蹤",
+       "price": 1499,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
       },
       {
        "name": "｛TP-LINK Tapo C260｝Wi-Fi攝影機/4K/八百萬畫素/強化夜視功能/AI偵測",
@@ -53019,15 +53041,12 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Tapo C320WS｝Wi-Fi 戶外攝影機 / 防水防塵 / 2K QHD / 全彩夜視▼下殺到 12/23 23:59",
-       "price": 1399,
-       "list_price": 1499,
+       "name": "｛TP-LINK Tapo C320WS｝Wi-Fi 戶外攝影機 / 防水防塵 / 2K QHD / 全彩夜視",
+       "price": 1499,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛TP-LINK Tapo C520WS｝ Wi-Fi 戶外攝影機 / 防水防塵 / 2K QHD / 360°旋轉式 / 全彩夜視",
@@ -53096,12 +53115,15 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Tapo C560WS 戶外攝影機｝ / 4K 8MP /星光級全彩夜視 / 360度AI智慧追蹤",
-       "price": 3999,
-       "list_price": null,
+       "name": "｛TP-LINK Tapo C560WS 戶外攝影機｝ / 4K 8MP /星光級全彩夜視 / 360度AI智慧追蹤▼下殺到 12/31 23:59",
+       "price": 3699,
+       "list_price": 3999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛TP-LINK Tapo C460 KIT｝ 太陽能攝影機套組 /4K 8MP/磁吸式底座/AI 偵測/全彩夜視",
@@ -53130,15 +53152,12 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Tapo C660 KIT｝ 旋轉式攝影機套組 /4K 8MP/太陽能板/18 倍數碼變焦/AI追蹤▼下殺到 12/23 23:59",
-       "price": 5499,
-       "list_price": 5999,
+       "name": "｛TP-LINK Tapo C660 KIT｝ 旋轉式攝影機套組 /4K 8MP/太陽能板/18 倍數碼變焦/AI追蹤",
+       "price": 5999,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "【組合價】TP-LINK Tapo C660 KIT + Lexar High-Performance 633x 128G 記憶卡",
@@ -53149,12 +53168,15 @@
        "flags": []
       },
       {
-       "name": "｛TP-LINK Tapo C645D KIT｝ 雙鏡頭旋轉式碁套組 /2K 3MP/太陽能板/AI追蹤/IP65",
-       "price": 5999,
-       "list_price": null,
+       "name": "｛TP-LINK Tapo C645D KIT｝ 雙鏡頭旋轉式碁套組 /2K 3MP/太陽能板/AI追蹤/IP65▼下殺到 12/31 23:59",
+       "price": 5499,
+       "list_price": 5999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "【組合價】TP-LINK Tapo C645D KIT + Lexar High-Performance 633x 128G 記憶卡",
@@ -53748,14 +53770,6 @@
     {
      "label": "群暉 Synology【原廠擴充配件/儲存硬碟/記憶體】",
      "items": [
-      {
-       "name": "｛Synology D4NS01-4G｝SODIMM (適用:DS225+/DS425+)支援型號→",
-       "price": 8300,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
       {
        "name": "｛Synology D4ES04-4G｝ECC SODIMM (適用:DS925+/DS725+)支援型號→",
        "price": 12750,
@@ -56184,16 +56198,6 @@
        ]
       },
       {
-       "name": "｛羅技 G Pro X｝專業電競耳麥/有線/PRO-G 50單體/DTS",
-       "price": 3990,
-       "list_price": null,
-       "discount": 250,
-       "watt": 0,
-       "flags": [
-        "酷幣250"
-       ]
-      },
-      {
        "name": "｛羅技 G Pro X 2 Lightspeed｝無線電競耳機(黑)/有線/2.4g/藍牙/石墨烯單體/Blue Voice技術",
        "price": 5490,
        "list_price": null,
@@ -57046,7 +57050,7 @@
       },
       {
        "name": "｛CyberSLIM U3HUB4｝【4Port/USB5G】USB(4A) / 白",
-       "price": 199,
+       "price": 219,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -59813,7 +59817,7 @@
       },
       {
        "name": "｛3C Pig DV-V｝DVI-D(公) to VGA(母) 主動式轉接頭 / 轉換數位DVI為類比VGA訊號",
-       "price": 180,
+       "price": 170,
        "list_price": 220,
        "discount": 0,
        "watt": 0,
@@ -60927,8 +60931,8 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6539,
-  "skipped_le1_total": 13,
+  "item_count": 6541,
+  "skipped_le1_total": 14,
   "arrays_found": {
    "c": [
     1,
@@ -61063,7 +61067,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798018640,
+  "ftime": 1798081122,
   "categories": [
    {
     "id": 1,
@@ -61078,11 +61082,11 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 339,
-    "skipped_le1": 5,
-    "disabled": 80,
-    "parsed": 334,
-    "expected": 334,
+    "declared": 342,
+    "skipped_le1": 6,
+    "disabled": 83,
+    "parsed": 336,
+    "expected": 336,
     "count_match": true
    },
    {
@@ -61108,11 +61112,11 @@
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 332,
+    "declared": 331,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 332,
-    "expected": 332,
+    "parsed": 331,
+    "expected": 331,
     "count_match": true
    },
    {
@@ -61188,11 +61192,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 762,
+    "declared": 764,
     "skipped_le1": 0,
-    "disabled": 133,
-    "parsed": 762,
-    "expected": 762,
+    "disabled": 134,
+    "parsed": 764,
+    "expected": 764,
     "count_match": true
    },
    {
@@ -61208,11 +61212,11 @@
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 356,
+    "declared": 357,
     "skipped_le1": 0,
     "disabled": 32,
-    "parsed": 356,
-    "expected": 356,
+    "parsed": 357,
+    "expected": 357,
     "count_match": true
    },
    {
@@ -61258,11 +61262,11 @@
    {
     "id": 20,
     "name": "網路NAS｜網路IPCAM",
-    "declared": 106,
+    "declared": 105,
     "skipped_le1": 0,
     "disabled": 12,
-    "parsed": 106,
-    "expected": 106,
+    "parsed": 105,
+    "expected": 105,
     "count_match": true
    },
    {
@@ -61278,11 +61282,11 @@
    {
     "id": 22,
     "name": "喇叭｜耳機｜麥克風",
-    "declared": 225,
+    "declared": 224,
     "skipped_le1": 1,
     "disabled": 24,
-    "parsed": 224,
-    "expected": 224,
+    "parsed": 223,
+    "expected": 223,
     "count_match": true
    },
    {
@@ -61360,7 +61364,7 @@
     "name": "福利品出清",
     "declared": 39,
     "skipped_le1": 0,
-    "disabled": 4,
+    "disabled": 5,
     "parsed": 39,
     "expected": 39,
     "count_match": true
