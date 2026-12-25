@@ -1,6 +1,172 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/25 14:53",
+   "prev_quote_date": "2026/12/25 13:15",
+   "fetched_at": "2026-12-25T15:30:06+08:00",
+   "total_items": 6451,
+   "prev_total_items": 6437,
+   "added": [
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /帶內顯.K版無扇【代理盒裝】",
+     "price": 21500,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D10超頻 黑｛AX4U3200316G16A-DB10｝(1024*8)",
+     "price": 8299,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "美光｛Micron Crucial NB 16GB DDR5 5600｝/CL46",
+     "price": 6999,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 單條32GB DDR5-5600｝/CL46",
+     "price": 14500,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "宏碁｛Acer Predator GM7 2TB｝/Gen4/讀7200/寫6300/TLC/(單面設計)【五年保】",
+     "price": 11099,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "微星｛SPATIUM M560 1TB｝/Gen5/讀10200/寫8400/TLC【五年保】",
+     "price": 4888,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 KC3000 1TB｝/Gen4 PCIe 4.0/讀7000/寫6000/TLC【五年保】",
+     "price": 6278,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 KC3000 2TB｝/Gen4 PCIe 4.0/讀7000/寫7000/TLC【五年保】",
+     "price": 11000,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Torrent 2 環境燈 RGB Pro 白｝透明玻璃/卡37.8/U18.5/背插/ATX(TOR2A-06)",
+     "price": 8590,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Torrent 2 環境燈 RGB Pro 黑｝淺色玻璃/卡37.8/U18.5/背插/ATX(TOR2A-05)",
+     "price": 8590,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Torrent 2 環境燈 白｝透明玻璃/卡37.8/U高18.8/背插/ATX(TOR2A-04)",
+     "price": 7090,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Torrent 2 環境燈 黑｝淺色玻璃/卡37.8/U高18.8/背插/ATX(TOR2A-03)",
+     "price": 7090,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Torrent 2 黑｝淺色玻璃/顯卡長37.8/CPU高18.8/背插/ATX(TOR2A-02)",
+     "price": 6090,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Torrent 2 黑｝金屬側板/顯卡長37.8/CPU高18.8/背插/ATX(TOR2A-01)",
+     "price": 5890,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛酷碼 HAF II 500 白色｝卡44/U22/玻璃透側/內含雙220x40mm+180x40mm風扇/E-ATX",
+     "price": 5790,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛Apexgaming GTR Plus-1000M(1000W)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/10年 原價$5590",
+     "price": 3390,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛海韻 FOCUS GX-750 ATX3(750W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
+     "price": 4090,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛酷碼 V8 Ace 3DHP AMD 黑 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【X】",
+     "price": 3490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛海韻 PRIME PX-1600 ATX3.0(1600W)｝雙8/白金/全模組/雙PCIe 5.1/12年保",
+     "price": 17490,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛Scythe Wonder Tornado 120 蒼風丸 2500 白色｝PWM(WT1225FD25W-P)",
+     "price": 290,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 ROG Ryzen AI 9 465/RTX5060/32G/2T/14吋 鉑月銀｛GA403GM-0092H465H-NBLO｝",
+     "old": 99995,
+     "new": 95888,
+     "diff": -4107,
+     "pct": -4.11,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/25 13:15",
    "prev_quote_date": "2026/12/25 11:05",
    "fetched_at": "2026-12-25T14:09:35+08:00",
