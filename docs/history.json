@@ -1,6 +1,71 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/25 17:08",
+   "prev_quote_date": "2026/12/25 14:53",
+   "fetched_at": "2026-12-25T18:02:12+08:00",
+   "total_items": 6451,
+   "prev_total_items": 6451,
+   "added": [
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D50 RGB 灰｛AX4U3200716G16A-DT50｝(2048*8)",
+     "price": 7299,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛INNO3D RTX3050 TWIN X2｝1777MHZ/24cm/超頻雙風扇/註冊四年保/[1711VA41]",
+     "price": 9888,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛九州風神 AG500｝5導管(6mm)/高15.5cm/TDP:240W【WXZ】",
+     "price": 590,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Ducky Origin｝馬卡龍 機械式鍵盤 靜音紅軸/中文/Pbt/二色/粉紫蓋/馬卡龍",
+     "price": 1579,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC 24G10ZNE｝〈2H1P/VA/240Hz〉",
+     "old": 2888,
+     "new": 2588,
+     "diff": -300,
+     "pct": -10.39,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ GW2490C｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧2.0",
+     "old": 2988,
+     "new": 2788,
+     "diff": -200,
+     "pct": -6.69,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/25 14:53",
    "prev_quote_date": "2026/12/25 13:15",
    "fetched_at": "2026-12-25T15:30:06+08:00",

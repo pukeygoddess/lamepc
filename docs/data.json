@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/25 14:53",
- "fetched_at": "2026-12-25T15:30:06+08:00",
+ "quote_date": "2026/12/25 17:08",
+ "fetched_at": "2026-12-25T18:02:12+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -11217,6 +11217,14 @@
        "flags": []
       },
       {
+       "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D50 RGB 灰｛AX4U3200716G16A-DT50｝(2048*8)",
+       "price": 7299,
+       "list_price": null,
+       "discount": 0,
+       "watt": 4,
+       "flags": []
+      },
+      {
        "name": "芝奇 G.SKILL Ripjaws V 32GB(雙通16GB*2) D4-3600 CL18 黑｛F4-3600C18D-32GVK｝",
        "price": 8888,
        "list_price": 9200,
@@ -15860,17 +15868,6 @@
        "flags": []
       },
       {
-       "name": "｛九州風神 AG500｝5導管(6mm)/高15.5cm/TDP:240W【WXZ】",
-       "price": 590,
-       "list_price": 690,
-       "discount": 0,
-       "watt": 5,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
        "name": "｛九州風神 AG500 G2｝5導管(6mm)/高15.6cm//聚風環風扇【XZ】",
        "price": 690,
        "list_price": null,
@@ -19486,6 +19483,14 @@
        "discount": 0,
        "watt": 115,
        "flags": []
+      },
+      {
+       "name": "｛INNO3D RTX3050 TWIN X2｝1777MHZ/24cm/超頻雙風扇/註冊四年保/[1711VA41]",
+       "price": 9888,
+       "list_price": null,
+       "discount": 0,
+       "watt": 130,
+       "flags": []
       }
      ]
     },
@@ -21738,7 +21743,7 @@
       },
       {
        "name": "｛BenQ GW2490C｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧2.0",
-       "price": 2988,
+       "price": 2788,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -21794,11 +21799,14 @@
       },
       {
        "name": "｛AOC 24G10ZNE｝〈2H1P/VA/240Hz〉",
-       "price": 2888,
-       "list_price": null,
+       "price": 2588,
+       "list_price": 2888,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛AOC 24G11ZE｝〈1H1P/IPS/240Hz〉",
@@ -40570,16 +40578,6 @@
       {
        "name": "｛Ducky Origin｝馬卡龍 機械式鍵盤 銀軸/中文/Pbt/二色/粉紫蓋/馬卡龍",
        "price": 1479,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛Ducky Origin｝馬卡龍 機械式鍵盤 靜音紅軸/中文/Pbt/二色/粉紫蓋/馬卡龍",
-       "price": 1579,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61350,7 +61348,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798181625,
+  "ftime": 1798189703,
   "categories": [
    {
     "id": 1,
@@ -61405,11 +61403,11 @@
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 181,
+    "declared": 182,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 181,
-    "expected": 181,
+    "parsed": 182,
+    "expected": 182,
     "count_match": true
    },
    {
@@ -61445,11 +61443,11 @@
    {
     "id": 10,
     "name": "散熱器｜散熱墊｜散熱膏",
-    "declared": 184,
+    "declared": 183,
     "skipped_le1": 2,
     "disabled": 18,
-    "parsed": 182,
-    "expected": 182,
+    "parsed": 181,
+    "expected": 181,
     "count_match": true
    },
    {
@@ -61465,11 +61463,11 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 197,
+    "declared": 198,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 197,
-    "expected": 197,
+    "parsed": 198,
+    "expected": 198,
     "count_match": true
    },
    {
@@ -61515,11 +61513,11 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 724,
+    "declared": 723,
     "skipped_le1": 5,
     "disabled": 129,
-    "parsed": 719,
-    "expected": 719,
+    "parsed": 718,
+    "expected": 718,
     "count_match": true
    },
    {
