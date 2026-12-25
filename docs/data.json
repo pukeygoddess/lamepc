@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/25 11:05",
- "fetched_at": "2026-12-25T11:06:34+08:00",
+ "quote_date": "2026/12/25 13:15",
+ "fetched_at": "2026-12-25T14:09:35+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -4816,35 +4816,41 @@
      ]
     },
     {
-     "label": "14 吋 HP OmniBook 5 Flip 翻轉觸控筆電",
+     "label": "14 吋 HP OmniBook 5 / OmniBook 5 Flip 翻轉觸控筆電",
      "items": [
       {
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-fp0043TU｝",
-       "price": 32900,
-       "list_price": null,
+       "price": 29999,
+       "list_price": 32900,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 冰川銀｛14-fp0044TU｝",
-       "price": 32900,
-       "list_price": null,
+       "price": 29999,
+       "list_price": 32900,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "HP OmniBook 5 Flip U5-322/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-km0047TU｝",
        "price": 39999,
        "list_price": null,
-       "discount": 0,
+       "discount": 2000,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "酷幣2000"
+       ]
       }
      ]
     },
@@ -15783,7 +15789,7 @@
       },
       {
        "name": "｛九州風神 AG500｝5導管(6mm)/高15.5cm/TDP:240W【WXZ】",
-       "price": 640,
+       "price": 590,
        "list_price": 690,
        "discount": 0,
        "watt": 5,
@@ -16051,8 +16057,24 @@
        "flags": []
       },
       {
+       "name": "｛酷碼 V8 Ace 3DHP AMD 白 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【X】",
+       "price": 3590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
        "name": "｛酷碼 V8 Ace 3DHP Intel 黑 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【WZ】",
        "price": 3490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
+       "name": "｛酷碼 V8 Ace 3DHP Intel 白 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【WZ】",
+       "price": 3590,
        "list_price": null,
        "discount": 0,
        "watt": 5,
@@ -24808,8 +24830,8 @@
        ]
       },
       {
-       "name": "｛三星 Odyssey 3D S27FG900XC｝〈2H1P/IPS/165Hz/HDR10〉3D螢幕 [內洽驚喜價]",
-       "price": 39900,
+       "name": "｛三星 Odyssey 3D S27FG900XC｝〈2H1P/IPS/165Hz/HDR10〉裸視3D螢幕",
+       "price": 36900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -33906,6 +33928,14 @@
        "flags": []
       },
       {
+       "name": "｛喬思伯 C6 黑｝顯卡長(20~25.5)/CPU高7.5/4面網孔/M-ATX",
+       "price": 1190,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛喬思伯 C6 白｝顯卡長(20~25.5)/CPU高7.5/4面網孔/M-ATX",
        "price": 1190,
        "list_price": null,
@@ -33972,6 +34002,14 @@
       {
        "name": "｛喬思伯 D34 白｝顯卡長33.3/CPU高16.5/全景玻璃透側/支援背插/監控面板/M-ATX",
        "price": 3290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛喬思伯 Z20 黑｝顯卡長36.3/CPU高16.3/玻璃透側/M-ATX【建議SFX】",
+       "price": 2690,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -34740,6 +34778,14 @@
       {
        "name": "｛振華 LEADEX VII PRO 850W 白色｝ 雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/10年保",
        "price": 4590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛振華 LEADEX VII PRO 1200W 黑色｝白金/全模/ATX3.1(PCIe 5.1)/10年 原價$6990",
+       "price": 5790,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -38492,6 +38538,14 @@
        "flags": []
       },
       {
+       "name": "｛喬思伯 XA-240 黑(正向｝一體式風扇/三面矩陣+一面無限鏡/2400RPM/PWM/三年保",
+       "price": 990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 2,
+       "flags": []
+      },
+      {
        "name": "｛喬思伯 XA-240 黑(反向｝一體式風扇/三面矩陣+一面無限鏡/1800RPM/PWM/三年保",
        "price": 990,
        "list_price": null,
@@ -38533,6 +38587,14 @@
       },
       {
        "name": "｛喬思伯 XA-360 白(正向｝一體式風扇/三面矩陣+一面無限鏡/2400RPM/PWM/三年保",
+       "price": 1290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
+       "name": "｛喬思伯 XA-360 白(反向｝一體式風扇/三面矩陣+一面無限鏡/1800RPM/PWM/三年保",
        "price": 1290,
        "list_price": null,
        "discount": 0,
@@ -54058,18 +54120,6 @@
        ]
       },
       {
-       "name": "｛圓剛 GC553G2 黑｝Live Gamer Ultra 2.1 擷取盒 / 4K144 / VRR / HDMI2.1 / 3.5mm",
-       "price": 7490,
-       "list_price": 7990,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
        "name": "｛圓剛 GC553Pro 黑｝Live Gamer Ultra S 擷取盒 / 4K60 / VRR / HDMI2.0",
        "price": 4590,
        "list_price": null,
@@ -59937,16 +59987,8 @@
      "label": "DVI 頭/線材",
      "items": [
       {
-       "name": "｛3C Pig D-H｝DVI-D(公) to HDMI(母) 轉接頭 / 鍍金頭 / 1080P",
-       "price": 90,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛3C Pig DV-V｝DVI-D(公) to VGA(母) 主動式轉接頭 / 轉換數位DVI為類比VGA訊號",
-       "price": 170,
+       "price": 160,
        "list_price": 220,
        "discount": 0,
        "watt": 0,
@@ -61052,7 +61094,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6553,
+  "item_count": 6558,
   "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
@@ -61188,7 +61230,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798167941,
+  "ftime": 1798175754,
   "categories": [
    {
     "id": 1,
@@ -61255,7 +61297,7 @@
     "name": "固態硬碟 M.2｜SSD",
     "declared": 140,
     "skipped_le1": 0,
-    "disabled": 5,
+    "disabled": 8,
     "parsed": 140,
     "expected": 140,
     "count_match": true
@@ -61283,11 +61325,11 @@
    {
     "id": 10,
     "name": "散熱器｜散熱墊｜散熱膏",
-    "declared": 183,
+    "declared": 185,
     "skipped_le1": 2,
     "disabled": 18,
-    "parsed": 181,
-    "expected": 181,
+    "parsed": 183,
+    "expected": 183,
     "count_match": true
    },
    {
@@ -61323,31 +61365,31 @@
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 717,
+    "declared": 719,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 717,
-    "expected": 717,
+    "parsed": 719,
+    "expected": 719,
     "count_match": true
    },
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 356,
+    "declared": 357,
     "skipped_le1": 0,
     "disabled": 33,
-    "parsed": 356,
-    "expected": 356,
+    "parsed": 357,
+    "expected": 357,
     "count_match": true
    },
    {
     "id": 16,
     "name": "機殼風扇｜機殼配件",
-    "declared": 307,
+    "declared": 309,
     "skipped_le1": 0,
     "disabled": 9,
-    "parsed": 307,
-    "expected": 307,
+    "parsed": 309,
+    "expected": 309,
     "count_match": true
    },
    {
@@ -61393,11 +61435,11 @@
    {
     "id": 21,
     "name": "音效卡｜電視卡(盒)｜影音",
-    "declared": 17,
+    "declared": 16,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 17,
-    "expected": 17,
+    "parsed": 16,
+    "expected": 16,
     "count_match": true
    },
    {
@@ -61463,11 +61505,11 @@
    {
     "id": 28,
     "name": "網路、傳輸線、轉頭｜KVM",
-    "declared": 268,
+    "declared": 267,
     "skipped_le1": 0,
     "disabled": 10,
-    "parsed": 268,
-    "expected": 268,
+    "parsed": 267,
+    "expected": 267,
     "count_match": true
    },
    {

@@ -1,6 +1,149 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/25 13:15",
+   "prev_quote_date": "2026/12/25 11:05",
+   "fetched_at": "2026-12-25T14:09:35+08:00",
+   "total_items": 6437,
+   "prev_total_items": 6432,
+   "added": [
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛酷碼 V8 Ace 3DHP AMD 白 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【X】",
+     "price": 3590,
+     "discount": 0
+    },
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛酷碼 V8 Ace 3DHP Intel 白 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【WZ】",
+     "price": 3590,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛喬思伯 C6 黑｝顯卡長(20~25.5)/CPU高7.5/4面網孔/M-ATX",
+     "price": 1190,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛喬思伯 Z20 黑｝顯卡長36.3/CPU高16.3/玻璃透側/M-ATX【建議SFX】",
+     "price": 2690,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛振華 LEADEX VII PRO 1200W 黑色｝白金/全模/ATX3.1(PCIe 5.1)/10年 原價$6990",
+     "price": 5790,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛喬思伯 XA-240 黑(正向｝一體式風扇/三面矩陣+一面無限鏡/2400RPM/PWM/三年保",
+     "price": 990,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛喬思伯 XA-360 白(反向｝一體式風扇/三面矩陣+一面無限鏡/1800RPM/PWM/三年保",
+     "price": 1290,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 21,
+     "catName": "音效卡｜電視卡(盒)｜影音",
+     "name": "｛圓剛 GC553G2 黑｝Live Gamer Ultra 2.1 擷取盒 / 4K144 / VRR / HDMI2.1 / 3.5mm",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛3C Pig D-H｝DVI-D(公) to HDMI(母) 轉接頭 / 鍍金頭 / 1080P",
+     "price": 90,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-fp0043TU｝",
+     "old": 32900,
+     "new": 29999,
+     "diff": -2901,
+     "pct": -8.82,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "HP OmniBook 5 Flip C5-120U/16G/512G/14吋/翻轉觸控 冰川銀｛14-fp0044TU｝",
+     "old": 32900,
+     "new": 29999,
+     "diff": -2901,
+     "pct": -8.82,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛九州風神 AG500｝5導管(6mm)/高15.5cm/TDP:240W【WXZ】",
+     "old": 640,
+     "new": 590,
+     "diff": -50,
+     "pct": -7.81,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛三星 Odyssey 3D S27FG900XC｝〈2H1P/IPS/165Hz/HDR10〉裸視3D螢幕",
+     "old_name": "｛三星 Odyssey 3D S27FG900XC｝〈2H1P/IPS/165Hz/HDR10〉3D螢幕 [內洽驚喜價]",
+     "old": 39900,
+     "new": 36900,
+     "diff": -3000,
+     "pct": -7.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛3C Pig DV-V｝DVI-D(公) to VGA(母) 主動式轉接頭 / 轉換數位DVI為類比VGA訊號",
+     "old": 170,
+     "new": 160,
+     "diff": -10,
+     "pct": -5.88,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "HP OmniBook 5 Flip U5-322/16G/512G/14吋/翻轉觸控 閨蜜粉｛14-km0047TU｝",
+     "price": 39999,
+     "old_discount": 0,
+     "new_discount": 2000
+    }
+   ],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/25 11:05",
    "prev_quote_date": "2026/12/24 17:58",
    "fetched_at": "2026-12-25T11:06:34+08:00",
