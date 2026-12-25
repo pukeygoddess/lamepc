@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/24 17:58",
- "fetched_at": "2026-12-24T18:06:12+08:00",
+ "quote_date": "2026/12/25 11:05",
+ "fetched_at": "2026-12-25T11:06:34+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -657,7 +657,7 @@
      "label": "微星 MSI 迷你小主機 / 準系統 / 主機 系列",
      "items": [
       {
-       "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 威剛 Lengend 710 512G SSD(MSI NUC用)(一台限購1)",
        "price": 2290,
        "list_price": null,
        "discount": 0,
@@ -684,7 +684,7 @@
        "flags": []
       },
       {
-       "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 威剛 Lengend 710 512G SSD(MSI NUC用)(一台限購1)",
        "price": 2290,
        "list_price": null,
        "discount": 0,
@@ -695,7 +695,7 @@
        ]
       },
       {
-       "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 UMAX NB 16G D4-3200 (一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 UMAX NB 16G D4-3200 (MSI NUC用)(一台限購1)",
        "price": 2990,
        "list_price": null,
        "discount": 0,
@@ -723,6 +723,7 @@
        "discount": 0,
        "watt": 0,
        "flags": [
+        "熱賣",
         "價格異動",
         "下殺"
        ]
@@ -736,7 +737,7 @@
        "flags": []
       },
       {
-       "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 威剛 Lengend 710 512G SSD(MSI NUC用)(一台限購1)",
        "price": 2290,
        "list_price": null,
        "discount": 0,
@@ -747,7 +748,7 @@
        ]
       },
       {
-       "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 威剛 NB 16G D5-5600 (一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 威剛 NB 16G D5-5600 (MSI NUC用)(一台限購1)",
        "price": 5199,
        "list_price": null,
        "discount": 0,
@@ -766,7 +767,7 @@
        "flags": []
       },
       {
-       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 Lengend 710 512G SSD(MSI NUC用)(一台限購1)",
        "price": 2290,
        "list_price": null,
        "discount": 0,
@@ -777,7 +778,7 @@
        ]
       },
       {
-       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 NB 16G D5-5600 (一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 NB 16G D5-5600 (MSI NUC用)(一台限購1)",
        "price": 5199,
        "list_price": null,
        "discount": 0,
@@ -825,7 +826,7 @@
      "label": "MSI CUBI NUC WCG 準系統",
      "items": [
       {
-       "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 美光 NB 16G D5-5600 (一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 美光 NB 16G D5-5600 (MSI NUC用)(一台限購1)",
        "price": 5199,
        "list_price": null,
        "discount": 0,
@@ -835,7 +836,7 @@
        ]
       },
       {
-       "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 威剛 Lengend 710 512G SSD(MSI NUC用)(一台限購1)",
        "price": 2290,
        "list_price": null,
        "discount": 0,
@@ -1485,7 +1486,9 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛ASUS V470VAK-240HWPE002W｝27吋 / Core 7 240H / 16G / 1T / WIN11 / 白",
@@ -2133,15 +2136,12 @@
        ]
       },
       {
-       "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝▼下殺到 12/24 23:59",
-       "price": 24900,
-       "list_price": 25900,
+       "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/15.6吋/銀｛AL15-74P-51ZG｝",
+       "price": 25900,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "Acer Aspire Lite Ultra 5-125H/32G/512G/15.6吋/銀｛AL15-74P-589G｝",
@@ -3123,22 +3123,12 @@
        "flags": []
       },
       {
-       "name": "華碩 Zenbook Duo Ultra X7-358H/16G/512G/14吋 灰｛UX8407AA-0083I358H｝雙螢幕觸控",
-       "price": 84999,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "華碩 Zenbook Duo Ultra X9-388H/32G/1T/14吋 灰｛UX8407AA-0033I388H｝雙螢幕觸控",
        "price": 109999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       }
      ]
     },
@@ -3768,6 +3758,25 @@
        "flags": []
       },
       {
+       "name": "DELL 14 Core 7-350/16G/512G/14吋 鉑金銀｛D14261-R1708STW｝",
+       "price": 40990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "DELL 14S Ryzen AI 7 445/32G/1T/14吋 晨霜藍｛DS14265-R1708BTW｝▼下殺到 1/3 23:59",
+       "price": 66299,
+       "list_price": 68990,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
        "name": "DELL 14S Ultra 5-322/16G/1T/14吋 晨霜藍｛DS14260-R1508BTW｝▼下殺到 1/3 23:59",
        "price": 48888,
        "list_price": 52900,
@@ -4013,12 +4022,15 @@
      "label": "15.6吋 Genuine捷元 系列",
      "items": [
       {
-       "name": "Genuine捷元 輕巧可拆卸電池｛15V｝i7-1355U/8G/500G/3年保 黑 J0076616",
-       "price": 23999,
-       "list_price": null,
+       "name": "Genuine捷元 輕巧可拆卸電池｛15V｝i7-1355U/8G/500G/3年保 黑 J0076616▼下殺到 12/31 23:59",
+       "price": 19999,
+       "list_price": 23999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "Genuine捷元｛ZEUS 15H｝i5-13420H/RTX4050/8G/512G/WIN11 PRO/3年保 黑 J0074857",
@@ -6628,14 +6640,6 @@
      "label": "AMD Ryzen Threadripper WRX90系列 (不含散熱器)",
      "items": [
       {
-       "name": "｛AMD Ryzen TR PRO 9955WX｝代理盒裝【16核/32緒】4.5G(↑5.4G)350W/64M/4nm",
-       "price": 56750,
-       "list_price": null,
-       "discount": 0,
-       "watt": 280,
-       "flags": []
-      },
-      {
        "name": "｛AMD Ryzen TR PRO 9965WX｝代理盒裝【24核/48緒】4.2G(↑5.4G)350W/128M/4nm",
        "price": 99950,
        "list_price": null,
@@ -7423,7 +7427,7 @@
       },
       {
        "name": "｛微星 PRO H810M-E｝M-ATX/2.5G/註四年/2DIMM/4+1+1+1相",
-       "price": 3090,
+       "price": 2990,
        "list_price": null,
        "discount": 90,
        "watt": 75,
@@ -12582,7 +12586,6 @@
        "discount": 0,
        "watt": 3,
        "flags": [
-        "熱賣",
         "價格異動",
         "下殺"
        ]
@@ -12609,14 +12612,6 @@
       {
        "name": "美光 Micron｛E100 2TB｝/Gen4 PCIe 4.0/讀5000/寫4500/QLC【五年保】",
        "price": 8190,
-       "list_price": null,
-       "discount": 0,
-       "watt": 3,
-       "flags": []
-      },
-      {
-       "name": "美光 Micron Crucial｛T500 1TB｝含散熱片/Gen4/讀7300/寫6800/3D TLC【五年保】",
-       "price": 7229,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -15023,6 +15018,14 @@
        "flags": []
       },
       {
+       "name": "｛Toshiba Canvio Advance V10 2TB(黑)｝Type-A / 3年保 / 加密.備份軟體",
+       "price": 4790,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛Toshiba Canvio Advance V10 4TB(綠)｝Type-A / 3年保 / 加密.備份軟體",
        "price": 7390,
        "list_price": null,
@@ -15065,6 +15068,14 @@
       {
        "name": "｛Toshiba Canvio Flex X2 2TB(銀)｝Type-C / 3年 / PC、行動裝置適用",
        "price": 4990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Toshiba Canvio Flex X2 4TB(銀)｝Type-C / 3年 / PC、行動裝置適用",
+       "price": 7690,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -15205,37 +15216,28 @@
        "flags": []
       },
       {
-       "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-       "price": 4889,
-       "list_price": 6088,
+       "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
+       "price": 6088,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-       "price": 4889,
-       "list_price": 6088,
+       "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
+       "price": 6088,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-       "price": 4889,
-       "list_price": 6088,
+       "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
+       "price": 6088,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Seagate One Touch 5T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
@@ -15334,15 +15336,12 @@
        "flags": []
       },
       {
-       "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/24 23:59",
-       "price": 20479,
-       "list_price": 27490,
+       "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
+       "price": 27490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       }
      ]
     }
@@ -20145,13 +20144,12 @@
       },
       {
        "name": "｛技嘉 RTX5070 GAMING OC 12G｝2625MHz/33cm/三風扇/註五年 *任搭優惠中",
-       "price": 34990,
+       "price": 33990,
        "list_price": null,
-       "discount": 500,
+       "discount": 0,
        "watt": 250,
        "flags": [
-        "熱賣",
-        "任搭折500"
+        "熱賣"
        ]
       },
       {
@@ -20166,7 +20164,7 @@
       },
       {
        "name": "｛技嘉 AORUS RTX5070 MASTER 12G｝2715MHz/32cm/三風扇/註五年 *任搭優惠中",
-       "price": 35990,
+       "price": 34990,
        "list_price": null,
        "discount": 500,
        "watt": 250,
@@ -23245,14 +23243,6 @@
        ]
       },
       {
-       "name": "｛MSI MAG 275CQPF｝〈2H1P/VA曲面/1500R/180Hz〉可升降",
-       "price": 5090,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛MSI MAG 274QRFW E20｝〈2H1P/IPS/200Hz/HDR400/白色〉",
        "price": 5288,
        "list_price": null,
@@ -24438,14 +24428,6 @@
       {
        "name": "｛MSI Modern MD272UPHW｝〈2H1P1C/IPS/含喇叭/HDR400/白色〉可升降旋轉",
        "price": 7490,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛MSI Modern MD272UPSW｝〈1H1P1C/IPS/含喇叭/白色〉智慧螢幕.可升降旋轉",
-       "price": 6490,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -26616,9 +26598,9 @@
        "flags": []
       },
       {
-       "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉",
-       "price": 2190,
-       "list_price": 2388,
+       "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉▼下殺到 12/31 23:59",
+       "price": 1999,
+       "list_price": 2190,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -26816,14 +26798,6 @@
       {
        "name": "｛技嘉 M27QS｝〈1H1P1C/IPS/180Hz/HDR400〉Google TV 智慧螢幕",
        "price": 7666,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛MSI Modern MD272UPSW｝〈1H1P1C/IPS/含喇叭/白色〉智慧螢幕.可升降旋轉",
-       "price": 6490,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -28835,16 +28809,6 @@
       {
        "name": "Montech XR 黑 /玻璃透側/ATX + Montech GAMMA 3 650W/金牌/ATX3.1電源 現省690！",
        "price": 2790,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "Montech Air 903 MAX 黑/玻璃透側/E-ATX+Montech GAMMA 3 750W/金牌/ATX3.1電源！",
-       "price": 3590,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -34094,14 +34058,6 @@
        "flags": []
       },
       {
-       "name": "｛喬思伯 TK-3(TW) 黑｝顯卡長42/U高16.5/SL-120風扇*4/全景曲面玻璃/分艙設計/ATX",
-       "price": 2990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛喬思伯 TK-5 黑｝顯卡長46/CPU高18/雙折彎環形玻璃/支援背插/ATX",
        "price": 3990,
        "list_price": null,
@@ -37076,17 +37032,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "｛曜越 Toughpower GF3 1350W ATX3.0(PCIe 5.0)｝雙8/金牌/全模組/10年保",
-       "price": 3990,
-       "list_price": 4990,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
       },
       {
        "name": "｛曜越 Toughpower GT 750W 黑色｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
@@ -52143,13 +52088,15 @@
        ]
       },
       {
-       "name": "｛TP-LINK Archer GE550｝BE9300/Wi-Fi 7/三頻/2*5Gb/3*2.5Gb/遊戲加速技術",
-       "price": 6999,
-       "list_price": null,
+       "name": "｛TP-LINK Archer GE550｝BE9300/Wi-Fi 7/三頻/2*5Gb/3*2.5Gb/遊戲加速技術▼下殺到 12/27 23:59",
+       "price": 5890,
+       "list_price": 6999,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -52213,12 +52160,15 @@
        "flags": []
       },
       {
-       "name": "｛華碩 RT-BE3600HP｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新",
-       "price": 3290,
-       "list_price": null,
+       "name": "｛華碩 RT-BE3600HP｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新▼下殺到 12/28 23:59",
+       "price": 2999,
+       "list_price": 3290,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華碩 RT-BE58U｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新",
@@ -52245,15 +52195,12 @@
        "flags": []
       },
       {
-       "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新▼下殺到 12/24 23:59",
-       "price": 6999,
-       "list_price": 7999,
+       "name": "｛華碩 RT-BE86U｝BE6800/Wi-Fi 7/雙頻/3*2.5Gb/10Gb/三年換新",
+       "price": 7999,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛華碩 RT-BE88U｝BE7200/Wi-Fi 7/雙頻/4*2.5Gb/4*1Gb/1*10Gb RJ45&SFP+",
@@ -52587,15 +52534,12 @@
        "flags": []
       },
       {
-       "name": "｛華碩 ZENWIFI BT8 兩入組｝BE14000/Wi-Fi 7/三頻/MESH/隱藏八天線/2.5Gb▼下殺到 12/24 23:59",
-       "price": 12999,
-       "list_price": 14990,
+       "name": "｛華碩 ZENWIFI BT8 兩入組｝BE14000/Wi-Fi 7/三頻/MESH/隱藏八天線/2.5Gb-[內洽驚喜價]",
+       "price": 14990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛華碩 ZENWIFI BT10 單入組｝BE18000/Wi-Fi 7/三頻/MESH/隱藏八天線/10Gb*2",
@@ -61108,7 +61052,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6558,
+  "item_count": 6553,
   "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
@@ -61244,14 +61188,14 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798106315,
+  "ftime": 1798167941,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
     "declared": 175,
     "skipped_le1": 0,
-    "disabled": 69,
+    "disabled": 72,
     "parsed": 175,
     "expected": 175,
     "count_match": true
@@ -61259,11 +61203,11 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 342,
+    "declared": 343,
     "skipped_le1": 6,
-    "disabled": 83,
-    "parsed": 336,
-    "expected": 336,
+    "disabled": 84,
+    "parsed": 337,
+    "expected": 337,
     "count_match": true
    },
    {
@@ -61279,11 +61223,11 @@
    {
     "id": 4,
     "name": "處理器 CPU",
-    "declared": 33,
+    "declared": 32,
     "skipped_le1": 0,
     "disabled": 1,
-    "parsed": 33,
-    "expected": 33,
+    "parsed": 32,
+    "expected": 32,
     "count_match": true
    },
    {
@@ -61309,11 +61253,11 @@
    {
     "id": 7,
     "name": "固態硬碟 M.2｜SSD",
-    "declared": 141,
+    "declared": 140,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 141,
-    "expected": 141,
+    "parsed": 140,
+    "expected": 140,
     "count_match": true
    },
    {
@@ -61329,11 +61273,11 @@
    {
     "id": 9,
     "name": "隨身碟｜隨身硬碟｜記憶卡",
-    "declared": 181,
+    "declared": 183,
     "skipped_le1": 0,
     "disabled": 14,
-    "parsed": 181,
-    "expected": 181,
+    "parsed": 183,
+    "expected": 183,
     "count_match": true
    },
    {
@@ -61369,31 +61313,31 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 762,
+    "declared": 759,
     "skipped_le1": 0,
-    "disabled": 137,
-    "parsed": 762,
-    "expected": 762,
+    "disabled": 138,
+    "parsed": 759,
+    "expected": 759,
     "count_match": true
    },
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 719,
+    "declared": 717,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 719,
-    "expected": 719,
+    "parsed": 717,
+    "expected": 717,
     "count_match": true
    },
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 357,
+    "declared": 356,
     "skipped_le1": 0,
     "disabled": 33,
-    "parsed": 357,
-    "expected": 357,
+    "parsed": 356,
+    "expected": 356,
     "count_match": true
    },
    {
