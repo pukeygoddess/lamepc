@@ -1,6 +1,47 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/26 19:27",
+   "prev_quote_date": "2026/12/26 14:37",
+   "fetched_at": "2026-12-26T19:49:17+08:00",
+   "total_items": 6439,
+   "prev_total_items": 6443,
+   "added": [],
+   "removed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "微星 Crosshair A16 HX R9-8940HX/RTX5060/16G/1T/16吋 黑｛E8WFK-015TW｝",
+     "price": 53900,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華擎 B860M Steel Legend WiFi｝M-ATX/2.5G+無線/註五年/12+1+1+1相",
+     "price": 5490,
+     "discount": 90
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "美光｛Micron Crucial NB 16GB DDR5 5600｝/CL46",
+     "price": 6999,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 KC3000 2TB｝/Gen4 PCIe 4.0/讀7000/寫7000/TLC【五年保】",
+     "price": 11000,
+     "discount": 0
+    }
+   ],
+   "price_changed": [],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/26 14:37",
    "prev_quote_date": "2026/12/26 12:59",
    "fetched_at": "2026-12-26T15:20:29+08:00",
