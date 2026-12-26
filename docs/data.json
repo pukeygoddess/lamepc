@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/25 17:08",
- "fetched_at": "2026-12-25T18:02:12+08:00",
+ "quote_date": "2026/12/26 11:36",
+ "fetched_at": "2026-12-26T12:01:54+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -412,9 +412,11 @@
        "name": "ASUS NUC 14 Essential【RNUC14MNK1500009】N150 (DISK.RAM.OS選購)",
        "price": 7199,
        "list_price": null,
-       "discount": 0,
+       "discount": 800,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "酷幣800"
+       ]
       },
       {
        "name": "【加購優惠】買 ASUS NUC 13 Pro 準系統 加購 AGI NB 16G D4-3200 (一台限購1)",
@@ -1878,14 +1880,6 @@
       {
        "name": "【展示品】Acer Swift Air Ryzen AI 5 330/16G/1T/16吋/銀｛SFA16-61M-R43W｝省$3900",
        "price": 32000,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "【展示品】Acer Nitro R9-365/RTX5070/32G/1T/16吋/黑｛AN16S-61-R23D｝省$6500",
-       "price": 64900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -3447,7 +3441,7 @@
      "label": "14 吋 華碩 TUF Gaming / ROG 電競系列",
      "items": [
       {
-       "name": "華碩 TUF Ryzen AI MAX+ 388/內顯8060S/32G/1T/14吋 御鐵灰｛FA401EA-0171A388H｝",
+       "name": "華碩 TUF Ryzen AI MAX+ 388/內顯8060S/32G/1T/14吋 御鐵灰｛FA401EA-0171A388H｝訂",
        "price": 77999,
        "list_price": null,
        "discount": 0,
@@ -7314,13 +7308,11 @@
       },
       {
        "name": "｛微星 B760M GAMING PLUS WIFI｝M-ATX/2.5G+無線/註五年/12+1+1相 *尾盤",
-       "price": 4090,
+       "price": 3890,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 125,
-       "flags": [
-        "任搭折100"
-       ]
+       "flags": []
       },
       {
        "name": "｛微星 B760 GAMING PLUS WIFI｝/ATX/2.5G+無線/註五年/12+1+1相",
@@ -7402,8 +7394,8 @@
        ]
       },
       {
-       "name": "｛華碩 PRIME H810M-E-CSM｝M-ATX/LAN 1G/註四年/2DIMM/6+1+1+1相",
-       "price": 3190,
+       "name": "｛華碩 PRIME H810M-E-CSM｝M-ATX/LAN 1G/註四年/2DIMM/6+1+1+1相 *尾盤",
+       "price": 2990,
        "list_price": null,
        "discount": 0,
        "watt": 75,
@@ -8249,11 +8241,14 @@
       },
       {
        "name": "｛華擎 Z890 Nova WiFi｝/ATX/5G+Killer 2.5G+Wi-Fi7/註五年/20+1+2相 *尾盤",
-       "price": 12590,
-       "list_price": null,
+       "price": 11990,
+       "list_price": 12590,
        "discount": 0,
        "watt": 125,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華擎 Z890 Taichi Lite｝/ATX/5G+Dragon 2.5G+Wi-Fi7/註五年/20+1+2相",
@@ -9584,6 +9579,16 @@
        "flags": []
       },
       {
+       "name": "｛微星 PRO X870-P WIFI｝/ATX/5G+Wi-Fi7/註四年/14+2+1相 *尾盤",
+       "price": 6990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 125,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "｛微星 PRO X870E-S EVO WIFI｝/ATX/5G+Wi-Fi7/註四年/12+2+1相",
        "price": 8190,
        "list_price": null,
@@ -10593,6 +10598,14 @@
       },
       {
        "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 黑色散熱片",
+       "price": 30888,
+       "list_price": null,
+       "discount": 0,
+       "watt": 4,
+       "flags": []
+      },
+      {
+       "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 白色散熱片",
        "price": 30888,
        "list_price": null,
        "discount": 0,
@@ -12617,9 +12630,9 @@
        "flags": []
       },
       {
-       "name": "MSI 微星｛M480PRO 2TB｝/Gen4/讀7400/寫7000/3D TLC顆粒/DRAM快取【五年保】",
-       "price": 10890,
-       "list_price": 12490,
+       "name": "WD 藍標｛SN5100 500GB｝/Gen4 PCIe 4.0/讀7100/寫6700/QLC【五年保】",
+       "price": 3388,
+       "list_price": 3700,
        "discount": 0,
        "watt": 3,
        "flags": [
@@ -12675,17 +12688,6 @@
        "discount": 0,
        "watt": 3,
        "flags": []
-      },
-      {
-       "name": "｛金士頓 KC3000 1TB｝/Gen4 PCIe 4.0/讀7000/寫6000/TLC【五年保】",
-       "price": 6278,
-       "list_price": 6288,
-       "discount": 0,
-       "watt": 3,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
       },
       {
        "name": "｛金士頓 KC3000 2TB｝/Gen4 PCIe 4.0/讀7000/寫7000/TLC【五年保】",
@@ -25709,15 +25711,12 @@
        "flags": []
       },
       {
-       "name": "｛BenQ MA320UG｝〈2H1C/IPS/120Hz/含喇叭/HDR400/鏡面/Thunderbolt 4〉可升降旋轉▼下殺到 12/25 23:59",
-       "price": 26888,
-       "list_price": 29888,
+       "name": "｛BenQ MA320UG｝〈2H1C/IPS/120Hz/含喇叭/HDR400/鏡面/Thunderbolt 4〉可升降旋轉",
+       "price": 29888,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛BenQ PV3200U｝〈3H1C/IPS/含喇叭/HDR400〉可升降旋轉.ICCsync色彩模式調整",
@@ -36285,14 +36284,6 @@
        "flags": []
       },
       {
-       "name": "｛全漢 VITA GD 750W(MIT)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/5年保",
-       "price": 2390,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛全漢 VITA GD 850W(MIT)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/5年保",
        "price": 2690,
        "list_price": null,
@@ -42399,16 +42390,6 @@
     {
      "label": "Varmilo 鍵盤",
      "items": [
-      {
-       "name": "｛Varmilo Muse65 HE｝電競磁軸鍵盤(愛麗兒)/有線/8000Hz/佳達隆磁玉軸 Pro/英文/Ariel",
-       "price": 5190,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
       {
        "name": "｛Varmilo Minilo75 HE｝電競磁軸鍵盤(經典黑)/有線/8000Hz/環諾漢白玉軸/中文/Classic Black",
        "price": 3990,
@@ -60891,7 +60872,7 @@
       },
       {
        "name": "｛3C Pig DP-H母｝DP(公-電腦) to HDMI(母) 轉接頭 / 支援4K【拆封品】",
-       "price": 350,
+       "price": 299,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60899,7 +60880,7 @@
       },
       {
        "name": "｛ZyXEL合勤 XMG-108｝【9埠】2.5Gb*8/10Gb*1 SFP+光纖埠/無網管【有維修紀錄】",
-       "price": 2990,
+       "price": 2790,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60907,7 +60888,7 @@
       },
       {
        "name": "｛華碩 VP227HF｝〈1A1H/VA/100Hz〉【9成新 拆封品】",
-       "price": 1890,
+       "price": 1690,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60915,7 +60896,7 @@
       },
       {
        "name": "｛華碩 VA249QG｝〈1A1H1P/IPS/120Hz/含喇叭〉【9成新 拆封品】",
-       "price": 2590,
+       "price": 2390,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60923,7 +60904,7 @@
       },
       {
        "name": "｛華碩 ProArt PA278QGV｝〈1H1P/IPS/120Hz/含喇叭/無亮點〉可升降旋轉【左下角暗點】",
-       "price": 4990,
+       "price": 4790,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60931,7 +60912,7 @@
       },
       {
        "name": "｛華碩 ROG Swift PG27AQDP｝〈2H1P/OLED/480Hz〉【折數過低！故障請逕洽原廠】",
-       "price": 18500,
+       "price": 17900,
        "list_price": 19200,
        "discount": 0,
        "watt": 0,
@@ -60942,7 +60923,7 @@
       },
       {
        "name": "｛華碩 ROG Swift PG32UCDM3｝〈2H1P1C/OLED/240Hz/HDR500〉【9成新 原廠檢測正常】",
-       "price": 27799,
+       "price": 27500,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60950,7 +60931,7 @@
       },
       {
        "name": "｛華碩 ROG Swift PG32UCWM｝〈2H1P1C/WOLED/240Hz/HDR400〉【9成新 外箱無封條】",
-       "price": 31500,
+       "price": 31200,
        "list_price": 31900,
        "discount": 0,
        "watt": 0,
@@ -60961,7 +60942,7 @@
       },
       {
        "name": "｛華碩 TUF GAMING B850M-PLUS WIFI7｝M-ATX/2.5G+Wi-Fi7/14+2+1相【有維修紀錄】",
-       "price": 6300,
+       "price": 5990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60969,7 +60950,7 @@
       },
       {
        "name": "｛技嘉 B850 EAGLE WIFI6E｝/ATX/1G+無線/註四年/8+2+2相【有維修紀錄】",
-       "price": 5000,
+       "price": 4790,
        "list_price": 5200,
        "discount": 0,
        "watt": 0,
@@ -60980,7 +60961,7 @@
       },
       {
        "name": "｛技嘉 B850 GAMING X WIFI6E｝/ATX/2.5G+無線【9成新.有維修紀錄】",
-       "price": 4590,
+       "price": 4390,
        "list_price": 4890,
        "discount": 0,
        "watt": 0,
@@ -60991,7 +60972,7 @@
       },
       {
        "name": "｛微星 B760M GAMING PLUS WIFI｝M-ATX/2.5G+無線/12+1+1相【拆封品】",
-       "price": 3590,
+       "price": 3390,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60999,7 +60980,7 @@
       },
       {
        "name": "｛微星 MPG Z890 EDGE TI WIFI｝/ATX/Killer 5G+Wi-Fi7/16+1+1+1相【拆封品】",
-       "price": 11500,
+       "price": 10900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61007,7 +60988,7 @@
       },
       {
        "name": "｛華擎 B850M Pro-A WiFi｝M-ATX/2.5G+無線/8+2+1相【有維修紀錄】",
-       "price": 3590,
+       "price": 3390,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61015,7 +60996,7 @@
       },
       {
        "name": "｛華碩 ROG STRIX B860-A GAMING WIFI S｝吹雪/ATX/2.5G+Wi-Fi7【外盒瑕疵.沒拆封】",
-       "price": 7290,
+       "price": 6990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61031,7 +61012,7 @@
       },
       {
        "name": "｛微星 X870E CARBON WIFI｝/ATX/LAN 5G+2.5G+Wi-Fi 7【9成新 有維修紀錄】",
-       "price": 10290,
+       "price": 9990,
        "list_price": 10790,
        "discount": 0,
        "watt": 0,
@@ -61042,7 +61023,7 @@
       },
       {
        "name": "｛BenQ GW2490TC｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧.可升降旋轉【9成新 拆封品】",
-       "price": 3590,
+       "price": 3390,
        "list_price": 3990,
        "discount": 0,
        "watt": 0,
@@ -61053,7 +61034,7 @@
       },
       {
        "name": "｛BenQ EW270Q｝〈1H1P1C/IPS/200Hz/含喇叭/HDR10/白色〉【有維修紀錄】",
-       "price": 4390,
+       "price": 4190,
        "list_price": 4990,
        "discount": 0,
        "watt": 0,
@@ -61064,7 +61045,7 @@
       },
       {
        "name": "｛BenQ MOBIUZ EX271QP｝〈2H1P/260Hz/光智慧/含喇叭/HDR10〉【拆封品】",
-       "price": 7490,
+       "price": 7190,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61072,7 +61053,7 @@
       },
       {
        "name": "｛BenQ MOBIUZ EX321UZ｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉【有維修紀錄】",
-       "price": 27200,
+       "price": 26900,
        "list_price": 27900,
        "discount": 0,
        "watt": 0,
@@ -61083,7 +61064,7 @@
       },
       {
        "name": "｛MSI PRO MP273 E14A｝〈1A1H1P/IPS/144Hz/含喇叭〉【拆封品】",
-       "price": 2890,
+       "price": 2650,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61091,7 +61072,7 @@
       },
       {
        "name": "｛MSI MPG 322URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400〉【拆封品】",
-       "price": 20500,
+       "price": 19990,
        "list_price": 21500,
        "discount": 0,
        "watt": 0,
@@ -61102,15 +61083,18 @@
       },
       {
        "name": "｛BenQ ZOWIE XL2540X+｝〈3H1P/TN/280Hz〉【9成新 有亮點】",
-       "price": 7790,
-       "list_price": null,
+       "price": 7590,
+       "list_price": 7690,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛BenQ MA270U｝〈2H1C/IPS/含喇叭/HDR400〉可升降旋轉.【9成新 拆封品】",
-       "price": 12500,
+       "price": 12300,
        "list_price": 12900,
        "discount": 0,
        "watt": 0,
@@ -61121,7 +61105,7 @@
       },
       {
        "name": "｛LG 29U511A-B｝〈1H1P/IPS/100Hz/HDR10〉【9成新 拆封品】",
-       "price": 4290,
+       "price": 3990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61140,7 +61124,7 @@
       },
       {
        "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉【9成新 拆封品】",
-       "price": 2188,
+       "price": 1990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61148,7 +61132,7 @@
       },
       {
        "name": "｛Acer PM161W｝〈16吋/1H2C/IPS//含喇叭/HDR10〉【9成新 拆封品】",
-       "price": 2490,
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61156,7 +61140,7 @@
       },
       {
        "name": "｛Acer SA273 P1｝〈1A1H/IPS/144Hz/含喇叭/白色〉",
-       "price": 2899,
+       "price": 2590,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61164,7 +61148,7 @@
       },
       {
        "name": "｛Acer PG161Q P｝〈15.6吋/1H2C/IPS/165Hz/含喇叭/藍色〉【9成新 拆封品】",
-       "price": 3190,
+       "price": 2990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61172,7 +61156,7 @@
       },
       {
        "name": "｛Acer Nitro KG272U X2｝〈2H1P/IPS/210Hz/含喇叭/HDR10〉【9成新 拆封品】",
-       "price": 3890,
+       "price": 3590,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61180,7 +61164,7 @@
       },
       {
        "name": "｛Acer Nitro GA271U P｝〈1H1P1C/IPS/180Hz/白色〉智慧螢幕 【9成新 拆封品】",
-       "price": 4588,
+       "price": 4388,
        "list_price": 5990,
        "discount": 0,
        "watt": 0,
@@ -61191,7 +61175,7 @@
       },
       {
        "name": "｛Acer Nitro VG270K L1｝〈2H1P/IPS/含喇叭〉4K-72Hz/FHD-144Hz切換【9成新 拆封品】",
-       "price": 4588,
+       "price": 4388,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61199,7 +61183,7 @@
       },
       {
        "name": "｛ASUS ZenBeam Latte L2｝可攜式LED投影機*附Android TV BOX【9成新 原廠整新品】",
-       "price": 7999,
+       "price": 7888,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61212,7 +61196,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6572,
+  "item_count": 6570,
   "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
@@ -61348,7 +61332,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798189703,
+  "ftime": 1798256204,
   "categories": [
    {
     "id": 1,
@@ -61363,11 +61347,11 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 343,
+    "declared": 342,
     "skipped_le1": 6,
     "disabled": 84,
-    "parsed": 337,
-    "expected": 337,
+    "parsed": 336,
+    "expected": 336,
     "count_match": true
    },
    {
@@ -61393,31 +61377,31 @@
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 332,
+    "declared": 333,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 332,
-    "expected": 332,
+    "parsed": 333,
+    "expected": 333,
     "count_match": true
    },
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 182,
+    "declared": 183,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 182,
-    "expected": 182,
+    "parsed": 183,
+    "expected": 183,
     "count_match": true
    },
    {
     "id": 7,
     "name": "固態硬碟 M.2｜SSD",
-    "declared": 144,
+    "declared": 143,
     "skipped_le1": 0,
     "disabled": 8,
-    "parsed": 144,
-    "expected": 144,
+    "parsed": 143,
+    "expected": 143,
     "count_match": true
    },
    {
@@ -61493,11 +61477,11 @@
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 358,
+    "declared": 357,
     "skipped_le1": 0,
     "disabled": 33,
-    "parsed": 358,
-    "expected": 358,
+    "parsed": 357,
+    "expected": 357,
     "count_match": true
    },
    {
@@ -61513,11 +61497,11 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 723,
+    "declared": 722,
     "skipped_le1": 5,
     "disabled": 129,
-    "parsed": 718,
-    "expected": 718,
+    "parsed": 717,
+    "expected": 717,
     "count_match": true
    },
    {
