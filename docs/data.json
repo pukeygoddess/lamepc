@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/26 12:59",
- "fetched_at": "2026-12-26T13:00:30+08:00",
+ "quote_date": "2026/12/26 14:37",
+ "fetched_at": "2026-12-26T15:20:29+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -2716,17 +2716,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "Acer Swift Air Ryzen AI 7 350/16G/512G/16吋/銀｛SFA16-61M-R1PN｝【極致輕999克】",
-       "price": 34900,
-       "list_price": 38900,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
       },
       {
        "name": "Acer Swift Air Ryzen AI 7 350/16G/512G/16吋/白｛SFA16-61M-R7T5｝",
@@ -10823,14 +10812,6 @@
        "flags": []
       },
       {
-       "name": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-6400/CL30白｛F5-6400J3039G16GX2-TZ5NRW｝",
-       "price": 19800,
-       "list_price": null,
-       "discount": 0,
-       "watt": 4,
-       "flags": []
-      },
-      {
        "name": "芝奇 焰鋒戟RGB 128GB(雙通64GB*2)D5-6000/CL34黑｛F5-6000J3444F64GX2-TZ5NR｝",
        "price": 103000,
        "list_price": 98000,
@@ -11475,17 +11456,6 @@
        "name": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
        "price": 47000,
        "list_price": 44500,
-       "discount": 0,
-       "watt": 2,
-       "flags": [
-        "價格異動",
-        "漲價"
-       ]
-      },
-      {
-       "name": "金士頓32G 6400MT/s D5 ECC Reg CL52 DIMM 2R*8 Micron H｛KSM64R52BD8/32MH｝",
-       "price": 47500,
-       "list_price": 45000,
        "discount": 0,
        "watt": 2,
        "flags": [
@@ -20718,14 +20688,6 @@
        "flags": [
         "任搭折390"
        ]
-      },
-      {
-       "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年",
-       "price": 13590,
-       "list_price": null,
-       "discount": 0,
-       "watt": 170,
-       "flags": []
       }
      ]
     },
@@ -27251,17 +27213,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "｛BenQ TK705I｝4K/3000 ANSI 智慧調光投影機 *隨貨附專用收納包",
-       "price": 42900,
-       "list_price": 44900,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
       },
       {
        "name": "｛BenQ TK705STI｝4K/3000 ANSI 短焦智慧調光投影機 *隨貨附專用收納包",
@@ -40328,16 +40279,6 @@
     {
      "label": "Ducky One X 系列",
      "items": [
-      {
-       "name": "｛Ducky One X｝三模機械式鍵盤(白)/有線-無線-藍牙/線性電感軸/英文/網頁操控/七層減震",
-       "price": 5890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
       {
        "name": "｛Ducky One X 60%｝三模機械式鍵盤(黑)/有線-無線-藍牙/線性電感軸/英文/網頁操控/七層減震",
        "price": 4590,
@@ -53800,7 +53741,7 @@
       },
       {
        "name": "｛QNAP TS-264-8G｝【2Bay】Intel N5095 四核 (2.0GHz/8GB/U3*2/2.5Gb*2/HDMI*1)",
-       "price": 16111,
+       "price": 15999,
        "list_price": 16499,
        "discount": 0,
        "watt": 0,
@@ -53905,15 +53846,18 @@
       },
       {
        "name": "｛QNAP TR-002｝【2Bay】USB 3.2 Gen 1 RAID 磁碟陣列外接盒",
-       "price": 5790,
-       "list_price": null,
+       "price": 5688,
+       "list_price": 5790,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛QNAP TR-004｝【4Bay】USB 3.2 Gen 1 RAID 磁碟陣列外接盒",
-       "price": 7488,
+       "price": 7388,
        "list_price": 7919,
        "discount": 0,
        "watt": 0,
@@ -53945,11 +53889,14 @@
       },
       {
        "name": "｛Synology DS223｝【2Bay】Realtek RTD1619B 四核 (1.7GHz/2GB DDR4/1Gb*1)",
-       "price": 8850,
-       "list_price": null,
+       "price": 8699,
+       "list_price": 8850,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Synology DS423｝【4Bay】Realtek RTD1619B 四核 (1.7GHz/2GB DDR4/1Gb*2)",
@@ -53988,11 +53935,14 @@
       },
       {
        "name": "｛Synology DS425+｝【4Bay】Intel J4125 四核 (2.0GHz/2GB D4/M.2*2/1Gb*1/2.5Gb*1)",
-       "price": 18150,
-       "list_price": null,
+       "price": 17450,
+       "list_price": 18150,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Synology DS925+｝【4Bay】AMD V1500B 四核 (2.2GHz/4GB D4/M.2*2/2.5Gb*2)",
@@ -54047,11 +53997,14 @@
       },
       {
        "name": "｛Synology DS1823xs+｝【8Bay】AMD Ryzen V1780B 四核 (3.35GHz/8GB/10Gb*1)",
-       "price": 53350,
-       "list_price": null,
+       "price": 52950,
+       "list_price": 53350,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -61194,7 +61147,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6570,
+  "item_count": 6564,
   "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
@@ -61330,7 +61283,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798261195,
+  "ftime": 1798267031,
   "categories": [
    {
     "id": 1,
@@ -61345,11 +61298,11 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 342,
+    "declared": 341,
     "skipped_le1": 6,
     "disabled": 84,
-    "parsed": 336,
-    "expected": 336,
+    "parsed": 335,
+    "expected": 335,
     "count_match": true
    },
    {
@@ -61385,11 +61338,11 @@
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 183,
+    "declared": 181,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 183,
-    "expected": 183,
+    "parsed": 181,
+    "expected": 181,
     "count_match": true
    },
    {
@@ -61445,21 +61398,21 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 198,
+    "declared": 197,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 198,
-    "expected": 198,
+    "parsed": 197,
+    "expected": 197,
     "count_match": true
    },
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 759,
+    "declared": 758,
     "skipped_le1": 0,
-    "disabled": 138,
-    "parsed": 759,
-    "expected": 759,
+    "disabled": 137,
+    "parsed": 758,
+    "expected": 758,
     "count_match": true
    },
    {
@@ -61495,11 +61448,11 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 722,
+    "declared": 721,
     "skipped_le1": 5,
     "disabled": 129,
-    "parsed": 717,
-    "expected": 717,
+    "parsed": 716,
+    "expected": 716,
     "count_match": true
    },
    {

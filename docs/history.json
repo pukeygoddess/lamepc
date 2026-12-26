@@ -1,6 +1,128 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/26 14:37",
+   "prev_quote_date": "2026/12/26 12:59",
+   "fetched_at": "2026-12-26T15:20:29+08:00",
+   "total_items": 6443,
+   "prev_total_items": 6449,
+   "added": [],
+   "removed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Air Ryzen AI 7 350/16G/512G/16吋/銀｛SFA16-61M-R1PN｝【極致輕999克】",
+     "price": 34900,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇 焰鋒戟RGB 32GB(雙通16GB*2)D5-6400/CL30白｛F5-6400J3039G16GX2-TZ5NRW｝",
+     "price": 19800,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "金士頓32G 6400MT/s D5 ECC Reg CL52 DIMM 2R*8 Micron H｛KSM64R52BD8/32MH｝",
+     "price": 47500,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年",
+     "price": 13590,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ TK705I｝4K/3000 ANSI 智慧調光投影機 *隨貨附專用收納包",
+     "price": 42900,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Ducky One X｝三模機械式鍵盤(白)/有線-無線-藍牙/線性電感軸/英文/網頁操控/七層減震",
+     "price": 5890,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛Synology DS425+｝【4Bay】Intel J4125 四核 (2.0GHz/2GB D4/M.2*2/1Gb*1/2.5Gb*1)",
+     "old": 18150,
+     "new": 17450,
+     "diff": -700,
+     "pct": -3.86,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛QNAP TR-002｝【2Bay】USB 3.2 Gen 1 RAID 磁碟陣列外接盒",
+     "old": 5790,
+     "new": 5688,
+     "diff": -102,
+     "pct": -1.76,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛Synology DS223｝【2Bay】Realtek RTD1619B 四核 (1.7GHz/2GB DDR4/1Gb*1)",
+     "old": 8850,
+     "new": 8699,
+     "diff": -151,
+     "pct": -1.71,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛QNAP TR-004｝【4Bay】USB 3.2 Gen 1 RAID 磁碟陣列外接盒",
+     "old": 7488,
+     "new": 7388,
+     "diff": -100,
+     "pct": -1.34,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛Synology DS1823xs+｝【8Bay】AMD Ryzen V1780B 四核 (3.35GHz/8GB/10Gb*1)",
+     "old": 53350,
+     "new": 52950,
+     "diff": -400,
+     "pct": -0.75,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛QNAP TS-264-8G｝【2Bay】Intel N5095 四核 (2.0GHz/8GB/U3*2/2.5Gb*2/HDMI*1)",
+     "old": 16111,
+     "new": 15999,
+     "diff": -112,
+     "pct": -0.7,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/26 12:59",
    "prev_quote_date": "2026/12/26 11:36",
    "fetched_at": "2026-12-26T13:00:30+08:00",
