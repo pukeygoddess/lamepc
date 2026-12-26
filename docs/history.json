@@ -1,6 +1,40 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/26 12:59",
+   "prev_quote_date": "2026/12/26 11:36",
+   "fetched_at": "2026-12-26T13:00:30+08:00",
+   "total_items": 6449,
+   "prev_total_items": 6449,
+   "added": [],
+   "removed": [],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC 24G10ZNE｝〈2H1P/VA/240Hz〉",
+     "old": 2588,
+     "new": 2488,
+     "diff": -100,
+     "pct": -3.86,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "Seagate 2TB【那嘶狼】256M/5400轉/3年保/3年 Rescue｛ST2000VN003｝【少量到貨】",
+     "old_name": "Seagate 2TB【那嘶狼】256M/5400轉/3年保/3年 Rescue｛ST2000VN003｝【限搭機】",
+     "price": 6150,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/26 11:36",
    "prev_quote_date": "2026/12/25 17:08",
    "fetched_at": "2026-12-26T12:01:54+08:00",

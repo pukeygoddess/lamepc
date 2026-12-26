@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/26 11:36",
- "fetched_at": "2026-12-26T12:01:54+08:00",
+ "quote_date": "2026/12/26 12:59",
+ "fetched_at": "2026-12-26T13:00:30+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -13359,14 +13359,12 @@
        "flags": []
       },
       {
-       "name": "Seagate 2TB【那嘶狼】256M/5400轉/3年保/3年 Rescue｛ST2000VN003｝【限搭機】",
+       "name": "Seagate 2TB【那嘶狼】256M/5400轉/3年保/3年 Rescue｛ST2000VN003｝【少量到貨】",
        "price": 6150,
        "list_price": null,
        "discount": 0,
        "watt": 20,
-       "flags": [
-        "限搭機"
-       ]
+       "flags": []
       },
       {
        "name": "Seagate 4TB【那嘶狼】256M/5400轉/3年保/3年 Rescue｛ST4000VN006｝【少量到貨】",
@@ -21801,7 +21799,7 @@
       },
       {
        "name": "｛AOC 24G10ZNE｝〈2H1P/VA/240Hz〉",
-       "price": 2588,
+       "price": 2488,
        "list_price": 2888,
        "discount": 0,
        "watt": 0,
@@ -61332,7 +61330,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798256204,
+  "ftime": 1798261195,
   "categories": [
    {
     "id": 1,
