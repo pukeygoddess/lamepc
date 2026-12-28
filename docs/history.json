@@ -1,6 +1,130 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/28 14:43",
+   "prev_quote_date": "2026/12/28 14:06",
+   "fetched_at": "2026-12-28T15:53:00+08:00",
+   "total_items": 6442,
+   "prev_total_items": 6442,
+   "added": [
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R5 7500F(無內顯)/B650/16G DDR5/512G SSD/750W電供",
+     "price": 16900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R5 7500F/B650/16G DDR5/512G SSD/750W電供/RTX3060 12G",
+     "price": 26899,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R7 7700(內顯)/B650/16G DDR5/512G SSD/750W電供",
+     "price": 18899,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R7 7700/B650/16G DDR5/512G SSD/750W電供/RTX3060 12G",
+     "price": 28898,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 16GB DDR4-2666｝(2048*8)(CL19",
+     "price": 3590,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5060 8G VENTUS 2X OC V1｝2535MHz/20cm/雙風扇/註冊四年",
+     "price": 17590,
+     "discount": 190
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛華碩 ROG Strix XG32UQDMS｝〈2H1P/OLED/240Hz/HDR400〉【9成新 左上角邊框有傷】",
+     "price": 18499,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R5 7500F(無內顯)/B650/16G DDR4/512G SSD/750W電供",
+     "price": 16900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R5 7500F/B650/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+     "price": 26899,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R7 7700(內顯)/B650/16G DDR4/512G SSD/750W電供",
+     "price": 18899,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【安娜】R7 7700/B650/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+     "price": 28898,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 T3-Rush V2｝電競椅(灰+白)布質款/賽車風格設計/4D/90-160°傾斜度(不含組裝)",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 T3-Rush V2｝電競椅(灰+黑)布質款/賽車風格設計/4D/90-160°傾斜度(不含組裝)",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛MSI PRO MP273 E14A｝〈1A1H1P/IPS/144Hz/含喇叭〉【拆封品】",
+     "price": 2650,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝",
+     "old": 32900,
+     "new": 31900,
+     "diff": -1000,
+     "pct": -3.04,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/28 14:06",
    "prev_quote_date": "2026/12/28 11:30",
    "fetched_at": "2026-12-28T14:16:53+08:00",

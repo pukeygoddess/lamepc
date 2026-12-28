@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/28 14:06",
- "fetched_at": "2026-12-28T14:16:53+08:00",
+ "quote_date": "2026/12/28 14:43",
+ "fetched_at": "2026-12-28T15:53:00+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -2622,7 +2622,7 @@
       },
       {
        "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝",
-       "price": 32900,
+       "price": 31900,
        "list_price": 33900,
        "discount": 0,
        "watt": 0,
@@ -5716,7 +5716,7 @@
        "flags": []
       },
       {
-       "name": "酷！PC【安娜】R5 7500F(無內顯)/B650/16G DDR4/512G SSD/750W電供",
+       "name": "酷！PC【安娜】R5 7500F(無內顯)/B650/16G DDR5/512G SSD/750W電供",
        "price": 16900,
        "list_price": null,
        "discount": 0,
@@ -5724,7 +5724,7 @@
        "flags": []
       },
       {
-       "name": "酷！PC【安娜】R7 7700(內顯)/B650/16G DDR4/512G SSD/750W電供",
+       "name": "酷！PC【安娜】R7 7700(內顯)/B650/16G DDR5/512G SSD/750W電供",
        "price": 18899,
        "list_price": null,
        "discount": 0,
@@ -5732,7 +5732,7 @@
        "flags": []
       },
       {
-       "name": "酷！PC【安娜】R5 7500F/B650/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+       "name": "酷！PC【安娜】R5 7500F/B650/16G DDR5/512G SSD/750W電供/RTX3060 12G",
        "price": 26899,
        "list_price": null,
        "discount": 0,
@@ -5740,7 +5740,7 @@
        "flags": []
       },
       {
-       "name": "酷！PC【安娜】R7 7700/B650/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+       "name": "酷！PC【安娜】R7 7700/B650/16G DDR5/512G SSD/750W電供/RTX3060 12G",
        "price": 28898,
        "list_price": null,
        "discount": 0,
@@ -11018,6 +11018,17 @@
        "name": "｛UMAX 16GB DDR4-2666｝(1024*8)CL19",
        "price": 3590,
        "list_price": 3750,
+       "discount": 0,
+       "watt": 2,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛UMAX 16GB DDR4-2666｝(2048*8)(CL19",
+       "price": 3590,
+       "list_price": 3950,
        "discount": 0,
        "watt": 2,
        "flags": [
@@ -19688,6 +19699,16 @@
       },
       {
        "name": "｛微星 RTX5060 8G VENTUS 2X OC｝2535MHz/20cm/雙風扇/註冊四年",
+       "price": 17590,
+       "list_price": null,
+       "discount": 190,
+       "watt": 165,
+       "flags": [
+        "任搭折190"
+       ]
+      },
+      {
+       "name": "｛微星 RTX5060 8G VENTUS 2X OC V1｝2535MHz/20cm/雙風扇/註冊四年",
        "price": 17590,
        "list_price": null,
        "discount": 190,
@@ -46053,22 +46074,6 @@
      "label": "海盜船 電競椅【客訂指送】捷元代理",
      "items": [
       {
-       "name": "｛海盜船 T3-Rush V2｝電競椅(灰+黑)布質款/賽車風格設計/4D/90-160°傾斜度(不含組裝)",
-       "price": 8990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛海盜船 T3-Rush V2｝電競椅(灰+白)布質款/賽車風格設計/4D/90-160°傾斜度(不含組裝)",
-       "price": 8990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛海盜船 TC80｝電競椅-辦公椅(黑)布皮款/100mm座椅高度可調/最大可後仰115°",
        "price": 5990,
        "list_price": 6490,
@@ -60656,6 +60661,14 @@
        ]
       },
       {
+       "name": "｛華碩 ROG Strix XG32UQDMS｝〈2H1P/OLED/240Hz/HDR400〉【9成新 左上角邊框有傷】",
+       "price": 18499,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛華碩 ROG Swift PG32UCDM3｝〈2H1P1C/OLED/240Hz/HDR500〉【9成新 原廠檢測正常】",
        "price": 27500,
        "list_price": null,
@@ -60795,14 +60808,6 @@
         "價格異動",
         "下殺"
        ]
-      },
-      {
-       "name": "｛MSI PRO MP273 E14A｝〈1A1H1P/IPS/144Hz/含喇叭〉【拆封品】",
-       "price": 2650,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       },
       {
        "name": "｛MSI MPG 322URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400〉【拆封品】",
@@ -61066,7 +61071,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798438005,
+  "ftime": 1798440203,
   "categories": [
    {
     "id": 1,
@@ -61121,11 +61126,11 @@
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 177,
+    "declared": 178,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 177,
-    "expected": 177,
+    "parsed": 178,
+    "expected": 178,
     "count_match": true
    },
    {
@@ -61181,11 +61186,11 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 197,
+    "declared": 198,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 197,
-    "expected": 197,
+    "parsed": 198,
+    "expected": 198,
     "count_match": true
    },
    {
@@ -61231,11 +61236,11 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 722,
+    "declared": 720,
     "skipped_le1": 5,
     "disabled": 130,
-    "parsed": 717,
-    "expected": 717,
+    "parsed": 715,
+    "expected": 715,
     "count_match": true
    },
    {
