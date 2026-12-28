@@ -1,6 +1,6 @@
 {
  "quote_date": "2026/12/26 19:27",
- "fetched_at": "2026-12-26T19:49:17+08:00",
+ "fetched_at": "2026-12-28T11:06:35+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -2629,9 +2629,9 @@
        "flags": []
       },
       {
-       "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/勃根地紅｛SFA14-71M-54EF｝▼下殺到 12/27 23:59",
-       "price": 31900,
-       "list_price": 32900,
+       "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/勃根地紅｛SFA14-71M-54EF｝",
+       "price": 32900,
+       "list_price": 33900,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -2640,9 +2640,9 @@
        ]
       },
       {
-       "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝▼下殺到 12/27 23:59",
-       "price": 31900,
-       "list_price": 32900,
+       "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝",
+       "price": 32900,
+       "list_price": 33900,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -15210,30 +15210,38 @@
      "label": "2.5吋 - Seagate 隨身2.5吋硬碟 (保固內原廠資料救援-請先至官網登錄申請)",
      "items": [
       {
-       "name": "｛Seagate One Touch 2T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 4288,
-       "list_price": null,
+       "name": "｛Seagate One Touch 2T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 1/1 23:59",
+       "price": 3519,
+       "list_price": 4288,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
-       "name": "｛Seagate One Touch 2T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 4288,
-       "list_price": null,
+       "name": "｛Seagate One Touch 2T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 1/1 23:59",
+       "price": 3519,
+       "list_price": 4288,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "name": "｛Seagate One Touch 2T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 4288,
-       "list_price": null,
+       "name": "｛Seagate One Touch 2T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 1/1 23:59",
+       "price": 3519,
+       "list_price": 4288,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
@@ -15260,33 +15268,39 @@
        "flags": []
       },
       {
-       "name": "｛Seagate One Touch 5T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 6888,
-       "list_price": null,
+       "name": "｛Seagate One Touch 5T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 1/1 23:59",
+       "price": 5579,
+       "list_price": 6888,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
-       "name": "｛Seagate One Touch 5T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 6888,
-       "list_price": null,
+       "name": "｛Seagate One Touch 5T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 1/1 23:59",
+       "price": 5579,
+       "list_price": 6888,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
-       "name": "｛Seagate One Touch 5T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
-       "price": 6888,
-       "list_price": null,
+       "name": "｛Seagate One Touch 5T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 1/1 23:59",
+       "price": 5579,
+       "list_price": 6888,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       }
      ]
@@ -23874,9 +23888,9 @@
        "flags": []
       },
       {
-       "name": "｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉",
-       "price": 8999,
-       "list_price": 9111,
+       "name": "｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉▼下殺到 12/31 23:59",
+       "price": 8888,
+       "list_price": 8999,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -29750,26 +29764,20 @@
        "flags": []
       },
       {
-       "name": "｛技嘉 C500 Panoramic Stealth｝顯卡長41/CPU高17.6/全景玻璃透側/支援背插/ATX▼下殺到 12/27 20:00",
-       "price": 2612,
-       "list_price": 3290,
+       "name": "｛技嘉 C500 Panoramic Stealth｝顯卡長41/CPU高17.6/全景玻璃透側/支援背插/ATX",
+       "price": 3290,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛技嘉 C500 Panoramic Stealth ICE 白｝顯卡41/U高17.6/全景玻璃透側/支援背插/ATX▼下殺到 12/27 20:00",
-       "price": 2612,
-       "list_price": 3490,
+       "name": "｛技嘉 C500 Panoramic Stealth ICE 白｝顯卡41/U高17.6/全景玻璃透側/支援背插/ATX",
+       "price": 3490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛技嘉 AORUS C400 GLASS｝顯卡長36/CPU高16.8/垂直風道/玻璃透側/ATX",
@@ -36872,37 +36880,28 @@
        "flags": []
       },
       {
-       "name": "｛技嘉 GAMING 1000GM PG5(1000W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年▼下殺到 12/27 20:00",
-       "price": 5212,
-       "list_price": 5990,
+       "name": "｛技嘉 GAMING 1000GM PG5(1000W)｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)全日系/10年",
+       "price": 5990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛技嘉 AORUS ELITE 1000W｝雙8/白金/全模組/ATX3.0(PCIe 5.0)全日系/10年▼下殺到 12/27 20:00",
-       "price": 3990,
-       "list_price": 6990,
+       "name": "｛技嘉 AORUS ELITE 1000W｝雙8/白金/全模組/ATX3.0(PCIe 5.0)全日系/10年",
+       "price": 6990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛技嘉 AORUS ELITE 1000W ICE(白色)｝雙8/白金/全模組/ATX3.0(PCIe 5.0)全日系/10年▼下殺到 12/27 20:00",
-       "price": 3990,
-       "list_price": 6490,
+       "name": "｛技嘉 AORUS ELITE 1000W ICE(白色)｝雙8/白金/全模組/ATX3.0(PCIe 5.0)全日系/10年",
+       "price": 6490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       }
      ]
     },
@@ -52152,15 +52151,13 @@
        ]
       },
       {
-       "name": "｛TP-LINK Archer GE550｝BE9300/Wi-Fi 7/三頻/2*5Gb/3*2.5Gb/遊戲加速技術▼下殺到 12/27 23:59",
-       "price": 5890,
-       "list_price": 6999,
+       "name": "｛TP-LINK Archer GE550｝BE9300/Wi-Fi 7/三頻/2*5Gb/3*2.5Gb/遊戲加速技術",
+       "price": 6999,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
@@ -52267,12 +52264,15 @@
        "flags": []
       },
       {
-       "name": "｛華碩 RT-BE88U｝BE7200/Wi-Fi 7/雙頻/4*2.5Gb/4*1Gb/1*10Gb RJ45&SFP+",
-       "price": 9999,
-       "list_price": null,
+       "name": "｛華碩 RT-BE88U｝BE7200/Wi-Fi 7/雙頻/4*2.5Gb/4*1Gb/1*10Gb RJ45&SFP+▼下殺到 12/31 23:59",
+       "price": 8999,
+       "list_price": 9999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華碩 RT-BE92U｝BE9700/Wi-Fi 7/三頻/4*2.5Gb/10Gb/三年換新-[內洽驚喜價]",
