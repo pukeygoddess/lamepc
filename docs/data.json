@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/28 11:30",
- "fetched_at": "2026-12-28T12:20:20+08:00",
+ "quote_date": "2026/12/28 14:06",
+ "fetched_at": "2026-12-28T14:16:53+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -1035,11 +1035,9 @@
        "name": "｛GIGABYTE BRIX GB-BTIP-N150｝N150 (RAM/DISK/OS選購)",
        "price": 5999,
        "list_price": null,
-       "discount": 429,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣429"
-       ]
+       "flags": []
       },
       {
        "name": "【加購優惠】買｛GB-BTIP-N150｝加購 WIN 11 Pro 隨機版序號",
@@ -1055,11 +1053,9 @@
        "name": "｛GIGABYTE BRIX GB-BTIP-N250｝N250 (RAM/DISK/OS選購)",
        "price": 6999,
        "list_price": null,
-       "discount": 500,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣500"
-       ]
+       "flags": []
       },
       {
        "name": "【加購優惠】買｛GB-BTIP-N250｝加購 WIN 11 Pro 隨機版序號",
@@ -1075,11 +1071,9 @@
        "name": "｛GIGABYTE BRIX GB-BRU5-225H｝U5 225H (RAM/DISK/OS選購)",
        "price": 15999,
        "list_price": null,
-       "discount": 1150,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣1150"
-       ]
+       "flags": []
       },
       {
        "name": "【加購優惠】買｛GB-BRU5-225H｝加購 WIN 11 Pro 隨機版序號",
@@ -1113,11 +1107,9 @@
        "name": "｛GIGABYTE BRIX GB-BER7-8840｝R7 8840U (RAM/DISK/OS選購)",
        "price": 16999,
        "list_price": null,
-       "discount": 610,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣610"
-       ]
+       "flags": []
       },
       {
        "name": "【加購優惠】買｛GB-BER7-8840｝加購 WIN 11 Pro 隨機版序號",
@@ -5692,6 +5684,70 @@
      "label": "華碩 × 酷！PC 精選套裝主機【預載最新 Windows 11！所有驅動一次到位，開機即用】",
      "items": [
       {
+       "name": "酷！PC【艾莎】I5-14400F(無內顯)/B760/16G DDR4/512G SSD/750W電供",
+       "price": 15900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【艾莎】I5-14400(內顯)/B760/16G DDR4/512G SSD/750W電供",
+       "price": 16899,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【艾莎】I5-14400F/B760/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+       "price": 25899,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【艾莎】I5-14400/B760/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+       "price": 26898,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【安娜】R5 7500F(無內顯)/B650/16G DDR4/512G SSD/750W電供",
+       "price": 16900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【安娜】R7 7700(內顯)/B650/16G DDR4/512G SSD/750W電供",
+       "price": 18899,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【安娜】R5 7500F/B650/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+       "price": 26899,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "酷！PC【安娜】R7 7700/B650/16G DDR4/512G SSD/750W電供/RTX3060 12G",
+       "price": 28898,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "[直播VIP]酷！PC【魅影公爵】R7 9800X3D/B850/32G DDR5/1TB/RTX5080/1000W電供",
        "price": 99900,
        "list_price": null,
@@ -8642,6 +8698,14 @@
        "flags": []
       },
       {
+       "name": "｛微星 B650 GAMING PLUS WIFI｝/ATX/LAN2.5G+AMD 無線/註五年/12+2+1相",
+       "price": 4490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 75,
+       "flags": []
+      },
+      {
        "name": "｛華擎 B650M-H/M.2+｝M-ATX/LAN 1G/註四年/2DIMM/6+1+1相",
        "price": 2790,
        "list_price": null,
@@ -9822,14 +9886,6 @@
      "label": "桌上型記憶體 DDR5 單條",
      "items": [
       {
-       "name": "｛UMAX 單條32GB DDR5-4800｝/CL40",
-       "price": 13500,
-       "list_price": null,
-       "discount": 0,
-       "watt": 2,
-       "flags": []
-      },
-      {
        "name": "｛UMAX 單條8GB DDR5-5600｝/CL46",
        "price": 4200,
        "list_price": 3990,
@@ -10490,17 +10546,6 @@
        "discount": 0,
        "watt": 4,
        "flags": []
-      },
-      {
-       "name": "｛金士頓 64GB(雙通32GB*2) DDR5-5600/CL36 FURY Beast｝黑 (獸獵者)",
-       "price": 39800,
-       "list_price": 34800,
-       "discount": 0,
-       "watt": 4,
-       "flags": [
-        "價格異動",
-        "漲價"
-       ]
       },
       {
        "name": "｛金士頓 64GB(雙通32GB*2) DDR5-5600/CL36 FURY Beast｝白 (獸獵者)",
@@ -11166,14 +11211,6 @@
       {
        "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D10超頻 黑｛AX4U3200716G16A-DB10｝(2048*8)",
        "price": 8299,
-       "list_price": null,
-       "discount": 0,
-       "watt": 4,
-       "flags": []
-      },
-      {
-       "name": "威剛 32GB(雙通16G*2) D4-3200/CL16 D50 RGB 灰｛AX4U3200716G16A-DT50｝(2048*8)",
-       "price": 7299,
        "list_price": null,
        "discount": 0,
        "watt": 4,
@@ -24360,6 +24397,14 @@
        ]
       },
       {
+       "name": "｛華碩 ROG Strix XG27AQWMG｝〈2H1P/WOLED/280Hz/HDR500/HDMI 2.1〉可升降旋轉",
+       "price": 13888,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛華碩 ROG Strix XG27ACDMS｝〈1H1P1C/OLED/280Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 13888,
        "list_price": null,
@@ -24503,25 +24548,19 @@
       },
       {
        "name": "｛AOC U27B35｝〈2H1P/IPS/HDR10〉",
-       "price": 4999,
-       "list_price": 5190,
+       "price": 5390,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛AOC U27B3CF｝〈1H1C/IPS/HDR10/含喇叭〉可升降支架",
-       "price": 5999,
-       "list_price": 6399,
+       "price": 6399,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛AOC AGON AG277UX｝〈2H1P/IPS/HDR600〉4K-160Hz/FHD-320Hz 雙模 可升降旋轉",
@@ -46022,14 +46061,6 @@
        "flags": []
       },
       {
-       "name": "｛海盜船 T3-Rush V2｝電競椅(黑+黑)布質款/賽車風格設計/4D/90-160°傾斜度(不含組裝)",
-       "price": 8990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛海盜船 T3-Rush V2｝電競椅(灰+白)布質款/賽車風格設計/4D/90-160°傾斜度(不含組裝)",
        "price": 8990,
        "list_price": null,
@@ -60582,6 +60613,14 @@
        "flags": []
       },
       {
+       "name": "｛華碩 ROG Rapture GT-BE25000 Edition 20｝Wi-Fi 7/四頻/8*天線/4*2.5Gb/雙10Gb【全新 外箱擠壓】",
+       "price": 25300,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛華碩 VP227HF｝〈1A1H/VA/100Hz〉【9成新 拆封品】",
        "price": 1690,
        "list_price": null,
@@ -60891,7 +60930,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6553,
+  "item_count": 6560,
   "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
@@ -61027,7 +61066,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798428600,
+  "ftime": 1798438005,
   "categories": [
    {
     "id": 1,
@@ -61055,7 +61094,7 @@
     "declared": null,
     "skipped_le1": 0,
     "disabled": 26,
-    "parsed": 131,
+    "parsed": 139,
     "expected": null,
     "count_match": null
    },
@@ -61072,21 +61111,21 @@
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 332,
+    "declared": 333,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 332,
-    "expected": 332,
+    "parsed": 333,
+    "expected": 333,
     "count_match": true
    },
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 180,
+    "declared": 177,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 180,
-    "expected": 180,
+    "parsed": 177,
+    "expected": 177,
     "count_match": true
    },
    {
@@ -61152,11 +61191,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 758,
+    "declared": 759,
     "skipped_le1": 0,
     "disabled": 138,
-    "parsed": 758,
-    "expected": 758,
+    "parsed": 759,
+    "expected": 759,
     "count_match": true
    },
    {
@@ -61192,22 +61231,22 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 723,
+    "declared": 722,
     "skipped_le1": 5,
     "disabled": 130,
-    "parsed": 718,
-    "expected": 718,
+    "parsed": 717,
+    "expected": 717,
     "count_match": true
    },
    {
     "id": 18,
     "name": "滑鼠｜鼠墊｜數位板",
-    "declared": 369,
+    "declared": 370,
     "skipped_le1": 1,
     "disabled": 71,
     "parsed": 368,
-    "expected": 368,
-    "count_match": true
+    "expected": 369,
+    "count_match": false
    },
    {
     "id": 19,
@@ -61322,11 +61361,11 @@
    {
     "id": 30,
     "name": "福利品出清",
-    "declared": 39,
+    "declared": 40,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 39,
-    "expected": 39,
+    "parsed": 40,
+    "expected": 40,
     "count_match": true
    }
   ],
