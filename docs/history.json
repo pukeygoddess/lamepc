@@ -1,6 +1,563 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/28 19:31",
+   "prev_quote_date": "2026/12/28 14:43",
+   "fetched_at": "2026-12-28T20:01:45+08:00",
+   "total_items": 6439,
+   "prev_total_items": 6442,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS H-V501MV-09270H001XB｝C9 270H / 16G / 1T / WIN11 P / 黑 / 330W電供 酷幣3090",
+     "price": 39990,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS H-V501MV-09270H002XA｝C9 270H / 16G / 1T / WIN11 P / 白 / 330W電供 酷幣4090",
+     "price": 39990,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【展示品】華碩 TUF Ryzen AI 7-260/RTX5050/16G/512G/16吋 灰｛FA608UHI｝省$5000",
+     "price": 45999,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "金士頓64GB 3200MHz D4 ECC Reg CL22 DIMM 2R*4 Hynix C Rambus｛KSM32RD4/64HCR｝",
+     "price": 39900,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛UMAX S330 240GB｝/2.5吋/讀520/寫450/3D NAND Flash【三年保】",
+     "price": 1111,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛華擎 AI PRO R9700 Creator 32GB｝2920MHz/27cm/鼓風扇/註冊五年保",
+     "price": 66900,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC AGON AG327UXM｝〈2H1P/IPS/HDR1400/可升降旋轉〉 4K-160Hz/FHD-320Hz切換 客訂",
+     "price": 19900,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛PHILIPS 27M2N2500NF｝〈1H1P/IPS/144Hz/HDR10〉",
+     "price": 3888,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛華碩 ZenScreen MB16FCK｝〈16吋/1H2C/IPS〉360度支架",
+     "price": 3990,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS H-V501MV-09270H001XB｝C9 270H / 16G / 1T / WIN11 P / 黑 / 330W電供",
+     "price": 39990,
+     "discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS H-V501MV-09270H002XA｝C9 270H / 16G / 1T / WIN11 P / 白 / 330W電供",
+     "price": 39990,
+     "discount": 0
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯",
+     "price": 23950,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 B850M GAMING PLUS WIFI6E｝M-ATX/2.5G+無線/註五年/10+2+1相",
+     "price": 5390,
+     "discount": 100
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(1024*8)CL19",
+     "price": 7300,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "price": 7800,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 NV3 4TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "price": 17800,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5060 8G VENTUS 2X OC V1｝2535MHz/20cm/雙風扇/註冊四年",
+     "price": 17590,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5050 GAMING OC 8G｝2632MHz/28cm/三風扇/註冊五年保",
+     "price": 14290,
+     "discount": 190
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛華碩 ZenScreen MB16QHG｝〈16吋/1H2C/IPS/120Hz/HDR400〉L形支架",
+     "price": 10573,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛技嘉 C102 GLASS｝顯卡長41/CPU高16.5/磁吸面板/玻璃透側/M-ATX",
+     "price": 1390,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛振華 LEADEX VII PRO 850W 黑色｝雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/10年保",
+     "price": 4390,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-Deimus 120｝電競桌-電動升降/高度記憶鍵X4/Usb3.0x2 Type-Cx1/側翼Rgb",
+     "old": 10990,
+     "new": 15990,
+     "diff": 5000,
+     "pct": 45.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-Odyssey｝電競桌-電動升降/靜音雙電動馬達/承重100斤/升降安全保護設計",
+     "old": 19990,
+     "new": 23990,
+     "diff": 4000,
+     "pct": 20.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛990 EVO Plus 4TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
+     "old": 20999,
+     "new": 23999,
+     "diff": 3000,
+     "pct": 14.29,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo LOQ i5-13450HX/RTX4050/16G/512G/15.6吋/灰｛83DV01J3TW｝",
+     "old": 37990,
+     "new": 32990,
+     "diff": -5000,
+     "pct": -13.16,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛三星 Odyssey G5 S27CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
+     "old": 4490,
+     "new": 4990,
+     "diff": 500,
+     "pct": 11.14,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 16GB DDR4-2666｝(1024*8)CL19",
+     "old": 3590,
+     "new": 3200,
+     "diff": -390,
+     "pct": -10.86,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 16GB DDR4-2666｝(2048*8)(CL19",
+     "old": 3590,
+     "new": 3200,
+     "diff": -390,
+     "pct": -10.86,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+     "old": 219000,
+     "new": 239000,
+     "diff": 20000,
+     "pct": 9.13,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+     "old": 239000,
+     "new": 259000,
+     "diff": 20000,
+     "pct": 8.37,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛990 EVO Plus 1TB｝/PCIe 4.0 x4/讀7150/寫6300/TLC【五年保】",
+     "old": 6666,
+     "new": 7199,
+     "diff": 533,
+     "pct": 8.0,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "GIGABYTE AI TOP ATOM G5 GB10 / 128G / Gen5 4TB SSD",
+     "old": 259000,
+     "new": 279000,
+     "diff": 20000,
+     "pct": 7.72,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛三星 Odyssey G5 S32CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
+     "old": 6490,
+     "new": 6990,
+     "diff": 500,
+     "pct": 7.7,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛三星 Odyssey G8 S32HG802SC｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉可升降旋轉",
+     "old": 27900,
+     "new": 25900,
+     "diff": -2000,
+     "pct": -7.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
+     "old": 11200,
+     "new": 11999,
+     "diff": 799,
+     "pct": 7.13,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛870 EVO 2TB｝/2.5吋/讀560/寫530/TLC【五年保】",
+     "old": 21500,
+     "new": 22999,
+     "diff": 1499,
+     "pct": 6.97,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛9100 PRO 4TB｝/PCIe 5.0 x4/讀14800/寫13400/TLC【五年保】",
+     "old": 33000,
+     "new": 34900,
+     "diff": 1900,
+     "pct": 5.76,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(2048*8)CL16",
+     "old": 8350,
+     "new": 7880,
+     "diff": -470,
+     "pct": -5.63,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛870 EVO 500G｝/2.5吋/讀560/寫530/TLC【五年保】",
+     "old": 7100,
+     "new": 7499,
+     "diff": 399,
+     "pct": 5.62,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 8GB DDR4-2666｝(1024*8)CL19",
+     "old": 2100,
+     "new": 1990,
+     "diff": -110,
+     "pct": -5.24,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "三星 Samsung T7 Shield SSD碟 1TB(奶茶棕)Type-C傳輸 讀取1050MB/s防塵/防水/耐震",
+     "old": 7688,
+     "new": 7288,
+     "diff": -400,
+     "pct": -5.2,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 紳士藍｛UX3405CA-0202B255H｝",
+     "old": 42111,
+     "new": 39999,
+     "diff": -2112,
+     "pct": -5.02,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 白霧銀｛UX3405CA-0192S255H｝",
+     "old": 42111,
+     "new": 39999,
+     "diff": -2112,
+     "pct": -5.02,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX NB 8GB DDR4-2400｝(1024*8)",
+     "old": 2088,
+     "new": 1990,
+     "diff": -98,
+     "pct": -4.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)CL16",
+     "old": 8250,
+     "new": 7880,
+     "diff": -370,
+     "pct": -4.48,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 8GB DDR4-3200｝(1024*8)超頻CL16",
+     "old": 2190,
+     "new": 2100,
+     "diff": -90,
+     "pct": -4.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 紳士藍｛UX3405CA-0122B225H｝",
+     "old": 38111,
+     "new": 36999,
+     "diff": -1112,
+     "pct": -2.92,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 白霧銀｛UX3405CA-0182S225H｝",
+     "old": 38111,
+     "new": 36999,
+     "diff": -1112,
+     "pct": -2.92,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
+     "old": 3600,
+     "new": 3500,
+     "diff": -100,
+     "pct": -2.78,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 16GB DDR4-3200｝(1024*8)超頻CL16",
+     "old": 4100,
+     "new": 3990,
+     "diff": -110,
+     "pct": -2.68,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 夜幕灰｛S3607AA-0052G325｝",
+     "old": 40999,
+     "new": 39999,
+     "diff": -1000,
+     "pct": -2.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 瑰蜜粉｛S3607AA-0072C325｝",
+     "old": 40999,
+     "new": 39999,
+     "diff": -1000,
+     "pct": -2.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 開心果綠｛S3607AA-0082E325｝",
+     "old": 40999,
+     "new": 39999,
+     "diff": -1000,
+     "pct": -2.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX NB 16GB DDR4-3200｝(1024*8)",
+     "old": 4200,
+     "new": 4100,
+     "diff": -100,
+     "pct": -2.38,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX NB 32GB DDR4-3200｝(2048*8)",
+     "old": 8800,
+     "new": 8600,
+     "diff": -200,
+     "pct": -2.27,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "old": 14700,
+     "new": 14500,
+     "diff": -200,
+     "pct": -1.36,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 美光 NB 16G D5-5600 (MSI NUC用)(一台限購1)",
+     "old_name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 NB 16G D5-5600 (MSI NUC用)(一台限購1)",
+     "price": 5199,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/28 14:43",
    "prev_quote_date": "2026/12/28 14:06",
    "fetched_at": "2026-12-28T15:53:00+08:00",

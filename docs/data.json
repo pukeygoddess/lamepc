@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/28 14:43",
- "fetched_at": "2026-12-28T15:53:00+08:00",
+ "quote_date": "2026/12/28 19:31",
+ "fetched_at": "2026-12-28T20:01:45+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -94,14 +94,6 @@
       },
       {
        "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
-       "price": 219000,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
        "price": 239000,
        "list_price": null,
        "discount": 0,
@@ -109,8 +101,16 @@
        "flags": []
       },
       {
-       "name": "GIGABYTE AI TOP ATOM G5 GB10 / 128G / Gen5 4TB SSD",
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
        "price": 259000,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G5 GB10 / 128G / Gen5 4TB SSD",
+       "price": 279000,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -304,7 +304,7 @@
        "flags": []
       },
       {
-       "name": "｛ASUS H-V501MV-09270H001XB｝C9 270H / 16G / 1T / WIN11 P / 黑 / 330W電供",
+       "name": "｛ASUS H-V501MV-09270H001XB｝C9 270H / 16G / 1T / WIN11 P / 黑 / 330W電供 酷幣3090",
        "price": 39990,
        "list_price": null,
        "discount": 0,
@@ -312,7 +312,7 @@
        "flags": []
       },
       {
-       "name": "｛ASUS H-V501MV-09270H002XA｝C9 270H / 16G / 1T / WIN11 P / 白 / 330W電供",
+       "name": "｛ASUS H-V501MV-09270H002XA｝C9 270H / 16G / 1T / WIN11 P / 白 / 330W電供 酷幣4090",
        "price": 39990,
        "list_price": null,
        "discount": 0,
@@ -769,7 +769,7 @@
        ]
       },
       {
-       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 NB 16G D5-5600 (MSI NUC用)(一台限購1)",
+       "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 美光 NB 16G D5-5600 (MSI NUC用)(一台限購1)",
        "price": 5199,
        "list_price": null,
        "discount": 0,
@@ -1920,6 +1920,16 @@
        "flags": []
       },
       {
+       "name": "【展示品】華碩 TUF Ryzen AI 7-260/RTX5050/16G/512G/16吋 灰｛FA608UHI｝省$5000",
+       "price": 45999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "【展示品】華碩 Zenbook Ultra 7-258V/32G/1T/16吋 暖煦白｛UX5606SA｝省$1000",
        "price": 58999,
        "list_price": null,
@@ -2834,11 +2844,14 @@
       },
       {
        "name": "Lenovo LOQ i5-13450HX/RTX4050/16G/512G/15.6吋/灰｛83DV01J3TW｝",
-       "price": 37990,
-       "list_price": null,
+       "price": 32990,
+       "list_price": 35990,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "Lenovo LOQ i7-13650HX/RTX4050/16G/512G/15.6吋/灰｛83DV01L2TW｝▼下殺到 12/31 23:59",
@@ -3032,35 +3045,47 @@
       },
       {
        "name": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 紳士藍｛UX3405CA-0122B225H｝",
-       "price": 38111,
-       "list_price": null,
+       "price": 36999,
+       "list_price": 38111,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 Zenbook Ultra 5-225H/16G/512G/14吋 白霧銀｛UX3405CA-0182S225H｝",
-       "price": 38111,
-       "list_price": null,
+       "price": 36999,
+       "list_price": 38111,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 紳士藍｛UX3405CA-0202B255H｝",
-       "price": 42111,
-       "list_price": null,
+       "price": 39999,
+       "list_price": 42111,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 Zenbook Ultra 7-255H/16G/512G/14吋 白霧銀｛UX3405CA-0192S255H｝",
-       "price": 42111,
-       "list_price": null,
+       "price": 39999,
+       "list_price": 42111,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 曜岩灰｛UX5406AA-0082G355｝",
@@ -3281,7 +3306,7 @@
       },
       {
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 夜幕灰｛S3607AA-0052G325｝",
-       "price": 40999,
+       "price": 39999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -3299,7 +3324,7 @@
       },
       {
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 瑰蜜粉｛S3607AA-0072C325｝",
-       "price": 40999,
+       "price": 39999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -3307,7 +3332,7 @@
       },
       {
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 開心果綠｛S3607AA-0082E325｝",
-       "price": 40999,
+       "price": 39999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -6630,14 +6655,6 @@
        "flags": []
       },
       {
-       "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯",
-       "price": 23950,
-       "list_price": null,
-       "discount": 0,
-       "watt": 170,
-       "flags": []
-      },
-      {
        "name": "｛AMD R9 9950X3D2｝代理盒裝【16核/32緒】4.3G(↑5.6G)200W /帶內顯",
        "price": 31450,
        "list_price": null,
@@ -9091,16 +9108,6 @@
        ]
       },
       {
-       "name": "｛微星 B850M GAMING PLUS WIFI6E｝M-ATX/2.5G+無線/註五年/10+2+1相",
-       "price": 5390,
-       "list_price": null,
-       "discount": 100,
-       "watt": 125,
-       "flags": [
-        "任搭折100"
-       ]
-      },
-      {
        "name": "｛微星 B850M GAMING PLUS WIFI｝M-ATX/5G+Wi-Fi7/註五年/8+2+1相",
        "price": 5590,
        "list_price": null,
@@ -10078,14 +10085,11 @@
       },
       {
        "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
-       "price": 14700,
-       "list_price": 14500,
+       "price": 14500,
+       "list_price": null,
        "discount": 0,
        "watt": 4,
-       "flags": [
-        "價格異動",
-        "漲價"
-       ]
+       "flags": []
       },
       {
        "name": "威剛 32G(雙通16G*2)D5-5600/CL46 LancerBlade矮 黑｛AX5U5600C4616G-DTLABBK｝",
@@ -10997,7 +11001,7 @@
      "items": [
       {
        "name": "｛UMAX 8GB DDR4-2666｝(1024*8)CL19",
-       "price": 2100,
+       "price": 1990,
        "list_price": 2150,
        "discount": 0,
        "watt": 2,
@@ -11008,15 +11012,18 @@
       },
       {
        "name": "｛UMAX 8GB DDR4-3200｝(1024*8)超頻CL16",
-       "price": 2190,
-       "list_price": null,
+       "price": 2100,
+       "list_price": 2190,
        "discount": 0,
        "watt": 2,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛UMAX 16GB DDR4-2666｝(1024*8)CL19",
-       "price": 3590,
+       "price": 3200,
        "list_price": 3750,
        "discount": 0,
        "watt": 2,
@@ -11027,7 +11034,7 @@
       },
       {
        "name": "｛UMAX 16GB DDR4-2666｝(2048*8)(CL19",
-       "price": 3590,
+       "price": 3200,
        "list_price": 3950,
        "discount": 0,
        "watt": 2,
@@ -11038,7 +11045,7 @@
       },
       {
        "name": "｛UMAX 16GB DDR4-3200｝(1024*8)超頻CL16",
-       "price": 4100,
+       "price": 3990,
        "list_price": 4250,
        "discount": 0,
        "watt": 2,
@@ -11175,19 +11182,8 @@
        ]
       },
       {
-       "name": "｛UMAX 32GB(雙通16GB*2) DDR4-2666｝含散熱片(1024*8)CL19",
-       "price": 7300,
-       "list_price": 7800,
-       "discount": 0,
-       "watt": 4,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)CL16",
-       "price": 8250,
+       "price": 7880,
        "list_price": 8600,
        "discount": 0,
        "watt": 4,
@@ -11199,7 +11195,7 @@
       },
       {
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(2048*8)CL16",
-       "price": 8350,
+       "price": 7880,
        "list_price": 8800,
        "discount": 0,
        "watt": 4,
@@ -11294,11 +11290,14 @@
      "items": [
       {
        "name": "｛UMAX NB 8GB DDR4-2400｝(1024*8)",
-       "price": 2088,
-       "list_price": null,
+       "price": 1990,
+       "list_price": 2088,
        "discount": 0,
        "watt": 2,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛UMAX NB 8GB DDR4-2666｝(1024*8)",
@@ -11323,7 +11322,7 @@
       },
       {
        "name": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
-       "price": 3600,
+       "price": 3500,
        "list_price": 3950,
        "discount": 0,
        "watt": 2,
@@ -11334,7 +11333,7 @@
       },
       {
        "name": "｛UMAX NB 16GB DDR4-3200｝(1024*8)",
-       "price": 4200,
+       "price": 4100,
        "list_price": 4250,
        "discount": 0,
        "watt": 2,
@@ -11346,7 +11345,7 @@
       },
       {
        "name": "｛UMAX NB 32GB DDR4-3200｝(2048*8)",
-       "price": 8800,
+       "price": 8600,
        "list_price": 8850,
        "discount": 0,
        "watt": 2,
@@ -11579,6 +11578,14 @@
        "discount": 0,
        "watt": 2,
        "flags": []
+      },
+      {
+       "name": "金士頓64GB 3200MHz D4 ECC Reg CL22 DIMM 2R*4 Hynix C Rambus｛KSM32RD4/64HCR｝",
+       "price": 39900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 2,
+       "flags": []
       }
      ]
     }
@@ -11591,6 +11598,14 @@
     {
      "label": "2.5吋 SATA3 SSD固態硬碟",
      "items": [
+      {
+       "name": "｛UMAX S330 240GB｝/2.5吋/讀520/寫450/3D NAND Flash【三年保】",
+       "price": 1111,
+       "list_price": null,
+       "discount": 0,
+       "watt": 3,
+       "flags": []
+      },
       {
        "name": "｛UMAX S330 480GB｝/2.5吋/讀560/寫450/3D NAND Flash【三年保】",
        "price": 1988,
@@ -11790,7 +11805,7 @@
       },
       {
        "name": "三星 Samsung｛870 EVO 500G｝/2.5吋/讀560/寫530/TLC【五年保】",
-       "price": 7100,
+       "price": 7499,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -11806,7 +11821,7 @@
       },
       {
        "name": "三星 Samsung｛870 EVO 2TB｝/2.5吋/讀560/寫530/TLC【五年保】",
-       "price": 21500,
+       "price": 22999,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -12196,7 +12211,7 @@
       },
       {
        "name": "三星 Samsung｛9100 PRO 4TB｝/PCIe 5.0 x4/讀14800/寫13400/TLC【五年保】",
-       "price": 33000,
+       "price": 34900,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -12631,25 +12646,6 @@
        ]
       },
       {
-       "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
-       "price": 7800,
-       "list_price": 7888,
-       "discount": 0,
-       "watt": 3,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛金士頓 NV3 4TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
-       "price": 17800,
-       "list_price": null,
-       "discount": 0,
-       "watt": 3,
-       "flags": []
-      },
-      {
        "name": "美光 Micron｛E100 2TB｝/Gen4 PCIe 4.0/讀5000/寫4500/QLC【五年保】",
        "price": 8190,
        "list_price": null,
@@ -12702,7 +12698,7 @@
       },
       {
        "name": "三星 Samsung｛990 EVO Plus 1TB｝/PCIe 4.0 x4/讀7150/寫6300/TLC【五年保】",
-       "price": 6666,
+       "price": 7199,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -12710,7 +12706,7 @@
       },
       {
        "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
-       "price": 11200,
+       "price": 11999,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -12718,7 +12714,7 @@
       },
       {
        "name": "三星 Samsung｛990 EVO Plus 4TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
-       "price": 20999,
+       "price": 23999,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -14948,12 +14944,14 @@
       },
       {
        "name": "三星 Samsung T7 Shield SSD碟 1TB(奶茶棕)Type-C傳輸 讀取1050MB/s防塵/防水/耐震",
-       "price": 7688,
-       "list_price": null,
+       "price": 7288,
+       "list_price": 7688,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -19499,16 +19497,6 @@
      "label": "NVIDIA RTX5050-8GB(GDDR6)",
      "items": [
       {
-       "name": "｛技嘉 RTX5050 GAMING OC 8G｝2632MHz/28cm/三風扇/註冊五年保",
-       "price": 14290,
-       "list_price": null,
-       "discount": 190,
-       "watt": 130,
-       "flags": [
-        "任搭折190"
-       ]
-      },
-      {
        "name": "｛微星 RTX5050 8G SHADOW 2X OC｝2617MHz/20cm/雙風扇/註冊四年保",
        "price": 13590,
        "list_price": null,
@@ -19699,16 +19687,6 @@
       },
       {
        "name": "｛微星 RTX5060 8G VENTUS 2X OC｝2535MHz/20cm/雙風扇/註冊四年",
-       "price": 17590,
-       "list_price": null,
-       "discount": 190,
-       "watt": 165,
-       "flags": [
-        "任搭折190"
-       ]
-      },
-      {
-       "name": "｛微星 RTX5060 8G VENTUS 2X OC V1｝2535MHz/20cm/雙風扇/註冊四年",
        "price": 17590,
        "list_price": null,
        "discount": 190,
@@ -21133,6 +21111,14 @@
        "flags": [
         "任搭折490"
        ]
+      },
+      {
+       "name": "｛華擎 AI PRO R9700 Creator 32GB｝2920MHz/27cm/鼓風扇/註冊五年保",
+       "price": 66900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 300,
+       "flags": []
       },
       {
        "name": "｛藍寶石 AI PRO R9700 32GB｝2920MHz/27cm/鼓風扇/註五年/專為AI應用打造",
@@ -23852,6 +23838,14 @@
        "flags": []
       },
       {
+       "name": "｛PHILIPS 27M2N2500NF｝〈1H1P/IPS/144Hz/HDR10〉",
+       "price": 3888,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛PHILIPS Evnia 27M2N3500PF｝〈2H1P/IPS/260Hz/HDR10〉",
        "price": 4688,
        "list_price": 4988,
@@ -23920,12 +23914,11 @@
       {
        "name": "｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉▼下殺到 12/31 23:59",
        "price": 8888,
-       "list_price": 8999,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
         "熱賣",
-        "價格異動",
         "下殺"
        ]
       },
@@ -24048,14 +24041,11 @@
       },
       {
        "name": "｛三星 Odyssey G5 S27CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
-       "price": 4490,
-       "list_price": 4990,
+       "price": 4990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛三星 Odyssey G5 S27FG532EC｝〈1H1P/IPS/200Hz/HDR10〉",
@@ -25427,7 +25417,7 @@
       },
       {
        "name": "｛三星 Odyssey G5 S32CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
-       "price": 6490,
+       "price": 6990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -25553,6 +25543,14 @@
       {
        "name": "｛AOC U32V11N｝〈2H1P/VA/HDR10〉",
        "price": 6799,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛AOC AGON AG327UXM｝〈2H1P/IPS/HDR1400/可升降旋轉〉 4K-160Hz/FHD-320Hz切換 客訂",
+       "price": 19900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -25861,7 +25859,7 @@
       },
       {
        "name": "｛三星 Odyssey G8 S32HG802SC｝〈2H1P1C/OLED/240Hz/HDR500/DP 2.1〉可升降旋轉",
-       "price": 27900,
+       "price": 25900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -26787,16 +26785,16 @@
        "flags": []
       },
       {
-       "name": "｛華碩 ZenScreen MB16FC｝〈16吋/1H2C/IPS〉可折疊支架",
-       "price": 4590,
+       "name": "｛華碩 ZenScreen MB16FCK｝〈16吋/1H2C/IPS〉360度支架",
+       "price": 3990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": []
       },
       {
-       "name": "｛華碩 ZenScreen MB16QHG｝〈16吋/1H2C/IPS/120Hz/HDR400〉L形支架",
-       "price": 10573,
+       "name": "｛華碩 ZenScreen MB16FC｝〈16吋/1H2C/IPS〉可折疊支架",
+       "price": 4590,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -29723,14 +29721,6 @@
     {
      "label": "技嘉 GIGABYTE 機殼",
      "items": [
-      {
-       "name": "｛技嘉 C102 GLASS｝顯卡長41/CPU高16.5/磁吸面板/玻璃透側/M-ATX",
-       "price": 1390,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
       {
        "name": "｛技嘉 C102 GLASS ICE 白｝顯卡長41/CPU高16.5/磁吸面板/玻璃透側/M-ATX",
        "price": 1490,
@@ -34824,14 +34814,6 @@
        "flags": []
       },
       {
-       "name": "｛振華 LEADEX VII PRO 850W 黑色｝雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/10年保",
-       "price": 4390,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛振華 LEADEX VII PRO 850W 白色｝ 雙8/白金/全模/ATX3.1(PCIe 5.1)/全日系/10年保",
        "price": 4590,
        "list_price": null,
@@ -36565,9 +36547,7 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Antec NE1300G M ATX3.0(1300W)｝雙8/金牌/全模/PCIe 5.0/全日系/10年保",
@@ -44623,7 +44603,7 @@
       },
       {
        "name": "｛Cougar E-Deimus 120｝電競桌-電動升降/高度記憶鍵X4/Usb3.0x2 Type-Cx1/側翼Rgb",
-       "price": 10990,
+       "price": 15990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -44643,7 +44623,7 @@
       },
       {
        "name": "｛Cougar E-Odyssey｝電競桌-電動升降/靜音雙電動馬達/承重100斤/升降安全保護設計",
-       "price": 19990,
+       "price": 23990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60935,7 +60915,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6560,
+  "item_count": 6557,
   "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
@@ -61071,14 +61051,14 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798440203,
+  "ftime": 1798457463,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
     "declared": 174,
     "skipped_le1": 0,
-    "disabled": 72,
+    "disabled": 75,
     "parsed": 174,
     "expected": 174,
     "count_match": true
@@ -61086,11 +61066,11 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 340,
+    "declared": 341,
     "skipped_le1": 6,
     "disabled": 84,
-    "parsed": 334,
-    "expected": 334,
+    "parsed": 335,
+    "expected": 335,
     "count_match": true
    },
    {
@@ -61106,21 +61086,21 @@
    {
     "id": 4,
     "name": "處理器 CPU",
-    "declared": 33,
+    "declared": 32,
     "skipped_le1": 0,
     "disabled": 1,
-    "parsed": 33,
-    "expected": 33,
+    "parsed": 32,
+    "expected": 32,
     "count_match": true
    },
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 333,
+    "declared": 332,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 333,
-    "expected": 333,
+    "parsed": 332,
+    "expected": 332,
     "count_match": true
    },
    {
@@ -61136,11 +61116,11 @@
    {
     "id": 7,
     "name": "固態硬碟 M.2｜SSD",
-    "declared": 140,
+    "declared": 139,
     "skipped_le1": 0,
     "disabled": 8,
-    "parsed": 140,
-    "expected": 140,
+    "parsed": 139,
+    "expected": 139,
     "count_match": true
    },
    {
@@ -61186,41 +61166,41 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 198,
+    "declared": 197,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 198,
-    "expected": 198,
+    "parsed": 197,
+    "expected": 197,
     "count_match": true
    },
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 759,
+    "declared": 761,
     "skipped_le1": 0,
-    "disabled": 138,
-    "parsed": 759,
-    "expected": 759,
+    "disabled": 139,
+    "parsed": 761,
+    "expected": 761,
     "count_match": true
    },
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 725,
+    "declared": 724,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 725,
-    "expected": 725,
+    "parsed": 724,
+    "expected": 724,
     "count_match": true
    },
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 357,
+    "declared": 356,
     "skipped_le1": 0,
     "disabled": 33,
-    "parsed": 357,
-    "expected": 357,
+    "parsed": 356,
+    "expected": 356,
     "count_match": true
    },
    {
