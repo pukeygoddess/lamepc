@@ -1,6 +1,2031 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/28 11:30",
+   "prev_quote_date": "2026/12/26 19:27",
+   "fetched_at": "2026-12-28T12:20:20+08:00",
+   "total_items": 6435,
+   "prev_total_items": 6439,
+   "added": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "【主機搭購】｛Acer Nitro VG240Y P6｝〈1H1P/IPS/144Hz/含喇叭〉",
+     "price": 2388,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
+     "price": 4990,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cherry Mx Board 2.0S｝Mx2a 機械式鍵盤 黑色/青軸/中文",
+     "price": 990,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 Tkl｝鳴潮限定版鍵盤/無線/藍牙/熱插拔/多功能滾輪/超長續航力",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛微軟 Xbox｝無線控制器(冰雪白)/搖桿/無線-藍牙/防滑握把/(無接收器)",
+     "price": 1590,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛微軟 Xbox｝無線控制器(黑)/搖桿/無線-藍牙/防滑握把/(無接收器)",
+     "price": 1590,
+     "discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V3 X ｝星穹鐵道限定版耳機/有線/無線/藍牙/TriForce驅動單體",
+     "price": 3990,
+     "discount": 300
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛華碩 ROG Falchion Ace 75 HE｝磁軸鍵盤(黑)/有線/8000Hz/V2磁軸/霍爾感應器【拆封品】",
+     "price": 4990,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI 5 1MA 487BTW｝Intel Core 3 100U (RAM.DISK.OS選購)",
+     "price": 9490,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "微星｛SPATIUM M560 1TB｝/Gen5/讀10200/寫8400/TLC【五年保】",
+     "price": 4888,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 FURY Renegade G5 4TB｝/讀14800/寫14000/TLC/DRAM快取【五年保】",
+     "price": 25000,
+     "discount": 0
+    },
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛微星 MAG COREFROZR AA13｝白 散熱器/4導管(6mm)/高15.2cm/TDP:240【XZ】",
+     "price": 790,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛利民 Wonder Vision 360 UB ARGB WHITE｝6.67吋曲面液晶/一體式風扇/6年【WXZ】",
+     "price": 7090,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛華碩 ProArt PA32UCE｝〈2H2P1C/IPS/含喇叭/HDR600/無亮點〉內建電動翻轉校色器",
+     "price": 23600,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛華碩 ROG Strix XG27AQWMG｝〈2H1P/WOLED/280Hz/HDR500/HDMI 2.1〉可升降旋轉",
+     "price": 13888,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛曜越 The Tower 600 黑｝顯卡28(40)/CPU高21/全景直立式/三面玻璃/支援背插(限ATX)",
+     "price": 4890,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛1st Player Mk5｝復古機械式鍵盤/有線/青軸/可換軸/Rgb/中文(Bs-Black3t)(原價1490)",
+     "price": 890,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Varmilo Minilo75 HE｝電競磁軸鍵盤(姬秋麗)/有線/8000Hz/環諾漢白玉軸/中文/Mendozae",
+     "price": 3990,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "櫻桃｛Cherry Mw5500｝三模滑鼠(白)/有線/無線8k/藍牙/30000Dpi/62g/3950感應",
+     "price": 1690,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G309 Lightspeed｝無線遊戲滑鼠(黑)/無線-藍芽/25000Dpi/86g/Lightforce 混和微動",
+     "price": 2190,
+     "discount": 100
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Lift｝ 人體工學垂直滑鼠(石墨灰)/無線-藍牙/57°垂直/適用小-中手型",
+     "old": 1990,
+     "new": 2490,
+     "diff": 500,
+     "pct": 25.13,
+     "old_discount": 100,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Lift｝ 人體工學垂直滑鼠(玫瑰粉)/無線-藍牙/57°垂直/適用小-中手型",
+     "old": 1990,
+     "new": 2490,
+     "diff": 500,
+     "pct": 25.13,
+     "old_discount": 100,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Lift｝ 人體工學垂直滑鼠(珍珠白)/無線-藍牙/57°垂直/適用小-中手型",
+     "old": 1990,
+     "new": 2490,
+     "diff": 500,
+     "pct": 25.13,
+     "old_discount": 100,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠(黑色)/Usb-c充電線/Hero2感應器/32000Dpi/混和微動/Rgb",
+     "old": 2490,
+     "new": 3090,
+     "diff": 600,
+     "pct": 24.1,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠(白色)/Usb-c充電線/Hero2感應器/32000Dpi混和微動/Rgb",
+     "old": 2490,
+     "new": 3090,
+     "diff": 600,
+     "pct": 24.1,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠(桃紅色)/Usb-c充電線/Hero2感應器/32000Dpi/混和微動/Rgb",
+     "old": 2490,
+     "new": 3090,
+     "diff": 600,
+     "pct": 24.1,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2c｝無線電競滑鼠(黑色)/混合微動/44000Dpi/51g/8000Hz/適用小型手",
+     "old": 3690,
+     "new": 4490,
+     "diff": 800,
+     "pct": 21.68,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2c｝無線電競滑鼠(白色)/混合微動/44000Dpi/51g/8000Hz/適用小型手",
+     "old": 3690,
+     "new": 4490,
+     "diff": 800,
+     "pct": 21.68,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2c｝無線電競滑鼠(粉色)/混合微動/44000Dpi/51g/8000Hz/適用小型手",
+     "old": 3690,
+     "new": 4490,
+     "diff": 800,
+     "pct": 21.68,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 Pebble 2 Combo｝無線藍牙鍵鼠組(石墨灰)(K380S 鍵盤+M350S 滑鼠)",
+     "old": 1490,
+     "new": 1790,
+     "diff": 300,
+     "pct": 20.13,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Vertical｝ 垂直滑鼠/有線-無線-藍牙/57°垂直/支援FLOW/人體工學/適用中-大手型",
+     "old": 2490,
+     "new": 2990,
+     "diff": 500,
+     "pct": 20.08,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛羅技 Brio 500｝ 網路攝影機 石墨黑/1080p 30Fps/USB-C/400萬畫素/自動對焦/4倍數位變焦",
+     "old": 2990,
+     "new": 3590,
+     "diff": 600,
+     "pct": 20.07,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛羅技 Brio 500｝ 網路攝影機 珍珠白/1080p 30Fps/USB-C/400萬畫素/自動對焦/4倍數位變焦",
+     "old": 2990,
+     "new": 3590,
+     "diff": 600,
+     "pct": 20.07,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛羅技 Brio 500｝ 網路攝影機 玫瑰粉/1080p 30Fps/USB-C/400萬畫素/自動對焦/4倍數位變焦",
+     "old": 2990,
+     "new": 3590,
+     "diff": 600,
+     "pct": 20.07,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠",
+     "old": 2290,
+     "new": 2690,
+     "diff": 400,
+     "pct": 17.47,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛Apc Bv1000-TW｝/1000VA/600W/(備援+突波*6)插座/在線互動式【包裝小破損】",
+     "old": 1790,
+     "new": 1490,
+     "diff": -300,
+     "pct": -16.76,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 Slim Solar+ K980｝光能無線鍵盤/無線(Logi Bolt)-藍牙/光能供電/支援Mac/接受器需另購",
+     "old": 2990,
+     "new": 3490,
+     "diff": 500,
+     "pct": 16.72,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Spotlight｝ 專業簡報器(灰)/無線/藍牙/快速充電/螢幕放大/30公尺範圍",
+     "old": 2990,
+     "new": 2490,
+     "diff": -500,
+     "pct": -16.72,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G923｝模擬賽車方向盤/Trueforce功能/支援PC.PS4/扭力2.2Nm 送Logi Shifter變速器",
+     "old": 8990,
+     "new": 10490,
+     "diff": 1500,
+     "pct": 16.69,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M331｝ SilentPlus 靜音滑鼠(黑)/無線/1000dpi/2.4G",
+     "old": 599,
+     "new": 699,
+     "diff": 100,
+     "pct": 16.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M331｝ SilentPlus 靜音滑鼠(藍)/無線/1000dpi/2.4G",
+     "old": 599,
+     "new": 699,
+     "diff": 100,
+     "pct": 16.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M331｝ SilentPlus 靜音滑鼠(紅)/無線/1000dpi/2.4G",
+     "old": 599,
+     "new": 699,
+     "diff": 100,
+     "pct": 16.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "〈套裝搭購優惠價〉｛羅技 M350s｝ 藍牙滑鼠",
+     "old": 599,
+     "new": 699,
+     "diff": 100,
+     "pct": 16.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Ergo M575 S｝ 無線軌跡球滑鼠(石墨黑)/雙模(藍牙或BOLT接收器)/人體工學",
+     "old": 1290,
+     "new": 1490,
+     "diff": 200,
+     "pct": 15.5,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Ergo M575 S｝ 無線軌跡球滑鼠(珍珠白)/雙模(藍牙或BOLT接收器)/人體工學",
+     "old": 1290,
+     "new": 1490,
+     "diff": 200,
+     "pct": 15.5,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 Wave Keys｝人體工學鍵盤(石墨灰)/無線/藍牙/一體成形手托/智能啟動功能",
+     "old": 1990,
+     "new": 2290,
+     "diff": 300,
+     "pct": 15.08,
+     "old_discount": 100,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 Wave Keys｝人體工學鍵盤(珍珠白)/無線/藍牙/一體成形手托/智能啟動功能",
+     "old": 1990,
+     "new": 2290,
+     "diff": 300,
+     "pct": 15.08,
+     "old_discount": 100,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 Wave Keys｝人體工學鍵盤(粉色)/無線/藍牙/一體成形手托/智能啟動功能",
+     "old": 1990,
+     "new": 2290,
+     "diff": 300,
+     "pct": 15.08,
+     "old_discount": 100,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 Wave Keys｝人體工學鍵盤(迷霧灰)/無線/藍牙/一體成形手托/智能啟動功能",
+     "old": 1990,
+     "new": 2290,
+     "diff": 300,
+     "pct": 15.08,
+     "old_discount": 100,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G502 X Lightspeed｝ 無線滑鼠(黑)/25600Dpi/Ptfe鼠貼/Lightforce微動",
+     "old": 3490,
+     "new": 2990,
+     "diff": -500,
+     "pct": -14.33,
+     "old_discount": 250,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G502 X Lightspeed｝ 無線滑鼠(白)/25600Dpi/Ptfe鼠貼/Lightforce微動",
+     "old": 3490,
+     "new": 2990,
+     "diff": -500,
+     "pct": -14.33,
+     "old_discount": 250,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M350s｝ 藍牙滑鼠(石墨灰)/無線(接受器需另購)+藍牙/左右手通用/1000dpi",
+     "old": 699,
+     "new": 799,
+     "diff": 100,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M350s｝ 藍牙滑鼠(珍珠白)/無線(接受器需另購)+藍牙/左右手通用/1000dpi",
+     "old": 699,
+     "new": 799,
+     "diff": 100,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M350s｝ 藍牙滑鼠(玫瑰粉)/無線(接受器需另購)+藍牙/左右手通用/1000dpi",
+     "old": 699,
+     "new": 799,
+     "diff": 100,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛羅技 C270｝ /動態HD720P/靜態300萬畫素/有線/單聲道麥克風/固定焦距",
+     "old": 699,
+     "new": 799,
+     "diff": 100,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛羅技 MX Brio Ultra HD｝ 網路攝影機 石墨黑/1920x1080 60Fps/500萬畫素/自動光線校正",
+     "old": 6990,
+     "new": 5990,
+     "diff": -1000,
+     "pct": -14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛羅技 MX Brio Ultra HD｝ 網路攝影機 珍珠白/1920x1080 60Fps/500萬畫素/自動光線校正",
+     "old": 6990,
+     "new": 5990,
+     "diff": -1000,
+     "pct": -14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G502 X Plus｝無線電競滑鼠(黑)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
+     "old": 3690,
+     "new": 4190,
+     "diff": 500,
+     "pct": 13.55,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G502 X Plus｝無線電競滑鼠(白)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
+     "old": 3690,
+     "new": 4190,
+     "diff": 500,
+     "pct": 13.55,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G502 X Plus｝無線電競滑鼠(暮光紫)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
+     "old": 3690,
+     "new": 4190,
+     "diff": 500,
+     "pct": 13.55,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G502 X Plus｝無線電競滑鼠(雪地薄荷)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
+     "old": 3690,
+     "new": 4190,
+     "diff": 500,
+     "pct": 13.55,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MX Keys S｝無線智能鍵盤/藍牙Usb-C充電/自訂智能背光設定/快捷鍵/石墨灰",
+     "old": 2990,
+     "new": 3390,
+     "diff": 400,
+     "pct": 13.38,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MX Keys S｝無線智能鍵盤/藍牙Usb-C充電/自訂智能背光設定/快捷鍵/珍珠白",
+     "old": 2990,
+     "new": 3390,
+     "diff": 400,
+     "pct": 13.38,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛羅技 C922 Pro Stream｝ /動態1080P 30FPS/軟體最高1500萬畫素/附腳架/自動對焦",
+     "old": 2990,
+     "new": 3390,
+     "diff": 400,
+     "pct": 13.38,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 G502 X Lightspeed｝ 無線滑鼠",
+     "old": 3090,
+     "new": 2690,
+     "diff": -400,
+     "pct": -12.94,
+     "old_discount": 250,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK470｝無線鍵鼠組(珍珠白)/無線/靜音/超薄/Nano接受器",
+     "old": 1590,
+     "new": 1390,
+     "diff": -200,
+     "pct": -12.58,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK470｝無線鍵鼠組(石墨灰)/無線/靜音/超薄/Nano接受器",
+     "old": 1590,
+     "new": 1390,
+     "diff": -200,
+     "pct": -12.58,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK470｝無線鍵鼠組(玫瑰粉)/無線/靜音/超薄/Nano接受器",
+     "old": 1590,
+     "new": 1390,
+     "diff": -200,
+     "pct": -12.58,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X Rapid｝類比磁軸電競鍵盤(黑)/有線/中文/強化多層吸音減震層/音量滾輪",
+     "old": 3990,
+     "new": 4490,
+     "diff": 500,
+     "pct": 12.53,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X Rapid｝類比磁軸電競鍵盤(白)/有線/中文/強化多層吸音減震層/音量滾輪",
+     "old": 3990,
+     "new": 4490,
+     "diff": 500,
+     "pct": 12.53,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X Rapid｝類比磁軸電競鍵盤(桃色)/有線/中文/強化多層吸音減震層/音量滾輪",
+     "old": 3990,
+     "new": 4490,
+     "diff": 500,
+     "pct": 12.53,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "(套裝主機搭購優惠)｛羅技 G923｝模擬賽車方向盤",
+     "old": 7990,
+     "new": 8990,
+     "diff": 1000,
+     "pct": 12.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛MSI MPG 321URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1〉PD 90W",
+     "old": 20588,
+     "new": 22900,
+     "diff": 2312,
+     "pct": 11.23,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MX Mechanical Mini｝無線智能機械式鍵盤/藍牙-無線BOLT接收器/茶軸/中文",
+     "old": 3690,
+     "new": 3290,
+     "diff": -400,
+     "pct": -10.84,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK295｝靜音鍵鼠組(石墨黑)/無線/多媒體按鍵/靜音",
+     "old": 899,
+     "new": 990,
+     "diff": 91,
+     "pct": 10.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK295｝靜音鍵鼠組(珍珠白)/無線/多媒體按鍵/靜音",
+     "old": 899,
+     "new": 990,
+     "diff": 91,
+     "pct": 10.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M650｝ 多工靜音無線滑鼠(石墨灰)/無線/SmartWheel捲動功能/自訂側邊按鈕",
+     "old": 990,
+     "new": 1090,
+     "diff": 100,
+     "pct": 10.1,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M650｝ 多工靜音無線滑鼠(玫瑰粉)/無線/SmartWheel捲動功能/自訂側邊按鈕",
+     "old": 990,
+     "new": 1090,
+     "diff": 100,
+     "pct": 10.1,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M650｝ 多工靜音無線滑鼠(珍珠白)/無線/SmartWheel捲動功能/自訂側邊按鈕",
+     "old": 990,
+     "new": 1090,
+     "diff": 100,
+     "pct": 10.1,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ MA320UG｝〈2H1C/IPS/120Hz/含喇叭/HDR400/鏡面/Thunderbolt 4〉可升降旋轉",
+     "old": 29888,
+     "new": 26888,
+     "diff": -3000,
+     "pct": -10.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MX Mechanical｝無線智能機械式鍵盤/藍牙-無線BOLT接收器/茶軸/中文",
+     "old": 3990,
+     "new": 3590,
+     "diff": -400,
+     "pct": -10.03,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/青軸/Rgb/中文",
+     "old": 5190,
+     "new": 4690,
+     "diff": -500,
+     "pct": -9.63,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/紅軸/Rgb/中文",
+     "old": 5190,
+     "new": 4690,
+     "diff": -500,
+     "pct": -9.63,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(白)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
+     "old": 5190,
+     "new": 4690,
+     "diff": -500,
+     "pct": -9.63,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
+     "old": 5190,
+     "new": 4690,
+     "diff": -500,
+     "pct": -9.63,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G515 Rapid Tkl｝類比磁軸鍵盤(黑)/有線/中文/矮軸/1000Hz/Pbt/Rgb",
+     "old": 3490,
+     "new": 3790,
+     "diff": 300,
+     "pct": 8.6,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G515 Rapid Tkl｝類比磁軸鍵盤(白)/有線/中文/矮軸/1000Hz/Pbt/Rgb",
+     "old": 3490,
+     "new": 3790,
+     "diff": 300,
+     "pct": 8.6,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2 Dex｝ 無線滑鼠(黑色)/混合微動/44000Dpi/超輕量60g/續航95hr/右手型",
+     "old": 3690,
+     "new": 3990,
+     "diff": 300,
+     "pct": 8.13,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2 Dex｝ 無線滑鼠(白色)/混合微動/44000Dpi/超輕量60g/續航95hr/右手型",
+     "old": 3690,
+     "new": 3990,
+     "diff": 300,
+     "pct": 8.13,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2 Dex｝ 無線滑鼠(桃紅色)/混合微動/44000Dpi/超輕量60g/續航95hr/右手型",
+     "old": 3690,
+     "new": 3990,
+     "diff": 300,
+     "pct": 8.13,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M750｝ 多工靜音無線滑鼠(石墨黑)/雙模(藍牙或BOLT接收器)/智慧滾輪/中小型手適用",
+     "old": 1290,
+     "new": 1390,
+     "diff": 100,
+     "pct": 7.75,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M750｝ 多工靜音無線滑鼠(玫瑰粉)/雙模(藍牙或BOLT接收器)/智慧滾輪/中小型手適用",
+     "old": 1290,
+     "new": 1390,
+     "diff": 100,
+     "pct": 7.75,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M750｝ 多工靜音無線滑鼠(珍珠白)/雙模(藍牙或BOLT接收器)/智慧滾輪/中小型手適用",
+     "old": 1290,
+     "new": 1390,
+     "diff": 100,
+     "pct": 7.75,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M750 L｝多工靜音無線滑鼠(石墨黑)/雙模(藍牙或BOLT接收器)/智慧滾輪/大型手適用",
+     "old": 1290,
+     "new": 1390,
+     "diff": 100,
+     "pct": 7.75,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M750 L｝多工靜音無線滑鼠(玫瑰粉)/雙模(藍牙或BOLT接收器)/智慧滾輪/大型手適用",
+     "old": 1290,
+     "new": 1390,
+     "diff": 100,
+     "pct": 7.75,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M750 L｝多工靜音無線滑鼠(珍珠白)/雙模(藍牙或BOLT接收器)/智慧滾輪/大型手適用",
+     "old": 1290,
+     "new": 1390,
+     "diff": 100,
+     "pct": 7.75,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Mobi｝ 無線折疊滑鼠(石墨黑)/雙模(藍牙或BOLT接收器需另購)/配備觸控面板",
+     "old": 2690,
+     "new": 2490,
+     "diff": -200,
+     "pct": -7.43,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Mobi｝ 無線折疊滑鼠(星暮紫)/雙模(藍牙或BOLT接收器需另購)/配備觸控面板",
+     "old": 2690,
+     "new": 2490,
+     "diff": -200,
+     "pct": -7.43,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Mobi｝ 無線折疊滑鼠(珍珠白)/雙模(藍牙或BOLT接收器需另購)/配備觸控面板",
+     "old": 2690,
+     "new": 2490,
+     "diff": -200,
+     "pct": -7.43,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X 3 Superstrike｝無線類比滑鼠(黑)/48000Dpi/HITS觸覺感應/支援無線充電",
+     "old": 6390,
+     "new": 5990,
+     "diff": -400,
+     "pct": -6.26,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X 3 Superstrike｝無線類比滑鼠(桃)/48000Dpi/HITS觸覺感應/支援無線充電",
+     "old": 6390,
+     "new": 5990,
+     "diff": -400,
+     "pct": -6.26,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G29｝Driving Force方向盤/支援PC.PS4 送Logi Shifter變速器",
+     "old": 8490,
+     "new": 7990,
+     "diff": -500,
+     "pct": -5.89,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 G502 X Plus｝ 無線電競滑鼠",
+     "old": 3490,
+     "new": 3690,
+     "diff": 200,
+     "pct": 5.73,
+     "old_discount": 250,
+     "new_discount": 250
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 H340｝ USB 耳麥/有線/立體聲音質/濾噪麥克風",
+     "old": 899,
+     "new": 949,
+     "diff": 50,
+     "pct": 5.56,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "Biwin 佰維｛NV3500 512G｝(石墨烯散熱片/Gen3/讀3500/寫2500/TLC【五年保】",
+     "old": 2699,
+     "new": 2550,
+     "diff": -149,
+     "pct": -5.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(石墨灰)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
+     "old": 2290,
+     "new": 2390,
+     "diff": 100,
+     "pct": 4.37,
+     "old_discount": 0,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(珍珠白)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
+     "old": 2290,
+     "new": 2390,
+     "diff": 100,
+     "pct": 4.37,
+     "old_discount": 0,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(玫瑰粉)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
+     "old": 2290,
+     "new": 2390,
+     "diff": 100,
+     "pct": 4.37,
+     "old_discount": 0,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠",
+     "old": 2390,
+     "new": 2290,
+     "diff": -100,
+     "pct": -4.18,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "【套裝搭購優惠】｛羅技 G515 Rapid Tkl｝類比磁軸鍵盤",
+     "old": 2990,
+     "new": 3090,
+     "diff": 100,
+     "pct": 3.34,
+     "old_discount": 100,
+     "new_discount": 250
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 FURY Renegade G5 2TB｝/讀14700/寫14000/TLC/DRAM快取【五年保】",
+     "old": 13900,
+     "new": 13500,
+     "diff": -400,
+     "pct": -2.88,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Master 4｝ 無線智能滑鼠(石墨灰)/2.4g/藍牙/8000Dpi/長效電池/可編程功能",
+     "old": 3590,
+     "new": 3690,
+     "diff": 100,
+     "pct": 2.79,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Master 4｝ 無線智能滑鼠(珍珠白)/2.4g/藍牙/8000Dpi/長效電池/可編程功能",
+     "old": 3590,
+     "new": 3690,
+     "diff": 100,
+     "pct": 2.79,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Master 4 for Mac｝ 無線智能滑鼠(珍珠白)/2.4g/藍牙/8000Dpi/長效電池/可編程功能",
+     "old": 3590,
+     "new": 3690,
+     "diff": 100,
+     "pct": 2.79,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "【套裝搭購優惠】｛羅技 G Pro X Tkl Rapid｝類比磁軸電競鍵盤",
+     "old": 3990,
+     "new": 3890,
+     "diff": -100,
+     "pct": -2.51,
+     "old_discount": 250,
+     "new_discount": 250
+    }
+   ],
+   "discount_changed": [
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "〈套裝搭購優惠價〉｛羅技 MK345｝鍵鼠組/無線/多媒體鍵/2.4 GHz 無線連線技術",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "【套裝搭購優惠】｛羅技 ALTO KEYS K98M｝無線機械式鍵盤",
+     "price": 1990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "【套裝搭購優惠】｛羅技 G512 X 98｝類比機械雙軸電競鍵盤",
+     "price": 4690,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "【套裝搭購優惠】｛羅技 G915 X｝無線三模機械鍵盤",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 ALTO KEYS K98M｝無線機械式鍵盤(夢幻紫)/無線/藍牙/大理石軸/中文/熱插拔",
+     "price": 2290,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 ALTO KEYS K98M｝無線機械式鍵盤(珍珠白)/無線/藍牙/大理石軸/中文/熱插拔",
+     "price": 2290,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 ALTO KEYS K98M｝無線機械式鍵盤(石墨黑)/無線/藍牙/大理石軸/中文/熱插拔",
+     "price": 2290,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X 2 Rapid｝類比磁軸電競鍵盤(桃)/有線/中文/快速觸發/音量滾輪/Rgb",
+     "price": 7290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X 2 Rapid｝類比磁軸電競鍵盤(白)/有線/中文/快速觸發/音量滾輪/Rgb",
+     "price": 7290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X 2 Rapid｝類比磁軸電競鍵盤(黑)/有線/中文/快速觸發/音量滾輪/Rgb",
+     "price": 7290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X 60%｝專業機械式電競鍵盤(桃色)/有線-Lightspeed 無線-藍芽/光軸/中文",
+     "price": 6490,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X 60%｝專業機械式電競鍵盤(白)/有線-Lightspeed 無線-藍芽/光軸/中文",
+     "price": 6490,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X 60%｝專業機械式電競鍵盤(黑)/有線-Lightspeed 無線-藍芽/光軸/中文",
+     "price": 6490,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X Tkl｝無線三模機械式鍵盤(桃色)/有線+Lightspeed 2.4G+藍牙/中文/茶軸/Rgb",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X Tkl｝無線三模機械式鍵盤(白)/有線+Lightspeed 2.4G+藍牙/中文/茶軸/Rgb",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X Tkl｝無線三模機械式鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/中文/茶軸/Rgb",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X V2｝機械式鍵盤/有線/GX青軸/Rgb/87鍵/中文",
+     "price": 3990,
+     "old_discount": 250,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X2 Rapid｝類比磁軸電競鍵盤(桃)/有線/中文/快速觸發/音量滾輪/Rgb",
+     "price": 7290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X2 Rapid｝類比磁軸電競鍵盤(白)/有線/中文/快速觸發/音量滾輪/Rgb",
+     "price": 7290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G Pro X2 Rapid｝類比磁軸電競鍵盤(黑)/有線/中文/快速觸發/音量滾輪/Rgb",
+     "price": 7290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G RS50｝賽車模擬方向盤/8Nm扭力/支援Trueforce/支援PC.PS(廠商指送)",
+     "price": 22990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G316 X 98｝電競鍵盤(白)/有線8K/線性軸/中文/多媒體旋鈕搭/LED點陣屏",
+     "price": 2990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G316 X 98｝電競鍵盤(白)/有線8K/觸感軸/中文/多媒體旋鈕搭/LED點陣屏",
+     "price": 2990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G316 X 98｝電競鍵盤(紫)/有線8K/線性軸/中文/多媒體旋鈕搭/LED點陣屏",
+     "price": 2990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G316 X 98｝電競鍵盤(紫)/有線8K/觸感軸/中文/多媒體旋鈕搭/LED點陣屏",
+     "price": 2990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G316 X 98｝電競鍵盤(黑)/有線8K/線性軸/中文/多媒體旋鈕搭/LED點陣屏",
+     "price": 2990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G316 X 98｝電競鍵盤(黑)/有線8K/觸感軸/中文/多媒體旋鈕搭/LED點陣屏",
+     "price": 2990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (白)/有線8K/線性軸+磁軸/熱插拔/Rgb",
+     "price": 4690,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (白)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
+     "price": 4690,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (黑)/有線8K/線性軸+磁軸/熱插拔/Rgb",
+     "price": 4690,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (黑)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
+     "price": 4690,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤+羅技 G512 X 75 磨砂透明壓克力手托",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (白)/有線8K/線性軸+磁軸/熱插拔/Rgb",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (白)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (黑)/有線8K/線性軸+磁軸/熱插拔/Rgb",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (黑)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
+     "price": 4990,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512｝機械式鍵盤/有線/GX茶軸(觸感)/Rgb/中文",
+     "price": 2290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G512｝機械式鍵盤/有線/GX青軸(敲擊)/Rgb/中文",
+     "price": 2290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G515 Tkl｝三模輕薄無線機械式鍵盤(白)/有線-無線-藍芽/GL茶軸/Pbt/Rgb",
+     "price": 2690,
+     "old_discount": 250,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G515 Tkl｝三模輕薄無線機械式鍵盤(黑)/有線-無線-藍芽/GL茶軸/Pbt/Rgb",
+     "price": 2690,
+     "old_discount": 250,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G515 Tkl｝輕薄機械式鍵盤(黑)/有線/GL茶軸/Pbt/Rgb",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X｝無線三模機械鍵盤(白)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
+     "price": 5290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/紅軸/Rgb/中文",
+     "price": 5290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
+     "price": 5290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 G915 X｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/青軸/Rgb/中文",
+     "price": 5290,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 K580｝超薄跨平台藍牙鍵盤(玫瑰粉)/USB-藍牙雙用/支援Android/iOS",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 K580｝超薄跨平台藍牙鍵盤(珍珠白)/USB-藍牙雙用/支援Android/iOS",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 K580｝超薄跨平台藍牙鍵盤(石墨灰)/USB-藍牙雙用/支援Android/iOS",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 K650｝無線舒適鍵盤(珍珠白)/低緩衝鍵帽設計/一體成型手托/防潑水/快捷鍵",
+     "price": 1490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 K650｝無線舒適鍵盤(石墨灰)/低緩衝鍵帽設計/一體成型手托/防潑水/快捷鍵",
+     "price": 1490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 K950｝無線纖薄鍵盤/無線(Logi Bolt)-藍牙5.1/多裝置連線/低噪音打字",
+     "price": 2990,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK345｝鍵鼠組/無線/多媒體鍵/2.4 GHz 無線連線技術",
+     "price": 1390,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK540｝無線鍵鼠組/Unifying接收器/K540鍵盤+M310滑鼠/熟悉的打字體驗",
+     "price": 1990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK850｝鍵鼠組/無線/藍牙/Unifying/Easy-Switch技術/Duolink軟體",
+     "price": 3690,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK880｝多工舒適無線鍵鼠組/無線(Bolt 接受器另購)/藍牙/掌墊滑鼠/掌托設計",
+     "price": 3190,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MK950｝無線纖薄靜音鍵鼠組/無線(Logi Bolt)-藍牙5.1/多作業系統相容性",
+     "price": 3990,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛羅技 MX Keys S｝無線智能鍵盤+羅技 MX Anywhere 3S〈組合優惠〉原價6980",
+     "price": 4980,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 G Pro X Superlight 2｝無線滑鼠(黑)",
+     "price": 2790,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 Lift｝ 人體工學垂直滑鼠",
+     "price": 1990,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 M840 L｝ 多工舒適無線滑鼠",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 M850 L｝ 多工舒適無線滑鼠",
+     "price": 1490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 MX Anywhere 3S｝ 無線滑鼠",
+     "price": 2090,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 MX Master 3s Lite｝ 藍芽滑鼠",
+     "price": 2590,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 MX Master 4｝ 無線智能滑鼠",
+     "price": 3290,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "【套裝搭購優惠】｛羅技 MX Vertical｝ 垂直滑鼠",
+     "price": 2290,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(桃色)/44000Dpi/超輕量57g/續航88h/1000Hz",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(白色)/44000Dpi/超輕量57g/續航88h/1000Hz",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(紅色)/44000Dpi/超輕量57g/續航88h/1000Hz",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(黑色)/44000Dpi/超輕量57g/續航88h/1000Hz",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G304 X Superlight｝無線滑鼠(白)/有線/2.4G/44000Dpi/59g輕量化",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G304 X Superlight｝無線滑鼠(紫)/有線/2.4G/44000Dpi/59g輕量化",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G304 X Superlight｝無線滑鼠(黑)/有線/2.4G/44000Dpi/59g輕量化",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G309 Lightspeed｝無線遊戲滑鼠(白)/無線-藍芽/25000Dpi/86g/Lightforce 混和微動",
+     "price": 2190,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G502 Lightspeed｝ 無線電競滑鼠(黑色)/無線/25600Dpi/砝碼/Rgb/飛輪滾輪",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 G703｝ 無線電競滑鼠/有線+Lightspeed無線/16000Dpi/Rgb/可配重",
+     "price": 2490,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M840 L｝ 多工舒適無線滑鼠(珍珠白)/藍牙/2.4g(需另購接收器)/弧線造型/大型手適用",
+     "price": 1590,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M840 L｝ 多工舒適無線滑鼠(石墨黑)/藍牙/2.4g(需另購接收器)/弧線造型/大型手適用",
+     "price": 1590,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M850 L｝ 多工舒適無線滑鼠(珍珠白)/藍牙/2.4g(需另購接收器)/內建掌墊/大型手適用",
+     "price": 1790,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 M850 L｝ 多工舒適無線滑鼠(石墨黑)/藍牙/2.4g(需另購接收器)/內建掌墊/大型手適用",
+     "price": 1790,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Ergo S｝ 無線軌跡球滑鼠/雙模(藍牙或BOLT接收器)/傾斜20°調整/適用中-大手型",
+     "price": 2490,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 MX Master 3s Lite｝ 藍芽滑鼠(石墨灰)/2.4G/藍牙/8000Dpi(贈BOLT接收器USB-C)",
+     "price": 2990,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 R500s｝ 雷射簡報遙控器(黑)/無線-藍牙/紅光/20公尺操作範圍",
+     "price": 1590,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 R800｝ 專業簡報器/無線/2.4GHz/綠光雷射/液晶顯示",
+     "price": 2690,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Spotlight 2｝ 多功能數位雷射簡報器(星暮紫)/無線(Bolt)/藍牙/30公尺範圍",
+     "price": 3990,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Spotlight 2｝ 多功能數位雷射簡報器(流沙金)/無線(Bolt)/藍牙/30公尺範圍",
+     "price": 3990,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛羅技 Spotlight 2｝ 多功能數位雷射簡報器(石墨黑)/無線(Bolt)/藍牙/30公尺範圍",
+     "price": 3990,
+     "old_discount": 200,
+     "new_discount": 150
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "(套裝主機搭購優惠)｛羅技 G Pro X 3 Lightspeed｝無線電競耳機",
+     "price": 6390,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G Pro X 2 Lightspeed｝無線電競耳機(桃色)/有線/2.4g/藍牙/石墨烯單體/Blue Voice技術",
+     "price": 5490,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G Pro X 2 Lightspeed｝無線電競耳機(白)/有線/2.4g/藍牙/石墨烯單體/Blue Voice技術",
+     "price": 5490,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G Pro X 2 Lightspeed｝無線電競耳機(黑)/有線/2.4g/藍牙/石墨烯單體/Blue Voice技術",
+     "price": 5490,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G325 Lightspeed｝雙模無線耳機(丁香紫)/2.4G/藍牙/透氣針織布料/AI降噪/輕量化",
+     "price": 2290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G325 Lightspeed｝雙模無線耳機(暗夜黑)/2.4G/藍牙/透氣針織布料/AI降噪/輕量化",
+     "price": 2290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G325 Lightspeed｝雙模無線耳機(極地白)/2.4G/藍牙/透氣針織布料/AI降噪/輕量化",
+     "price": 2290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G535 Wireless｝ 無線電競耳機/Lightspeed 技術/輕量化/40mm單體/Discord認證",
+     "price": 2990,
+     "old_discount": 250,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/白",
+     "price": 2690,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/紫",
+     "price": 2690,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/藍",
+     "price": 2690,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/黑",
+     "price": 2690,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 G735｝ 無線美型RGB遊戲耳麥(白)/無線-藍牙/40mm單體/輕巧/Rgb",
+     "price": 4690,
+     "old_discount": 250,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 H390｝ USB 耳麥(玫瑰粉)/有線-Usb/抗噪音麥克風/音量及靜音線控制裝置",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 H390｝ USB 耳麥(珍珠白)/有線-Usb/抗噪音麥克風/音量及靜音線控制裝置",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 H390｝ USB 耳麥(石墨灰)/有線-Usb/抗噪音麥克風/音量及靜音線控制裝置",
+     "price": 1290,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛羅技 H540｝ USB 耳麥/有線/雷射微調/皮革耳罩",
+     "price": 1590,
+     "old_discount": 100,
+     "new_discount": 0
+    }
+   ],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/26 19:27",
    "prev_quote_date": "2026/12/26 14:37",
    "fetched_at": "2026-12-26T19:49:17+08:00",

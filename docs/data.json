@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/26 19:27",
- "fetched_at": "2026-12-28T11:06:35+08:00",
+ "quote_date": "2026/12/28 11:30",
+ "fetched_at": "2026-12-28T12:20:20+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -705,17 +705,6 @@
        "flags": [
         "熱賣",
         "限購"
-       ]
-      },
-      {
-       "name": "｛MSI CUBI 5 1MA 487BTW｝Intel Core 3 100U (RAM.DISK.OS選購)",
-       "price": 9490,
-       "list_price": 9900,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
        ]
       },
       {
@@ -11949,19 +11938,8 @@
       },
       {
        "name": "｛金士頓 FURY Renegade G5 2TB｝/讀14700/寫14000/TLC/DRAM快取【五年保】",
-       "price": 13900,
+       "price": 13500,
        "list_price": 18000,
-       "discount": 0,
-       "watt": 3,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛金士頓 FURY Renegade G5 4TB｝/讀14800/寫14000/TLC/DRAM快取【五年保】",
-       "price": 25000,
-       "list_price": 32000,
        "discount": 0,
        "watt": 3,
        "flags": [
@@ -12144,14 +12122,6 @@
       {
        "name": "十銓 T-Force GC PRO(石墨烯)4TB/Gen5 讀12500M/寫11000/DRAM快取【五年保】",
        "price": 17880,
-       "list_price": null,
-       "discount": 0,
-       "watt": 3,
-       "flags": []
-      },
-      {
-       "name": "微星｛SPATIUM M560 1TB｝/Gen5/讀10200/寫8400/TLC【五年保】",
-       "price": 4888,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -12773,12 +12743,14 @@
       },
       {
        "name": "Biwin 佰維｛NV3500 512G｝(石墨烯散熱片/Gen3/讀3500/寫2500/TLC【五年保】",
-       "price": 2699,
-       "list_price": null,
+       "price": 2550,
+       "list_price": 2699,
        "discount": 0,
        "watt": 3,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -16569,14 +16541,6 @@
        "discount": 0,
        "watt": 5,
        "flags": []
-      },
-      {
-       "name": "｛微星 MAG COREFROZR AA13｝白 散熱器/4導管(6mm)/高15.2cm/TDP:240【XZ】",
-       "price": 790,
-       "list_price": null,
-       "discount": 0,
-       "watt": 5,
-       "flags": []
       }
      ]
     },
@@ -18616,14 +18580,6 @@
       {
        "name": "｛利民 Wonder Vision 360 UB ARGB BLACK｝6.67吋曲面液晶/一體式風扇/6年【WXZ】",
        "price": 6990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 10,
-       "flags": []
-      },
-      {
-       "name": "｛利民 Wonder Vision 360 UB ARGB WHITE｝6.67吋曲面液晶/一體式風扇/6年【WXZ】",
-       "price": 7090,
        "list_price": null,
        "discount": 0,
        "watt": 10,
@@ -21274,6 +21230,14 @@
        "flags": []
       },
       {
+       "name": "【主機搭購】｛Acer Nitro VG240Y P6｝〈1H1P/IPS/144Hz/含喇叭〉",
+       "price": 2388,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "【主機搭購】｛Acer Nitro ED270 P0｝〈1H1P/VA曲面/1500R/144Hz/含喇叭〉",
        "price": 2999,
        "list_price": null,
@@ -23229,6 +23193,14 @@
        "flags": []
       },
       {
+       "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
+       "price": 4990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛MSI PRO MAX 271QPHW E14｝〈2H1P1C/IPS/144Hz/含喇叭/白色〉可升降旋轉",
        "price": 5990,
        "list_price": null,
@@ -24388,14 +24360,6 @@
        ]
       },
       {
-       "name": "｛華碩 ROG Strix XG27AQWMG｝〈2H1P/WOLED/280Hz/HDR500/HDMI 2.1〉可升降旋轉",
-       "price": 13888,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛華碩 ROG Strix XG27ACDMS｝〈1H1P1C/OLED/280Hz/HDR400/HDMI 2.1〉可升降旋轉",
        "price": 13888,
        "list_price": null,
@@ -25474,14 +25438,11 @@
       },
       {
        "name": "｛MSI MPG 321URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1〉PD 90W",
-       "price": 20588,
-       "list_price": 20888,
+       "price": 22900,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛MSI MPG 322URX QD-OLED｝〈2H1P1C/OLED/240Hz/HDR400/HDMI 2.1/DP 2.1〉",
@@ -25650,11 +25611,14 @@
       },
       {
        "name": "｛BenQ MA320UG｝〈2H1C/IPS/120Hz/含喇叭/HDR400/鏡面/Thunderbolt 4〉可升降旋轉",
-       "price": 29888,
-       "list_price": null,
+       "price": 26888,
+       "list_price": 29888,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛BenQ PV3200U｝〈3H1C/IPS/含喇叭/HDR400〉可升降旋轉.ICCsync色彩模式調整",
@@ -25964,14 +25928,6 @@
         "價格異動",
         "下殺"
        ]
-      },
-      {
-       "name": "｛華碩 ProArt PA32UCE｝〈2H2P1C/IPS/含喇叭/HDR600/無亮點〉內建電動翻轉校色器",
-       "price": 23600,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       },
       {
        "name": "｛華碩 ProArt PA329CDV｝〈1H2P1C/OLED/120Hz/含喇叭/KVM/HDR10〉可升降旋轉",
@@ -32958,14 +32914,6 @@
       {
        "name": "｛曜越 The Tower 300 泡泡粉｝顯卡長40/CPU高21/全景玻璃/八角柱造型/支援背插/M-ATX",
        "price": 4290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛曜越 The Tower 600 黑｝顯卡28(40)/CPU高21/全景直立式/三面玻璃/支援背插(限ATX)",
-       "price": 4890,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -39988,33 +39936,33 @@
        "name": "｛羅技 G Pro X2 Rapid｝類比磁軸電競鍵盤(黑)/有線/中文/快速觸發/音量滾輪/Rgb",
        "price": 7290,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X2 Rapid｝類比磁軸電競鍵盤(白)/有線/中文/快速觸發/音量滾輪/Rgb",
        "price": 7290,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X2 Rapid｝類比磁軸電競鍵盤(桃)/有線/中文/快速觸發/音量滾輪/Rgb",
        "price": 7290,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
@@ -41014,6 +40962,16 @@
        "flags": []
       },
       {
+       "name": "｛Cherry Mx Board 2.0S｝Mx2a 機械式鍵盤 黑色/青軸/中文",
+       "price": 990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 機械式鍵盤/有線/黑色/茶軸/中文/無鋼板",
        "price": 1990,
        "list_price": null,
@@ -41538,6 +41496,14 @@
       {
        "name": "｛Razer Huntsman V3 Pro Tkl CS2｝絕對武力2聯名鍵盤/有線/二代光軸/磁吸手托/英文",
        "price": 5290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer BlackWidow V4 Tkl｝鳴潮限定版鍵盤/無線/藍牙/熱插拔/多功能滾輪/超長續航力",
+       "price": 6990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -42301,16 +42267,6 @@
        "flags": [
         "熱賣"
        ]
-      },
-      {
-       "name": "｛Varmilo Minilo75 HE｝電競磁軸鍵盤(姬秋麗)/有線/8000Hz/環諾漢白玉軸/中文/Mendozae",
-       "price": 3990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
       }
      ]
     },
@@ -42627,16 +42583,6 @@
     {
      "label": "首席玩家 1st Player 機械式鍵盤",
      "items": [
-      {
-       "name": "｛1st Player Mk5｝復古機械式鍵盤/有線/青軸/可換軸/Rgb/中文(Bs-Black3t)(原價1490)",
-       "price": 890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
       {
        "name": "｛1st Player Mk980｝白圭之惑 機械式鍵盤/有線/青軸/中文/96%配置/插拔軸/Rgb",
        "price": 1390,
@@ -43517,128 +43463,116 @@
       },
       {
        "name": "｛羅技 MK295｝靜音鍵鼠組(石墨黑)/無線/多媒體按鍵/靜音",
-       "price": 899,
-       "list_price": 990,
+       "price": 990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 MK295｝靜音鍵鼠組(珍珠白)/無線/多媒體按鍵/靜音",
-       "price": 899,
-       "list_price": 990,
+       "price": 990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 MK345｝鍵鼠組/無線/多媒體鍵/2.4 GHz 無線連線技術",
        "price": 1390,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "〈套裝搭購優惠價〉｛羅技 MK345｝鍵鼠組/無線/多媒體鍵/2.4 GHz 無線連線技術",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "酷幣100"
+        "熱賣"
        ]
       },
       {
        "name": "｛羅技 MK470｝無線鍵鼠組(珍珠白)/無線/靜音/超薄/Nano接受器",
-       "price": 1590,
-       "list_price": null,
-       "discount": 100,
+       "price": 1390,
+       "list_price": 1590,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 MK470｝無線鍵鼠組(石墨灰)/無線/靜音/超薄/Nano接受器",
-       "price": 1590,
-       "list_price": null,
-       "discount": 100,
+       "price": 1390,
+       "list_price": 1590,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 MK470｝無線鍵鼠組(玫瑰粉)/無線/靜音/超薄/Nano接受器",
-       "price": 1590,
-       "list_price": null,
-       "discount": 100,
+       "price": 1390,
+       "list_price": 1590,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 MK540｝無線鍵鼠組/Unifying接收器/K540鍵盤+M310滑鼠/熟悉的打字體驗",
        "price": 1990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 MK850｝鍵鼠組/無線/藍牙/Unifying/Easy-Switch技術/Duolink軟體",
        "price": 3690,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MK880｝多工舒適無線鍵鼠組/無線(Bolt 接受器另購)/藍牙/掌墊滑鼠/掌托設計",
        "price": 3190,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MK950｝無線纖薄靜音鍵鼠組/無線(Logi Bolt)-藍牙5.1/多作業系統相容性",
        "price": 3990,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Pebble 2 Combo｝無線藍牙鍵鼠組(石墨灰)(K380S 鍵盤+M350S 滑鼠)",
-       "price": 1490,
-       "list_price": 1590,
-       "discount": 100,
+       "price": 1790,
+       "list_price": null,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
+       "flags": []
       }
      ]
     },
@@ -43689,219 +43623,202 @@
        "name": "｛羅技 K580｝超薄跨平台藍牙鍵盤(石墨灰)/USB-藍牙雙用/支援Android/iOS",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 K580｝超薄跨平台藍牙鍵盤(珍珠白)/USB-藍牙雙用/支援Android/iOS",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 K580｝超薄跨平台藍牙鍵盤(玫瑰粉)/USB-藍牙雙用/支援Android/iOS",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 K650｝無線舒適鍵盤(石墨灰)/低緩衝鍵帽設計/一體成型手托/防潑水/快捷鍵",
        "price": 1490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 K650｝無線舒適鍵盤(珍珠白)/低緩衝鍵帽設計/一體成型手托/防潑水/快捷鍵",
        "price": 1490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 K950｝無線纖薄鍵盤/無線(Logi Bolt)-藍牙5.1/多裝置連線/低噪音打字",
        "price": 2990,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Slim Solar+ K980｝光能無線鍵盤/無線(Logi Bolt)-藍牙/光能供電/支援Mac/接受器需另購",
-       "price": 2990,
-       "list_price": 3490,
-       "discount": 200,
+       "price": 3490,
+       "list_price": null,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Wave Keys｝人體工學鍵盤(石墨灰)/無線/藍牙/一體成形手托/智能啟動功能",
-       "price": 1990,
-       "list_price": 2290,
-       "discount": 100,
+       "price": 2290,
+       "list_price": null,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Wave Keys｝人體工學鍵盤(珍珠白)/無線/藍牙/一體成形手托/智能啟動功能",
-       "price": 1990,
-       "list_price": 2290,
-       "discount": 100,
+       "price": 2290,
+       "list_price": null,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Wave Keys｝人體工學鍵盤(粉色)/無線/藍牙/一體成形手托/智能啟動功能",
-       "price": 1990,
-       "list_price": 2290,
-       "discount": 100,
+       "price": 2290,
+       "list_price": null,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Wave Keys｝人體工學鍵盤(迷霧灰)/無線/藍牙/一體成形手托/智能啟動功能",
-       "price": 1990,
-       "list_price": 2290,
-       "discount": 100,
+       "price": 2290,
+       "list_price": null,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 ALTO KEYS K98M｝無線機械式鍵盤(石墨黑)/無線/藍牙/大理石軸/中文/熱插拔",
        "price": 2290,
        "list_price": 2490,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 ALTO KEYS K98M｝無線機械式鍵盤(珍珠白)/無線/藍牙/大理石軸/中文/熱插拔",
        "price": 2290,
        "list_price": 2490,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 ALTO KEYS K98M｝無線機械式鍵盤(夢幻紫)/無線/藍牙/大理石軸/中文/熱插拔",
        "price": 2290,
        "list_price": 2490,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 ALTO KEYS K98M｝無線機械式鍵盤",
        "price": 1990,
        "list_price": 2290,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "熱賣",
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 MX Keys S｝無線智能鍵盤/藍牙Usb-C充電/自訂智能背光設定/快捷鍵/石墨灰",
-       "price": 2990,
+       "price": 3390,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Keys S｝無線智能鍵盤/藍牙Usb-C充電/自訂智能背光設定/快捷鍵/珍珠白",
-       "price": 2990,
+       "price": 3390,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Keys S｝無線智能鍵盤+羅技 MX Anywhere 3S〈組合優惠〉原價6980",
        "price": 4980,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Mechanical Mini｝無線智能機械式鍵盤/藍牙-無線BOLT接收器/茶軸/中文",
-       "price": 3690,
-       "list_price": null,
-       "discount": 200,
+       "price": 3290,
+       "list_price": 3690,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "價格異動",
+        "下殺",
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Mechanical｝無線智能機械式鍵盤/藍牙-無線BOLT接收器/茶軸/中文",
-       "price": 3990,
-       "list_price": null,
-       "discount": 200,
+       "price": 3590,
+       "list_price": 3990,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "價格異動",
+        "下殺",
+        "酷幣150"
        ]
       }
      ]
@@ -43921,81 +43838,65 @@
        "name": "｛羅技 G316 X 98｝電競鍵盤(黑)/有線8K/觸感軸/中文/多媒體旋鈕搭/LED點陣屏",
        "price": 2990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G316 X 98｝電競鍵盤(黑)/有線8K/線性軸/中文/多媒體旋鈕搭/LED點陣屏",
        "price": 2990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G316 X 98｝電競鍵盤(白)/有線8K/觸感軸/中文/多媒體旋鈕搭/LED點陣屏",
        "price": 2990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G316 X 98｝電競鍵盤(白)/有線8K/線性軸/中文/多媒體旋鈕搭/LED點陣屏",
        "price": 2990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G316 X 98｝電競鍵盤(紫)/有線8K/觸感軸/中文/多媒體旋鈕搭/LED點陣屏",
        "price": 2990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G316 X 98｝電競鍵盤(紫)/有線8K/線性軸/中文/多媒體旋鈕搭/LED點陣屏",
        "price": 2990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G512｝機械式鍵盤/有線/GX青軸(敲擊)/Rgb/中文",
        "price": 2290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G512｝機械式鍵盤/有線/GX茶軸(觸感)/Rgb/中文",
        "price": 2290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G512｝機械式鍵盤",
@@ -44011,203 +43912,214 @@
        "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (黑)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
        "price": 4690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (白)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
        "price": 4690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (黑)/有線8K/線性軸+磁軸/熱插拔/Rgb",
        "price": 4690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤 (白)/有線8K/線性軸+磁軸/熱插拔/Rgb",
        "price": 4690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 75｝類比機械雙軸電競鍵盤+羅技 G512 X 75 磨砂透明壓克力手托",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (黑)/有線8K/線性軸+磁軸/熱插拔/Rgb",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (白)/有線8K/線性軸+磁軸/熱插拔/Rgb",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (黑)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G512 X 98｝類比機械雙軸電競鍵盤 (白)/有線8K/觸感軸+磁軸/熱插拔/Rgb",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G512 X 98｝類比機械雙軸電競鍵盤",
        "price": 4690,
        "list_price": 4990,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
         "價格異動",
         "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X V2｝機械式鍵盤/有線/GX青軸/Rgb/87鍵/中文",
        "price": 3990,
        "list_price": null,
-       "discount": 250,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣250"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G Pro X Tkl｝無線三模機械式鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/中文/茶軸/Rgb",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Tkl｝無線三模機械式鍵盤(白)/有線+Lightspeed 2.4G+藍牙/中文/茶軸/Rgb",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Tkl｝無線三模機械式鍵盤(桃色)/有線+Lightspeed 2.4G+藍牙/中文/茶軸/Rgb",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 60%｝專業機械式電競鍵盤(黑)/有線-Lightspeed 無線-藍芽/光軸/中文",
        "price": 6490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 60%｝專業機械式電競鍵盤(白)/有線-Lightspeed 無線-藍芽/光軸/中文",
        "price": 6490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 60%｝專業機械式電競鍵盤(桃色)/有線-Lightspeed 無線-藍芽/光軸/中文",
        "price": 6490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Rapid｝類比磁軸電競鍵盤(黑)/有線/中文/強化多層吸音減震層/音量滾輪",
-       "price": 3990,
+       "price": 4490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Rapid｝類比磁軸電競鍵盤(白)/有線/中文/強化多層吸音減震層/音量滾輪",
-       "price": 3990,
+       "price": 4490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Rapid｝類比磁軸電競鍵盤(桃色)/有線/中文/強化多層吸音減震層/音量滾輪",
-       "price": 3990,
+       "price": 4490,
        "list_price": null,
+       "discount": 400,
+       "watt": 0,
+       "flags": [
+        "酷幣400"
+       ]
+      },
+      {
+       "name": "【套裝搭購優惠】｛羅技 G Pro X Tkl Rapid｝類比磁軸電競鍵盤",
+       "price": 3890,
+       "list_price": 3990,
        "discount": 250,
        "watt": 0,
        "flags": [
+        "熱賣",
+        "價格異動",
+        "下殺",
         "酷幣250"
        ]
       },
@@ -44215,83 +44127,68 @@
        "name": "｛羅技 G Pro X 2 Rapid｝類比磁軸電競鍵盤(黑)/有線/中文/快速觸發/音量滾輪/Rgb",
        "price": 7290,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 2 Rapid｝類比磁軸電競鍵盤(白)/有線/中文/快速觸發/音量滾輪/Rgb",
        "price": 7290,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 2 Rapid｝類比磁軸電競鍵盤(桃)/有線/中文/快速觸發/音量滾輪/Rgb",
        "price": 7290,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
-       ]
-      },
-      {
-       "name": "【套裝搭購優惠】｛羅技 G Pro X Tkl Rapid｝類比磁軸電競鍵盤",
-       "price": 3990,
-       "list_price": null,
-       "discount": 250,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G515 Tkl｝輕薄機械式鍵盤(黑)/有線/GL茶軸/Pbt/Rgb",
        "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G515 Tkl｝三模輕薄無線機械式鍵盤(黑)/有線-無線-藍芽/GL茶軸/Pbt/Rgb",
        "price": 2690,
        "list_price": 3290,
-       "discount": 250,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣250"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 G515 Tkl｝三模輕薄無線機械式鍵盤(白)/有線-無線-藍芽/GL茶軸/Pbt/Rgb",
        "price": 2690,
        "list_price": 3290,
-       "discount": 250,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣250"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 G515 Rapid Tkl｝類比磁軸鍵盤(黑)/有線/中文/矮軸/1000Hz/Pbt/Rgb",
-       "price": 3490,
+       "price": 3790,
        "list_price": 4790,
        "discount": 250,
        "watt": 0,
@@ -44303,7 +44200,7 @@
       },
       {
        "name": "｛羅技 G515 Rapid Tkl｝類比磁軸鍵盤(白)/有線/中文/矮軸/1000Hz/Pbt/Rgb",
-       "price": 3490,
+       "price": 3790,
        "list_price": 4790,
        "discount": 250,
        "watt": 0,
@@ -44315,13 +44212,13 @@
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G515 Rapid Tkl｝類比磁軸鍵盤",
-       "price": 2990,
+       "price": 3090,
        "list_price": null,
-       "discount": 100,
+       "discount": 250,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣100"
+        "酷幣250"
        ]
       },
       {
@@ -44346,101 +44243,109 @@
       },
       {
        "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/青軸/Rgb/中文",
-       "price": 5190,
-       "list_price": null,
-       "discount": 250,
+       "price": 4690,
+       "list_price": 5190,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/紅軸/Rgb/中文",
-       "price": 5190,
-       "list_price": null,
-       "discount": 250,
+       "price": 4690,
+       "list_price": 5190,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(白)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
-       "price": 5190,
-       "list_price": null,
-       "discount": 250,
+       "price": 4690,
+       "list_price": 5190,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G915 X Tkl｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
-       "price": 5190,
-       "list_price": null,
-       "discount": 250,
+       "price": 4690,
+       "list_price": 5190,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G915 X｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/青軸/Rgb/中文",
        "price": 5290,
        "list_price": 5490,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G915 X｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/紅軸/Rgb/中文",
        "price": 5290,
        "list_price": 5490,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G915 X｝無線三模機械鍵盤(黑)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
        "price": 5290,
        "list_price": 5490,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G915 X｝無線三模機械鍵盤(白)/有線+Lightspeed 2.4G+藍牙/茶軸/Rgb/中文",
        "price": 5290,
        "list_price": 5490,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G915 X｝無線三模機械鍵盤",
        "price": 4990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       }
      ]
@@ -46240,6 +46145,22 @@
        ]
       },
       {
+       "name": "｛微軟 Xbox｝無線控制器(黑)/搖桿/無線-藍牙/防滑握把/(無接收器)",
+       "price": 1590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛微軟 Xbox｝無線控制器(冰雪白)/搖桿/無線-藍牙/防滑握把/(無接收器)",
+       "price": 1590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛微軟 Xbox｝無線控制器(狙擊紅)/搖桿/無線-藍牙/防滑握把/(無接收器)",
        "price": 1690,
        "list_price": null,
@@ -46520,29 +46441,31 @@
      "items": [
       {
        "name": "｛羅技 G29｝Driving Force方向盤/支援PC.PS4 送Logi Shifter變速器",
-       "price": 8490,
-       "list_price": null,
-       "discount": 250,
+       "price": 7990,
+       "list_price": 8490,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G923｝模擬賽車方向盤/Trueforce功能/支援PC.PS4/扭力2.2Nm 送Logi Shifter變速器",
-       "price": 8990,
+       "price": 10490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "(套裝主機搭購優惠)｛羅技 G923｝模擬賽車方向盤",
-       "price": 7990,
+       "price": 8990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -46554,11 +46477,11 @@
        "name": "｛羅技 G RS50｝賽車模擬方向盤/8Nm扭力/支援Trueforce/支援PC.PS(廠商指送)",
        "price": 22990,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
@@ -47074,24 +46997,28 @@
       },
       {
        "name": "｛羅技 G Pro X 3 Superstrike｝無線類比滑鼠(黑)/48000Dpi/HITS觸覺感應/支援無線充電",
-       "price": 6390,
-       "list_price": null,
-       "discount": 250,
+       "price": 5990,
+       "list_price": 6390,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 3 Superstrike｝無線類比滑鼠(桃)/48000Dpi/HITS觸覺感應/支援無線充電",
-       "price": 6390,
-       "list_price": null,
-       "discount": 250,
+       "price": 5990,
+       "list_price": 6390,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
@@ -47140,36 +47067,6 @@
        "flags": [
         "熱賣",
         "酷幣300"
-       ]
-      },
-      {
-       "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(石墨灰)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
-       "price": 2290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(珍珠白)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
-       "price": 2290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(玫瑰粉)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
-       "price": 2290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
        ]
       }
      ]
@@ -48262,16 +48159,6 @@
        ]
       },
       {
-       "name": "櫻桃｛Cherry Mw5500｝三模滑鼠(白)/有線/無線8k/藍牙/30000Dpi/62g/3950感應",
-       "price": 1690,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "櫻桃｛Cherry Mw5500｝三模滑鼠(紅)/有線/無線8k/藍牙/30000Dpi/62g/3950感應",
        "price": 1890,
        "list_price": 2490,
@@ -49054,62 +48941,60 @@
        "name": "｛羅技 R500s｝ 雷射簡報遙控器(黑)/無線-藍牙/紅光/20公尺操作範圍",
        "price": 1590,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 R800｝ 專業簡報器/無線/2.4GHz/綠光雷射/液晶顯示",
        "price": 2690,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Spotlight｝ 專業簡報器(灰)/無線/藍牙/快速充電/螢幕放大/30公尺範圍",
-       "price": 2990,
+       "price": 2490,
        "list_price": 3490,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Spotlight 2｝ 多功能數位雷射簡報器(石墨黑)/無線(Bolt)/藍牙/30公尺範圍",
        "price": 3990,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Spotlight 2｝ 多功能數位雷射簡報器(星暮紫)/無線(Bolt)/藍牙/30公尺範圍",
        "price": 3990,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Spotlight 2｝ 多功能數位雷射簡報器(流沙金)/無線(Bolt)/藍牙/30公尺範圍",
        "price": 3990,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       }
      ]
@@ -49225,51 +49110,33 @@
        "name": "｛羅技 G304 X Superlight｝無線滑鼠(黑)/有線/2.4G/44000Dpi/59g輕量化",
        "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G304 X Superlight｝無線滑鼠(白)/有線/2.4G/44000Dpi/59g輕量化",
        "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G304 X Superlight｝無線滑鼠(紫)/有線/2.4G/44000Dpi/59g輕量化",
        "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛羅技 G309 Lightspeed｝無線遊戲滑鼠(黑)/無線-藍芽/25000Dpi/86g/Lightforce 混和微動",
-       "price": 2190,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G309 Lightspeed｝無線遊戲滑鼠(白)/無線-藍芽/25000Dpi/86g/Lightforce 混和微動",
        "price": 2190,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G403 Hero｝ 遊戲滑鼠/有線/16000dpi/RGB/6鍵自訂",
@@ -49283,11 +49150,9 @@
        "name": "｛羅技 G703｝ 無線電競滑鼠/有線+Lightspeed無線/16000Dpi/Rgb/可配重",
        "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G705｝ 美型炫光多工遊戲滑鼠/無線/8200Dpi/Rgb/小型手掌設計",
@@ -49319,11 +49184,9 @@
        "name": "｛羅技 G502 Lightspeed｝ 無線電競滑鼠(黑色)/無線/25600Dpi/砝碼/Rgb/飛輪滾輪",
        "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G502 X｝ 電競滑鼠(黑)/有線/25600Dpi/Ptfe鼠貼/89g/Lightforce微動",
@@ -49343,79 +49206,82 @@
       },
       {
        "name": "｛羅技 G502 X Lightspeed｝ 無線滑鼠(黑)/25600Dpi/Ptfe鼠貼/Lightforce微動",
-       "price": 3490,
-       "list_price": null,
-       "discount": 250,
+       "price": 2990,
+       "list_price": 3490,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 G502 X Lightspeed｝ 無線滑鼠(白)/25600Dpi/Ptfe鼠貼/Lightforce微動",
-       "price": 3490,
-       "list_price": null,
-       "discount": 250,
+       "price": 2990,
+       "list_price": 3490,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G502 X Lightspeed｝ 無線滑鼠",
-       "price": 3090,
-       "list_price": null,
-       "discount": 250,
+       "price": 2690,
+       "list_price": 3090,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 G502 X Plus｝無線電競滑鼠(黑)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
-       "price": 3690,
+       "price": 4190,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G502 X Plus｝無線電競滑鼠(白)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
-       "price": 3690,
+       "price": 4190,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G502 X Plus｝無線電競滑鼠(暮光紫)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
-       "price": 3690,
+       "price": 4190,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G502 X Plus｝無線電競滑鼠(雪地薄荷)/25600Dpi/Ptfe鼠貼/Lightforce微動/Rgb",
-       "price": 3690,
+       "price": 4190,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G502 X Plus｝ 無線電競滑鼠",
-       "price": 3490,
+       "price": 3690,
        "list_price": null,
        "discount": 250,
        "watt": 0,
@@ -49426,110 +49292,98 @@
       },
       {
        "name": "｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠(黑色)/Usb-c充電線/Hero2感應器/32000Dpi/混和微動/Rgb",
-       "price": 2490,
-       "list_price": 3090,
+       "price": 3090,
+       "list_price": null,
        "discount": 250,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
         "酷幣250"
        ]
       },
       {
        "name": "｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠(白色)/Usb-c充電線/Hero2感應器/32000Dpi混和微動/Rgb",
-       "price": 2490,
-       "list_price": 3090,
+       "price": 3090,
+       "list_price": null,
        "discount": 250,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
         "酷幣250"
        ]
       },
       {
        "name": "｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠(桃紅色)/Usb-c充電線/Hero2感應器/32000Dpi/混和微動/Rgb",
-       "price": 2490,
-       "list_price": 3090,
+       "price": 3090,
+       "list_price": null,
        "discount": 250,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
         "酷幣250"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G Pro 2 Lightspeed｝ 無線滑鼠",
-       "price": 2290,
-       "list_price": 2690,
-       "discount": 100,
+       "price": 2690,
+       "list_price": null,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺",
-        "酷幣100"
+        "熱賣"
        ]
       },
       {
        "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(黑色)/44000Dpi/超輕量57g/續航88h/1000Hz",
        "price": 2490,
        "list_price": 2690,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(白色)/44000Dpi/超輕量57g/續航88h/1000Hz",
        "price": 2490,
        "list_price": 2690,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(紅色)/44000Dpi/超輕量57g/續航88h/1000Hz",
        "price": 2490,
        "list_price": 2690,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠(桃色)/44000Dpi/超輕量57g/續航88h/1000Hz",
        "price": 2490,
        "list_price": 2690,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 G Pro X Superlight 2 Se｝ 無線電競滑鼠",
-       "price": 2390,
-       "list_price": null,
-       "discount": 100,
+       "price": 2290,
+       "list_price": 2390,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣100"
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -49566,11 +49420,10 @@
        "name": "【套裝搭購優惠】｛羅技 G Pro X Superlight 2｝無線滑鼠(黑)",
        "price": 2790,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "酷幣100"
+        "熱賣"
        ]
       },
       {
@@ -49586,43 +49439,37 @@
       },
       {
        "name": "｛羅技 G Pro X Superlight 2c｝無線電競滑鼠(黑色)/混合微動/44000Dpi/51g/8000Hz/適用小型手",
-       "price": 3690,
-       "list_price": 4490,
-       "discount": 250,
+       "price": 4490,
+       "list_price": null,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Superlight 2c｝無線電競滑鼠(白色)/混合微動/44000Dpi/51g/8000Hz/適用小型手",
-       "price": 3690,
-       "list_price": 4490,
-       "discount": 250,
+       "price": 4490,
+       "list_price": null,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Superlight 2c｝無線電競滑鼠(粉色)/混合微動/44000Dpi/51g/8000Hz/適用小型手",
-       "price": 3690,
-       "list_price": 4490,
-       "discount": 250,
+       "price": 4490,
+       "list_price": null,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X Superlight 2 Dex｝ 無線滑鼠(黑色)/混合微動/44000Dpi/超輕量60g/續航95hr/右手型",
-       "price": 3690,
+       "price": 3990,
        "list_price": null,
        "discount": 250,
        "watt": 0,
@@ -49632,7 +49479,7 @@
       },
       {
        "name": "｛羅技 G Pro X Superlight 2 Dex｝ 無線滑鼠(白色)/混合微動/44000Dpi/超輕量60g/續航95hr/右手型",
-       "price": 3690,
+       "price": 3990,
        "list_price": null,
        "discount": 250,
        "watt": 0,
@@ -49642,7 +49489,7 @@
       },
       {
        "name": "｛羅技 G Pro X Superlight 2 Dex｝ 無線滑鼠(桃紅色)/混合微動/44000Dpi/超輕量60g/續航95hr/右手型",
-       "price": 3690,
+       "price": 3990,
        "list_price": null,
        "discount": 250,
        "watt": 0,
@@ -49672,24 +49519,28 @@
       },
       {
        "name": "｛羅技 G Pro X 3 Superstrike｝無線類比滑鼠(黑)/48000Dpi/HITS觸覺感應/支援無線充電",
-       "price": 6390,
-       "list_price": null,
-       "discount": 250,
+       "price": 5990,
+       "list_price": 6390,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 3 Superstrike｝無線類比滑鼠(桃)/48000Dpi/HITS觸覺感應/支援無線充電",
-       "price": 6390,
-       "list_price": null,
-       "discount": 250,
+       "price": 5990,
+       "list_price": 6390,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "價格異動",
+        "下殺",
+        "酷幣400"
        ]
       }
      ]
@@ -49773,250 +49624,202 @@
       },
       {
        "name": "｛羅技 M331｝ SilentPlus 靜音滑鼠(黑)/無線/1000dpi/2.4G",
-       "price": 599,
-       "list_price": 699,
+       "price": 699,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M331｝ SilentPlus 靜音滑鼠(藍)/無線/1000dpi/2.4G",
-       "price": 599,
-       "list_price": 699,
+       "price": 699,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M331｝ SilentPlus 靜音滑鼠(紅)/無線/1000dpi/2.4G",
-       "price": 599,
-       "list_price": 699,
+       "price": 699,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M350s｝ 藍牙滑鼠(石墨灰)/無線(接受器需另購)+藍牙/左右手通用/1000dpi",
-       "price": 699,
-       "list_price": 799,
+       "price": 799,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M350s｝ 藍牙滑鼠(珍珠白)/無線(接受器需另購)+藍牙/左右手通用/1000dpi",
-       "price": 699,
-       "list_price": 799,
+       "price": 799,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M350s｝ 藍牙滑鼠(玫瑰粉)/無線(接受器需另購)+藍牙/左右手通用/1000dpi",
-       "price": 699,
-       "list_price": 799,
+       "price": 799,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "〈套裝搭購優惠價〉｛羅技 M350s｝ 藍牙滑鼠",
-       "price": 599,
-       "list_price": 699,
+       "price": 699,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
        "name": "｛羅技 M650｝ 多工靜音無線滑鼠(石墨灰)/無線/SmartWheel捲動功能/自訂側邊按鈕",
-       "price": 990,
-       "list_price": 1090,
-       "discount": 100,
+       "price": 1090,
+       "list_price": null,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M650｝ 多工靜音無線滑鼠(玫瑰粉)/無線/SmartWheel捲動功能/自訂側邊按鈕",
-       "price": 990,
-       "list_price": 1090,
-       "discount": 100,
+       "price": 1090,
+       "list_price": null,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M650｝ 多工靜音無線滑鼠(珍珠白)/無線/SmartWheel捲動功能/自訂側邊按鈕",
-       "price": 990,
-       "list_price": 1090,
-       "discount": 100,
+       "price": 1090,
+       "list_price": null,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M750｝ 多工靜音無線滑鼠(石墨黑)/雙模(藍牙或BOLT接收器)/智慧滾輪/中小型手適用",
-       "price": 1290,
+       "price": 1390,
        "list_price": 1490,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 M750｝ 多工靜音無線滑鼠(玫瑰粉)/雙模(藍牙或BOLT接收器)/智慧滾輪/中小型手適用",
-       "price": 1290,
+       "price": 1390,
        "list_price": 1490,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 M750｝ 多工靜音無線滑鼠(珍珠白)/雙模(藍牙或BOLT接收器)/智慧滾輪/中小型手適用",
-       "price": 1290,
+       "price": 1390,
        "list_price": 1490,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 M750 L｝多工靜音無線滑鼠(石墨黑)/雙模(藍牙或BOLT接收器)/智慧滾輪/大型手適用",
-       "price": 1290,
+       "price": 1390,
        "list_price": 1490,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 M750 L｝多工靜音無線滑鼠(玫瑰粉)/雙模(藍牙或BOLT接收器)/智慧滾輪/大型手適用",
-       "price": 1290,
+       "price": 1390,
        "list_price": 1490,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 M750 L｝多工靜音無線滑鼠(珍珠白)/雙模(藍牙或BOLT接收器)/智慧滾輪/大型手適用",
-       "price": 1290,
+       "price": 1390,
        "list_price": 1490,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
         "價格異動",
-        "下殺",
-        "酷幣100"
+        "下殺"
        ]
       },
       {
        "name": "｛羅技 M840 L｝ 多工舒適無線滑鼠(石墨黑)/藍牙/2.4g(需另購接收器)/弧線造型/大型手適用",
        "price": 1590,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M840 L｝ 多工舒適無線滑鼠(珍珠白)/藍牙/2.4g(需另購接收器)/弧線造型/大型手適用",
        "price": 1590,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "【套裝搭購優惠】｛羅技 M840 L｝ 多工舒適無線滑鼠",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "酷幣100"
+        "熱賣"
        ]
       },
       {
        "name": "｛羅技 M850 L｝ 多工舒適無線滑鼠(石墨黑)/藍牙/2.4g(需另購接收器)/內建掌墊/大型手適用",
        "price": 1790,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 M850 L｝ 多工舒適無線滑鼠(珍珠白)/藍牙/2.4g(需另購接收器)/內建掌墊/大型手適用",
        "price": 1790,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "【套裝搭購優惠】｛羅技 M850 L｝ 多工舒適無線滑鼠",
        "price": 1490,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "酷幣100"
+        "熱賣"
        ]
       },
       {
@@ -50083,239 +49886,234 @@
       },
       {
        "name": "｛羅技 Mobi｝ 無線折疊滑鼠(石墨黑)/雙模(藍牙或BOLT接收器需另購)/配備觸控面板",
-       "price": 2690,
-       "list_price": null,
-       "discount": 200,
+       "price": 2490,
+       "list_price": 2690,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "價格異動",
+        "下殺",
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Mobi｝ 無線折疊滑鼠(星暮紫)/雙模(藍牙或BOLT接收器需另購)/配備觸控面板",
-       "price": 2690,
-       "list_price": null,
-       "discount": 200,
+       "price": 2490,
+       "list_price": 2690,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "價格異動",
+        "下殺",
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Mobi｝ 無線折疊滑鼠(珍珠白)/雙模(藍牙或BOLT接收器需另購)/配備觸控面板",
-       "price": 2690,
-       "list_price": null,
-       "discount": 200,
+       "price": 2490,
+       "list_price": 2690,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "價格異動",
+        "下殺",
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(石墨灰)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
-       "price": 1990,
+       "price": 2390,
        "list_price": null,
-       "discount": 100,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(珍珠白)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
-       "price": 1990,
+       "price": 2390,
        "list_price": null,
-       "discount": 100,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Anywhere 3S｝ 無線滑鼠(玫瑰粉)/藍牙/8000Dpi/多裝置/可用在玻璃面/無接受器",
-       "price": 1990,
+       "price": 2390,
        "list_price": null,
-       "discount": 100,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 MX Anywhere 3S｝ 無線滑鼠",
        "price": 2090,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Master 3s Lite｝ 藍芽滑鼠(石墨灰)/2.4G/藍牙/8000Dpi(贈BOLT接收器USB-C)",
        "price": 2990,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 MX Master 3s Lite｝ 藍芽滑鼠",
        "price": 2590,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Master 4｝ 無線智能滑鼠(石墨灰)/2.4g/藍牙/8000Dpi/長效電池/可編程功能",
-       "price": 3590,
+       "price": 3690,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Master 4｝ 無線智能滑鼠(珍珠白)/2.4g/藍牙/8000Dpi/長效電池/可編程功能",
-       "price": 3590,
+       "price": 3690,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 MX Master 4 for Mac｝ 無線智能滑鼠(珍珠白)/2.4g/藍牙/8000Dpi/長效電池/可編程功能",
-       "price": 3590,
+       "price": 3690,
        "list_price": null,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 MX Master 4｝ 無線智能滑鼠",
        "price": 3290,
        "list_price": 3590,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "熱賣",
         "價格異動",
         "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Lift｝ 人體工學垂直滑鼠(石墨灰)/無線-藍牙/57°垂直/適用小-中手型",
-       "price": 1990,
+       "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Lift｝ 人體工學垂直滑鼠(玫瑰粉)/無線-藍牙/57°垂直/適用小-中手型",
-       "price": 1990,
+       "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Lift｝ 人體工學垂直滑鼠(珍珠白)/無線-藍牙/57°垂直/適用小-中手型",
-       "price": 1990,
+       "price": 2490,
        "list_price": null,
-       "discount": 100,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "酷幣100"
+        "酷幣150"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 Lift｝ 人體工學垂直滑鼠",
        "price": 1990,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "酷幣100"
+        "熱賣"
        ]
       },
       {
        "name": "｛羅技 MX Vertical｝ 垂直滑鼠/有線-無線-藍牙/57°垂直/支援FLOW/人體工學/適用中-大手型",
-       "price": 2490,
-       "list_price": 2990,
-       "discount": 200,
+       "price": 2990,
+       "list_price": null,
+       "discount": 150,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "【套裝搭購優惠】｛羅技 MX Vertical｝ 垂直滑鼠",
        "price": 2290,
        "list_price": 2490,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "熱賣",
         "價格異動",
         "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       },
       {
        "name": "｛羅技 Ergo M575 S｝ 無線軌跡球滑鼠(石墨黑)/雙模(藍牙或BOLT接收器)/人體工學",
-       "price": 1290,
-       "list_price": 1490,
-       "discount": 100,
+       "price": 1490,
+       "list_price": null,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 Ergo M575 S｝ 無線軌跡球滑鼠(珍珠白)/雙模(藍牙或BOLT接收器)/人體工學",
-       "price": 1290,
-       "list_price": 1490,
-       "discount": 100,
+       "price": 1490,
+       "list_price": null,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 MX Ergo S｝ 無線軌跡球滑鼠/雙模(藍牙或BOLT接收器)/傾斜20°調整/適用中-大手型",
        "price": 2490,
        "list_price": 3290,
-       "discount": 200,
+       "discount": 150,
        "watt": 0,
        "flags": [
         "價格異動",
         "下殺",
-        "酷幣200"
+        "酷幣150"
        ]
       }
      ]
@@ -55313,6 +55111,16 @@
        ]
       },
       {
+       "name": "｛Razer BlackShark V3 X ｝星穹鐵道限定版耳機/有線/無線/藍牙/TriForce驅動單體",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
        "name": "｛Razer Hammerhead V3｝有線入耳式耳機(黑)/3.5mm/附USB-C轉接器/11mm動態單體",
        "price": 1590,
        "list_price": null,
@@ -56271,54 +56079,43 @@
       },
       {
        "name": "｛羅技 H340｝ USB 耳麥/有線/立體聲音質/濾噪麥克風",
-       "price": 899,
-       "list_price": 949,
+       "price": 949,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 H390｝ USB 耳麥(石墨灰)/有線-Usb/抗噪音麥克風/音量及靜音線控制裝置",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 H390｝ USB 耳麥(玫瑰粉)/有線-Usb/抗噪音麥克風/音量及靜音線控制裝置",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 H390｝ USB 耳麥(珍珠白)/有線-Usb/抗噪音麥克風/音量及靜音線控制裝置",
        "price": 1290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 H540｝ USB 耳麥/有線/雷射微調/皮革耳罩",
        "price": 1590,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G335｝ 有線遊戲耳機麥克風/有線/記憶泡棉耳墊/隨插即用/40mm單體/黑",
@@ -56364,112 +56161,104 @@
        "name": "｛羅技 G325 Lightspeed｝雙模無線耳機(暗夜黑)/2.4G/藍牙/透氣針織布料/AI降噪/輕量化",
        "price": 2290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G325 Lightspeed｝雙模無線耳機(極地白)/2.4G/藍牙/透氣針織布料/AI降噪/輕量化",
        "price": 2290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G325 Lightspeed｝雙模無線耳機(丁香紫)/2.4G/藍牙/透氣針織布料/AI降噪/輕量化",
        "price": 2290,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G Pro X 2 Lightspeed｝無線電競耳機(黑)/有線/2.4g/藍牙/石墨烯單體/Blue Voice技術",
        "price": 5490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 2 Lightspeed｝無線電競耳機(白)/有線/2.4g/藍牙/石墨烯單體/Blue Voice技術",
        "price": 5490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 2 Lightspeed｝無線電競耳機(桃色)/有線/2.4g/藍牙/石墨烯單體/Blue Voice技術",
        "price": 5490,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 3 Lightspeed｝無線電競耳機(黑)/有線/2.4g/藍牙/石墨烯單體/48kHz麥克風",
        "price": 7690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 3 Lightspeed｝無線電競耳機(白)/有線/2.4g/藍牙/石墨烯單體/48kHz麥克風",
        "price": 7690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G Pro X 3 Lightspeed｝無線電競耳機(桃色)/有線/2.4g/藍牙/石墨烯單體/48kHz麥克風",
        "price": 7690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "(套裝主機搭購優惠)｛羅技 G Pro X 3 Lightspeed｝無線電競耳機",
        "price": 6390,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
         "熱賣",
-        "酷幣250"
+        "酷幣400"
        ]
       },
       {
        "name": "｛羅技 G535 Wireless｝ 無線電競耳機/Lightspeed 技術/輕量化/40mm單體/Discord認證",
        "price": 2990,
        "list_price": null,
-       "discount": 250,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣250"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G522 Lightspeed｝ 無線三模耳機(神秘黑)/有線/2.4g/藍牙/Pro-G單體/Rgb",
@@ -56495,50 +56284,42 @@
        "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/黑",
        "price": 2690,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/白",
        "price": 2690,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/藍",
        "price": 2690,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G733｝ 無線耳機/無線/Pro-G 40單體/輕量化/RGB/紫",
        "price": 2690,
        "list_price": null,
-       "discount": 100,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 G735｝ 無線美型RGB遊戲耳麥(白)/無線-藍牙/40mm單體/輕巧/Rgb",
        "price": 4690,
        "list_price": null,
-       "discount": 250,
+       "discount": 400,
        "watt": 0,
        "flags": [
-        "酷幣250"
+        "酷幣400"
        ]
       }
      ]
@@ -57625,25 +57406,19 @@
       },
       {
        "name": "｛羅技 C270｝ /動態HD720P/靜態300萬畫素/有線/單聲道麥克風/固定焦距",
-       "price": 699,
-       "list_price": 799,
+       "price": 799,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 C922 Pro Stream｝ /動態1080P 30FPS/軟體最高1500萬畫素/附腳架/自動對焦",
-       "price": 2990,
-       "list_price": 3390,
+       "price": 3390,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 Brio 100｝ 網路攝影機 石墨黑/1080p 30Fps/USB/200萬畫素/自動光線校正",
@@ -57695,30 +57470,32 @@
       },
       {
        "name": "｛羅技 Brio 500｝ 網路攝影機 石墨黑/1080p 30Fps/USB-C/400萬畫素/自動對焦/4倍數位變焦",
-       "price": 2990,
-       "list_price": 3590,
+       "price": 3590,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 Brio 500｝ 網路攝影機 珍珠白/1080p 30Fps/USB-C/400萬畫素/自動對焦/4倍數位變焦",
-       "price": 2990,
-       "list_price": 3590,
+       "price": 3590,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛羅技 Brio 500｝ 網路攝影機 玫瑰粉/1080p 30Fps/USB-C/400萬畫素/自動對焦/4倍數位變焦",
-       "price": 2990,
-       "list_price": 3590,
+       "price": 3590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛羅技 MX Brio Ultra HD｝ 網路攝影機 石墨黑/1920x1080 60Fps/500萬畫素/自動光線校正",
+       "price": 5990,
+       "list_price": 6990,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -57727,20 +57504,15 @@
        ]
       },
       {
-       "name": "｛羅技 MX Brio Ultra HD｝ 網路攝影機 石墨黑/1920x1080 60Fps/500萬畫素/自動光線校正",
-       "price": 6990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛羅技 MX Brio Ultra HD｝ 網路攝影機 珍珠白/1920x1080 60Fps/500萬畫素/自動光線校正",
-       "price": 6990,
-       "list_price": null,
+       "price": 5990,
+       "list_price": 6990,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -60762,8 +60534,16 @@
      "label": "福利品【已非新品不符合快換原則】-請網路下單",
      "items": [
       {
+       "name": "｛華碩 ROG Falchion Ace 75 HE｝磁軸鍵盤(黑)/有線/8000Hz/V2磁軸/霍爾感應器【拆封品】",
+       "price": 4990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛Apc Bv1000-TW｝/1000VA/600W/(備援+突波*6)插座/在線互動式【包裝小破損】",
-       "price": 1790,
+       "price": 1490,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -61111,7 +60891,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6560,
+  "item_count": 6553,
   "skipped_le1_total": 15,
   "arrays_found": {
    "c": [
@@ -61247,16 +61027,16 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798284450,
+  "ftime": 1798428600,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 175,
+    "declared": 174,
     "skipped_le1": 0,
     "disabled": 72,
-    "parsed": 175,
-    "expected": 175,
+    "parsed": 174,
+    "expected": 174,
     "count_match": true
    },
    {
@@ -61312,11 +61092,11 @@
    {
     "id": 7,
     "name": "固態硬碟 M.2｜SSD",
-    "declared": 142,
+    "declared": 140,
     "skipped_le1": 0,
     "disabled": 8,
-    "parsed": 142,
-    "expected": 142,
+    "parsed": 140,
+    "expected": 140,
     "count_match": true
    },
    {
@@ -61342,21 +61122,21 @@
    {
     "id": 10,
     "name": "散熱器｜散熱墊｜散熱膏",
-    "declared": 183,
+    "declared": 182,
     "skipped_le1": 2,
     "disabled": 18,
-    "parsed": 181,
-    "expected": 181,
+    "parsed": 180,
+    "expected": 180,
     "count_match": true
    },
    {
     "id": 11,
     "name": "封閉式｜開放式水冷",
-    "declared": 236,
+    "declared": 235,
     "skipped_le1": 0,
     "disabled": 37,
-    "parsed": 236,
-    "expected": 236,
+    "parsed": 235,
+    "expected": 235,
     "count_match": true
    },
    {
@@ -61374,7 +61154,7 @@
     "name": "螢幕｜投影機｜壁掛",
     "declared": 758,
     "skipped_le1": 0,
-    "disabled": 137,
+    "disabled": 138,
     "parsed": 758,
     "expected": 758,
     "count_match": true
@@ -61382,11 +61162,11 @@
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 726,
+    "declared": 725,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 726,
-    "expected": 726,
+    "parsed": 725,
+    "expected": 725,
     "count_match": true
    },
    {
@@ -61412,21 +61192,21 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 721,
+    "declared": 723,
     "skipped_le1": 5,
-    "disabled": 129,
-    "parsed": 716,
-    "expected": 716,
+    "disabled": 130,
+    "parsed": 718,
+    "expected": 718,
     "count_match": true
    },
    {
     "id": 18,
     "name": "滑鼠｜鼠墊｜數位板",
-    "declared": 374,
+    "declared": 369,
     "skipped_le1": 1,
     "disabled": 71,
-    "parsed": 373,
-    "expected": 373,
+    "parsed": 368,
+    "expected": 368,
     "count_match": true
    },
    {
@@ -61462,11 +61242,11 @@
    {
     "id": 22,
     "name": "喇叭｜耳機｜麥克風",
-    "declared": 224,
+    "declared": 225,
     "skipped_le1": 1,
     "disabled": 24,
-    "parsed": 223,
-    "expected": 223,
+    "parsed": 224,
+    "expected": 224,
     "count_match": true
    },
    {
@@ -61542,11 +61322,11 @@
    {
     "id": 30,
     "name": "福利品出清",
-    "declared": 38,
+    "declared": 39,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 38,
-    "expected": 38,
+    "parsed": 39,
+    "expected": 39,
     "count_match": true
    }
   ],
