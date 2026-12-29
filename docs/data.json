@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/28 19:31",
- "fetched_at": "2026-12-28T20:01:45+08:00",
+ "quote_date": "2026/12/29 19:45",
+ "fetched_at": "2026-12-29T19:58:44+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -708,6 +708,18 @@
        ]
       },
       {
+       "name": "｛MSI CUBI 5 1MA 487BTW｝Intel Core 3 100U (RAM.DISK.OS選購)",
+       "price": 9490,
+       "list_price": 9900,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
        "name": "｛MSI CUBI 5 1MA 486BTW｝Intel Core 5 120U (RAM.DISK.OS選購)",
        "price": 12490,
        "list_price": 12900,
@@ -1302,7 +1314,7 @@
      "items": [
       {
        "name": "｛MSI Modern AM242 1M 1060TW｝23.8吋 / Core 5 120U / 8G / 1T / WIN11 / 黑",
-       "price": 25900,
+       "price": 24900,
        "list_price": 28900,
        "discount": 0,
        "watt": 0,
@@ -4769,6 +4781,14 @@
        "flags": []
       },
       {
+       "name": "HP OmniBook 3 Core 5-320/16G/512G/16吋/2+1年延保 冰川銀｛16-bu0228TU｝",
+       "price": 29900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "HP OmniBook 3 Core 5-325/16G/512G/16吋/ 冰川銀｛16-bs0017TU｝",
        "price": 39900,
        "list_price": null,
@@ -5671,14 +5691,6 @@
     {
      "label": "酷！PC × 大進氣系列的套裝主機",
      "items": [
-      {
-       "name": "[直播VIP]酷！PC【大風吹】U7 270K/Z890/32G/1TB/RTX5070TI/850W電供/墨菲斯(黑)",
-       "price": 87900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
       {
        "name": "[直播VIP]酷！PC【大風吹】U7 270K/Z890/32G/1TB/RTX5070TI/850W電供/墨菲斯(白)",
        "price": 87900,
@@ -6641,14 +6653,6 @@
       {
        "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/帶內顯",
        "price": 17050,
-       "list_price": null,
-       "discount": 0,
-       "watt": 120,
-       "flags": []
-      },
-      {
-       "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /帶內顯",
-       "price": 20450,
        "list_price": null,
        "discount": 0,
        "watt": 120,
@@ -10703,7 +10707,7 @@
       },
       {
        "name": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-FX5｝",
-       "price": 39900,
+       "price": 41000,
        "list_price": null,
        "discount": 0,
        "watt": 4,
@@ -10713,7 +10717,7 @@
       },
       {
        "name": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30白｛F5-6000J3040G32GX2-FX5W｝",
-       "price": 39900,
+       "price": 41000,
        "list_price": null,
        "discount": 0,
        "watt": 4,
@@ -10972,14 +10976,6 @@
        "discount": 0,
        "watt": 2,
        "flags": []
-      },
-      {
-       "name": "美光｛Micron Crucial NB 64GB DDR5 5600｝/CL46",
-       "price": 28888,
-       "list_price": null,
-       "discount": 0,
-       "watt": 2,
-       "flags": []
       }
      ]
     },
@@ -11225,7 +11221,7 @@
       },
       {
        "name": "芝奇 G.SKILL Ripjaws V 32GB(雙通16GB*2) D4-3600 CL18 黑｛F4-3600C18D-32GVK｝",
-       "price": 8888,
+       "price": 8500,
        "list_price": 9200,
        "discount": 0,
        "watt": 4,
@@ -11236,7 +11232,7 @@
       },
       {
        "name": "芝奇 G.SKILL 幻光戟 16GB(雙通8GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-16GTZR｝",
-       "price": 5100,
+       "price": 4850,
        "list_price": 5150,
        "discount": 0,
        "watt": 4,
@@ -11247,7 +11243,7 @@
       },
       {
        "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-32GTZR｝",
-       "price": 9500,
+       "price": 9100,
        "list_price": 9800,
        "discount": 0,
        "watt": 4,
@@ -11258,7 +11254,7 @@
       },
       {
        "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3600 CL16 黑銀｛F4-3600C16D-32GTZRC｝",
-       "price": 10300,
+       "price": 9700,
        "list_price": 10500,
        "discount": 0,
        "watt": 4,
@@ -11269,19 +11265,25 @@
       },
       {
        "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3200｛F4-3200C16D-32GTZN｝[For AMD]",
-       "price": 9999,
-       "list_price": null,
+       "price": 9500,
+       "list_price": 9999,
        "discount": 0,
        "watt": 4,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3600｛F4-3600C16D-32GTZNC｝[For AMD]",
-       "price": 10150,
-       "list_price": null,
+       "price": 9900,
+       "list_price": 10150,
        "discount": 0,
        "watt": 4,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -11318,17 +11320,6 @@
        "watt": 2,
        "flags": [
         "熱賣"
-       ]
-      },
-      {
-       "name": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
-       "price": 3500,
-       "list_price": 3950,
-       "discount": 0,
-       "watt": 2,
-       "flags": [
-        "價格異動",
-        "下殺"
        ]
       },
       {
@@ -12647,11 +12638,14 @@
       },
       {
        "name": "美光 Micron｛E100 2TB｝/Gen4 PCIe 4.0/讀5000/寫4500/QLC【五年保】",
-       "price": 8190,
-       "list_price": null,
+       "price": 7400,
+       "list_price": 8190,
        "discount": 0,
        "watt": 3,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "美光 Micron Crucial｛T500 4TB｝含散熱片/Gen4/讀7000/寫6900/3D TLC【五年保】",
@@ -14735,14 +14729,6 @@
       {
        "name": "金士頓 XS1000R(紅色) SSD碟 1TB Type-C傳輸(附C TO A傳輸線)讀取1050MB/s",
        "price": 4650,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "金士頓 XS1000 SSD碟 2TB Type-C傳輸速度(附C TO A傳輸線)讀取1050MB/s",
-       "price": 6800,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -20040,6 +20026,16 @@
      "label": "NVIDIA RTX5060Ti-16GB(GDDR7)",
      "items": [
       {
+       "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固 *尾盤",
+       "price": 25590,
+       "list_price": null,
+       "discount": 190,
+       "watt": 180,
+       "flags": [
+        "任搭折190"
+       ]
+      },
+      {
        "name": "｛華碩 PRIME-RTX5060TI-O16G｝2647MHz/31cm/三風扇/註冊五年保固",
        "price": 27590,
        "list_price": null,
@@ -20658,6 +20654,14 @@
        "flags": [
         "任搭折390"
        ]
+      },
+      {
+       "name": "｛撼訊 RX7650GRE 8G-A/V2 遊蕩者 Reaper｝2695MHz/25cm/雙風扇/三年保固/MIT台灣製",
+       "price": 12990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 170,
+       "flags": []
       }
      ]
     },
@@ -20675,7 +20679,7 @@
        ]
       },
       {
-       "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板",
+       "name": "｛藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB｝3290MHz/25cm/雙風扇/註五年/金屬背板",
        "price": 17490,
        "list_price": null,
        "discount": 190,
@@ -20683,6 +20687,14 @@
        "flags": [
         "任搭折190"
        ]
+      },
+      {
+       "name": "｛撼訊 RX9060XT 8G-A 遊蕩者 Reaper｝3130MHz/22cm/雙風扇/三年保固/MIT台灣製",
+       "price": 16490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 150,
+       "flags": []
       }
      ]
     },
@@ -20790,7 +20802,7 @@
        ]
       },
       {
-       "name": "｛撼訊 RX9060XT 16G-A Reaper 遊蕩者｝3230MHz/22cm/雙風扇/三年保固/MIT台灣製",
+       "name": "｛撼訊 RX9060XT 16G-A 遊蕩者 Reaper｝3230MHz/22cm/雙風扇/三年保固/MIT台灣製",
        "price": 24590,
        "list_price": null,
        "discount": 190,
@@ -20857,23 +20869,13 @@
        ]
       },
       {
-       "name": "｛撼訊 RX9070GRE 12G-A Reaper 遊蕩者｝2790MHz/31cm/三風扇/三年保固",
+       "name": "｛撼訊 RX9070GRE 12G-A 遊蕩者 Reaper｝2790MHz/31cm/三風扇/三年保固",
        "price": 24590,
        "list_price": null,
        "discount": 190,
        "watt": 220,
        "flags": [
         "熱賣",
-        "任搭折190"
-       ]
-      },
-      {
-       "name": "｛撼訊 RX9070GRE 12G-L/OC Hellhound 暗黑犬｝2860MHz/33cm/三風扇/註四年",
-       "price": 22090,
-       "list_price": null,
-       "discount": 190,
-       "watt": 220,
-       "flags": [
         "任搭折190"
        ]
       }
@@ -26031,7 +26033,7 @@
      "items": [
       {
        "name": "｛LG UltraWide 34U511A-B｝〈1H1P/IPS/100Hz/HDR400〉",
-       "price": 7490,
+       "price": 6990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -28967,6 +28969,22 @@
       {
        "name": "｛Montech TG3 白｝顯卡長43/CPU高18/全景玻璃透側/ARGB電源艙/背插/ATX",
        "price": 1890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Montech TG7 黑｝顯卡長43/CPU高18.5/懸浮設計/全景玻璃透側/鋁質面板/背插/ATX",
+       "price": 2990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Montech TG7 白｝顯卡長43/CPU高18.5/懸浮設計/全景玻璃透側/鋁質面板/背插/ATX",
+       "price": 2990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -42296,21 +42314,6 @@
      ]
     },
     {
-     "label": "Varmilo 鍵盤",
-     "items": [
-      {
-       "name": "｛Varmilo Minilo75 HE｝電競磁軸鍵盤(經典黑)/有線/8000Hz/環諾漢白玉軸/中文/Classic Black",
-       "price": 3990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      }
-     ]
-    },
-    {
      "label": "Lexking 雷斯特 機械式鍵盤",
      "items": [
       {
@@ -44658,16 +44661,6 @@
        ]
       },
       {
-       "name": "｛Marsrhino V30｝電競桌-電動傾斜升降(黑)/0-15度無段電控前傾/雙靜音馬達/承重80斤",
-       "price": 16800,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "｛Marsrhino V30｝電競桌-電動傾斜升降(白)/0-15度無段電控前傾/雙靜音馬達/承重80斤",
        "price": 16800,
        "list_price": null,
@@ -45911,14 +45904,6 @@
        "flags": []
       },
       {
-       "name": "｛Marsrhino Viper Pro｝電競椅-沙發(魅影)/一鍵控制/PU人造皮革/USB充電座設計",
-       "price": 9600,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛Marsrhino Lander｝電競椅-凳(哨兵)/多功能/獨創紓壓技術/強化框架/椅座360度旋轉",
        "price": 2850,
        "list_price": null,
@@ -46940,16 +46925,6 @@
      "label": "【周邊活動促銷專區】",
      "items": [
       {
-       "name": "預購中預計一月底到貨｛Razer Viper V4 Pro Faker｝聯名無線滑鼠",
-       "price": 6290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "｛Razer DeathAdder V4 Pro EVA-01｝新世紀福音戰士聯名款 滑鼠",
        "price": 6890,
        "list_price": null,
@@ -47714,45 +47689,39 @@
        ]
       },
       {
-       "name": "｛Razer Viper V3 HyperSpeed｝ 無線電競滑鼠/30000Dpi/82克/二代按鍵軸",
+       "name": "｛Razer Viper V3 HyperSpeed｝無線電競滑鼠/30000Dpi/82克/二代按鍵軸",
        "price": 1812,
-       "list_price": 1990,
+       "list_price": null,
        "discount": 100,
        "watt": 0,
        "flags": [
-        "價格異動",
-        "下殺",
         "酷幣100"
        ]
       },
       {
-       "name": "｛Razer Viper V3 Pro｝ 無線滑鼠(黑)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+       "name": "｛Razer Viper V3 Pro｝無線滑鼠(黑)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
        "price": 3490,
-       "list_price": 3690,
+       "list_price": null,
        "discount": 300,
        "watt": 0,
        "flags": [
         "熱賣",
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       },
       {
-       "name": "｛Razer Viper V3 Pro｝ 無線滑鼠(白)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+       "name": "｛Razer Viper V3 Pro｝無線滑鼠(白)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
        "price": 3490,
-       "list_price": 3690,
+       "list_price": null,
        "discount": 300,
        "watt": 0,
        "flags": [
         "熱賣",
-        "價格異動",
-        "下殺",
         "酷幣300"
        ]
       },
       {
-       "name": "｛Razer Viper V3 Pro ｝ 無線電競綠限量版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
+       "name": "｛Razer Viper V3 Pro ｝無線電競綠限量版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
        "price": 3790,
        "list_price": null,
        "discount": 300,
@@ -48770,6 +48739,14 @@
     {
      "label": "irocks 滑鼠",
      "items": [
+      {
+       "name": "｛irocks M31E｝ 光學遊戲滑鼠(黑)/有線/6200Dpi/軟性編織線/支援軟體調整/Rgb",
+       "price": 790,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
       {
        "name": "｛irocks M31E｝ 光學遊戲滑鼠(白)/有線/6200Dpi/軟性編織線/支援軟體調整/Rgb",
        "price": 790,
@@ -50484,7 +50461,7 @@
        ]
       },
       {
-       "name": "｛Zowie G-SR-SE｝ 滑鼠墊/470X390X3.5mm/紅色特別版",
+       "name": "｛Zowie G-SR-SE｝ 滑鼠墊/470X390X3.5mm",
        "price": 1190,
        "list_price": null,
        "discount": 0,
@@ -52035,15 +52012,12 @@
        "flags": []
       },
       {
-       "name": "｛華碩 RT-BE3600HP｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新▼下殺到 12/28 23:59",
-       "price": 2999,
-       "list_price": 3290,
+       "name": "｛華碩 RT-BE3600HP｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新",
+       "price": 3290,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛華碩 RT-BE58U｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新",
@@ -55910,6 +55884,22 @@
       {
        "name": "｛SteelSeries Arctis Nova 3P｝ 無線耳機(夢澈紫)/2.4g/藍牙5.3/釹磁驅動單體/優化快充",
        "price": 2690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛SteelSeries Arctis Nova 7 Gen 2｝ 無線耳機(黑)/2.4g/藍牙/快充/鋼材結構/行動應用程式控制",
+       "price": 4626,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛SteelSeries Arctis Nova 7 Gen 2｝ 無線耳機(白)/2.4g/藍牙/快充/鋼材結構/行動應用程式控制",
+       "price": 4626,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60152,7 +60142,7 @@
       },
       {
        "name": "PowerSync 群加 磁吸式防雷擊延長線 / 6切6座獨立開關 / 過載自動斷電保護 / 1.8米(白)",
-       "price": 699,
+       "price": 899,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60714,6 +60704,14 @@
        "flags": []
       },
       {
+       "name": "｛微星 PRO H610M-S DDR4｝M-ATX/1H/LAN 1G/2DIMM/5相【拆封品】",
+       "price": 1790,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛華擎 B850M Pro-A WiFi｝M-ATX/2.5G+無線/8+2+1相【有維修紀錄】",
        "price": 3390,
        "list_price": null,
@@ -60915,8 +60913,8 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6557,
-  "skipped_le1_total": 15,
+  "item_count": 6558,
+  "skipped_le1_total": 16,
   "arrays_found": {
    "c": [
     1,
@@ -61051,26 +61049,26 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798457463,
+  "ftime": 1798544754,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 174,
+    "declared": 175,
     "skipped_le1": 0,
     "disabled": 75,
-    "parsed": 174,
-    "expected": 174,
+    "parsed": 175,
+    "expected": 175,
     "count_match": true
    },
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 341,
+    "declared": 342,
     "skipped_le1": 6,
     "disabled": 84,
-    "parsed": 335,
-    "expected": 335,
+    "parsed": 336,
+    "expected": 336,
     "count_match": true
    },
    {
@@ -61079,18 +61077,18 @@
     "declared": null,
     "skipped_le1": 0,
     "disabled": 26,
-    "parsed": 139,
+    "parsed": 138,
     "expected": null,
     "count_match": null
    },
    {
     "id": 4,
     "name": "處理器 CPU",
-    "declared": 32,
+    "declared": 31,
     "skipped_le1": 0,
     "disabled": 1,
-    "parsed": 32,
-    "expected": 32,
+    "parsed": 31,
+    "expected": 31,
     "count_match": true
    },
    {
@@ -61106,11 +61104,11 @@
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 178,
+    "declared": 176,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 178,
-    "expected": 178,
+    "parsed": 176,
+    "expected": 176,
     "count_match": true
    },
    {
@@ -61136,11 +61134,11 @@
    {
     "id": 9,
     "name": "隨身碟｜隨身硬碟｜記憶卡",
-    "declared": 183,
+    "declared": 182,
     "skipped_le1": 0,
     "disabled": 14,
-    "parsed": 183,
-    "expected": 183,
+    "parsed": 182,
+    "expected": 182,
     "count_match": true
    },
    {
@@ -61166,11 +61164,11 @@
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 197,
+    "declared": 199,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 197,
-    "expected": 197,
+    "parsed": 199,
+    "expected": 199,
     "count_match": true
    },
    {
@@ -61186,11 +61184,11 @@
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 724,
+    "declared": 726,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 724,
-    "expected": 724,
+    "parsed": 726,
+    "expected": 726,
     "count_match": true
    },
    {
@@ -61216,11 +61214,11 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 720,
+    "declared": 717,
     "skipped_le1": 5,
-    "disabled": 130,
-    "parsed": 715,
-    "expected": 715,
+    "disabled": 129,
+    "parsed": 712,
+    "expected": 712,
     "count_match": true
    },
    {
@@ -61266,11 +61264,11 @@
    {
     "id": 22,
     "name": "喇叭｜耳機｜麥克風",
-    "declared": 225,
-    "skipped_le1": 1,
+    "declared": 228,
+    "skipped_le1": 2,
     "disabled": 24,
-    "parsed": 224,
-    "expected": 224,
+    "parsed": 226,
+    "expected": 226,
     "count_match": true
    },
    {
@@ -61346,11 +61344,11 @@
    {
     "id": 30,
     "name": "福利品出清",
-    "declared": 40,
+    "declared": 41,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 40,
-    "expected": 40,
+    "parsed": 41,
+    "expected": 41,
     "count_match": true
    }
   ],

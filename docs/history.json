@@ -1,6 +1,400 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/29 19:45",
+   "prev_quote_date": "2026/12/28 19:31",
+   "fetched_at": "2026-12-29T19:58:44+08:00",
+   "total_items": 6440,
+   "prev_total_items": 6439,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI 5 1MA 487BTW｝Intel Core 3 100U (RAM.DISK.OS選購)",
+     "price": 9490,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "HP OmniBook 3 Core 5-320/16G/512G/16吋/2+1年延保 冰川銀｛16-bu0228TU｝",
+     "price": 29900,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX7650GRE 8G-A/V2 遊蕩者 Reaper｝2695MHz/25cm/雙風扇/三年保固/MIT台灣製",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9060XT 16G-A 遊蕩者 Reaper｝3230MHz/22cm/雙風扇/三年保固/MIT台灣製",
+     "price": 24590,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9060XT 8G-A 遊蕩者 Reaper｝3130MHz/22cm/雙風扇/三年保固/MIT台灣製",
+     "price": 16490,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9070GRE 12G-A 遊蕩者 Reaper｝2790MHz/31cm/三風扇/三年保固",
+     "price": 24590,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固 *尾盤",
+     "price": 25590,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB｝3290MHz/25cm/雙風扇/註五年/金屬背板",
+     "price": 17490,
+     "discount": 190
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Montech TG7 白｝顯卡長43/CPU高18.5/懸浮設計/全景玻璃透側/鋁質面板/背插/ATX",
+     "price": 2990,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Montech TG7 黑｝顯卡長43/CPU高18.5/懸浮設計/全景玻璃透側/鋁質面板/背插/ATX",
+     "price": 2990,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛irocks M31E｝ 光學遊戲滑鼠(黑)/有線/6200Dpi/軟性編織線/支援軟體調整/Rgb",
+     "price": 790,
+     "discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛SteelSeries Arctis Nova 7 Gen 2｝ 無線耳機(白)/2.4g/藍牙/快充/鋼材結構/行動應用程式控制",
+     "price": 4626,
+     "discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛SteelSeries Arctis Nova 7 Gen 2｝ 無線耳機(黑)/2.4g/藍牙/快充/鋼材結構/行動應用程式控制",
+     "price": 4626,
+     "discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛微星 PRO H610M-S DDR4｝M-ATX/1H/LAN 1G/2DIMM/5相【拆封品】",
+     "price": 1790,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "[直播VIP]酷！PC【大風吹】U7 270K/Z890/32G/1TB/RTX5070TI/850W電供/墨菲斯(黑)",
+     "price": 87900,
+     "discount": 0
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /帶內顯",
+     "price": 20450,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "美光｛Micron Crucial NB 64GB DDR5 5600｝/CL46",
+     "price": 28888,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX NB 16GB DDR4-2666｝(1024*8)",
+     "price": 3500,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "金士頓 XS1000 SSD碟 2TB Type-C傳輸速度(附C TO A傳輸線)讀取1050MB/s",
+     "price": 6800,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板",
+     "price": 17490,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9060XT 16G-A Reaper 遊蕩者｝3230MHz/22cm/雙風扇/三年保固/MIT台灣製",
+     "price": 24590,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9070GRE 12G-A Reaper 遊蕩者｝2790MHz/31cm/三風扇/三年保固",
+     "price": 24590,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9070GRE 12G-L/OC Hellhound 暗黑犬｝2860MHz/33cm/三風扇/註四年",
+     "price": 22090,
+     "discount": 190
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Marsrhino V30｝電競桌-電動傾斜升降(黑)/0-15度無段電控前傾/雙靜音馬達/承重80斤",
+     "price": 16800,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Marsrhino Viper Pro｝電競椅-沙發(魅影)/一鍵控制/PU人造皮革/USB充電座設計",
+     "price": 9600,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Varmilo Minilo75 HE｝電競磁軸鍵盤(經典黑)/有線/8000Hz/環諾漢白玉軸/中文/Classic Black",
+     "price": 3990,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "預購中預計一月底到貨｛Razer Viper V4 Pro Faker｝聯名無線滑鼠",
+     "price": 6290,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "PowerSync 群加 磁吸式防雷擊延長線 / 6切6座獨立開關 / 過載自動斷電保護 / 1.8米(白)",
+     "old": 699,
+     "new": 899,
+     "diff": 200,
+     "pct": 28.61,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE3600HP｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新",
+     "old_name": "｛華碩 RT-BE3600HP｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新▼下殺到 12/28 23:59",
+     "old": 2999,
+     "new": 3290,
+     "diff": 291,
+     "pct": 9.7,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "美光 Micron｛E100 2TB｝/Gen4 PCIe 4.0/讀5000/寫4500/QLC【五年保】",
+     "old": 8190,
+     "new": 7400,
+     "diff": -790,
+     "pct": -9.65,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛LG UltraWide 34U511A-B｝〈1H1P/IPS/100Hz/HDR400〉",
+     "old": 7490,
+     "new": 6990,
+     "diff": -500,
+     "pct": -6.68,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3600 CL16 黑銀｛F4-3600C16D-32GTZRC｝",
+     "old": 10300,
+     "new": 9700,
+     "diff": -600,
+     "pct": -5.83,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3200｛F4-3200C16D-32GTZN｝[For AMD]",
+     "old": 9999,
+     "new": 9500,
+     "diff": -499,
+     "pct": -4.99,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇 G.SKILL 幻光戟 16GB(雙通8GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-16GTZR｝",
+     "old": 5100,
+     "new": 4850,
+     "diff": -250,
+     "pct": -4.9,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇 G.SKILL Ripjaws V 32GB(雙通16GB*2) D4-3600 CL18 黑｛F4-3600C18D-32GVK｝",
+     "old": 8888,
+     "new": 8500,
+     "diff": -388,
+     "pct": -4.37,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇 G.SKILL 幻光戟 32GB(雙通16GB*2) D4-3200 CL16 黑銀｛F4-3200C16D-32GTZR｝",
+     "old": 9500,
+     "new": 9100,
+     "diff": -400,
+     "pct": -4.21,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI Modern AM242 1M 1060TW｝23.8吋 / Core 5 120U / 8G / 1T / WIN11 / 黑",
+     "old": 25900,
+     "new": 24900,
+     "diff": -1000,
+     "pct": -3.86,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30黑｛F5-6000J3040G32GX2-FX5｝",
+     "old": 39900,
+     "new": 41000,
+     "diff": 1100,
+     "pct": 2.76,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇Flare X5烈焰槍 64GB(雙通32G*2)D5-6000/CL30白｛F5-6000J3040G32GX2-FX5W｝",
+     "old": 39900,
+     "new": 41000,
+     "diff": 1100,
+     "pct": 2.76,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "芝奇 G.SKILL 焰光戟 32GB(雙通16GB*2) D4-3600｛F4-3600C16D-32GTZNC｝[For AMD]",
+     "old": 10150,
+     "new": 9900,
+     "diff": -250,
+     "pct": -2.46,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V3 HyperSpeed｝無線電競滑鼠/30000Dpi/82克/二代按鍵軸",
+     "old_name": "｛Razer Viper V3 HyperSpeed｝ 無線電競滑鼠/30000Dpi/82克/二代按鍵軸",
+     "price": 1812,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V3 Pro ｝無線電競綠限量版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
+     "old_name": "｛Razer Viper V3 Pro ｝ 無線電競綠限量版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
+     "price": 3790,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V3 Pro｝無線滑鼠(白)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+     "old_name": "｛Razer Viper V3 Pro｝ 無線滑鼠(白)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+     "price": 3490,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V3 Pro｝無線滑鼠(黑)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+     "old_name": "｛Razer Viper V3 Pro｝ 無線滑鼠(黑)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+     "price": 3490,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Zowie G-SR-SE｝ 滑鼠墊/470X390X3.5mm",
+     "old_name": "｛Zowie G-SR-SE｝ 滑鼠墊/470X390X3.5mm/紅色特別版",
+     "price": 1190,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/28 19:31",
    "prev_quote_date": "2026/12/28 14:43",
    "fetched_at": "2026-12-28T20:01:45+08:00",
