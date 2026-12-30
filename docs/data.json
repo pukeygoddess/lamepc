@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/30 12:40",
- "fetched_at": "2026-12-30T13:15:53+08:00",
+ "quote_date": "2026/12/30 17:31",
+ "fetched_at": "2026-12-30T18:03:22+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -1019,16 +1019,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "｛MSI PRO DP180 AI 8HG 1474TW｝Core Ultra 5 225 / 16G / 512GB / WIN11",
-       "price": 27900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
       },
       {
        "name": "｛MSI PRO DP180 AI 8HG 1476TW｝Core Ultra 7 265 / 16G / 1TB / WIN11 Pro",
@@ -3169,8 +3159,24 @@
      ]
     },
     {
-     "label": "14吋 華碩 Vivobook GO / Vivobook 系列",
+     "label": "14吋 華碩 Vivobook 系列",
      "items": [
+      {
+       "name": "華碩 Vivobook Core 5 320/8G/512G/14吋 午夜藍｛X1404MA-0051B320｝",
+       "price": 22499,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "華碩 Vivobook Core 5 320/8G/512G/14吋 幻彩白｛X1404MA-0061W320｝",
+       "price": 22499,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
       {
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/14吋 鉑金色｛X1407AA-0041D325｝鉑金大方",
        "price": 32399,
@@ -3240,7 +3246,7 @@
      ]
     },
     {
-     "label": "15 吋 華碩 VivoBook GO / VivoBook 系列",
+     "label": "15 吋 華碩 VivoBook 系列",
      "items": [
       {
        "name": "華碩 VivoBook R7-7840HS/8G/512G/15吋 午夜藍｛M1502XA-0021B7840HS｝",
@@ -4106,7 +4112,7 @@
        ]
       },
       {
-       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 太空灰｛1VH93TWC94AH｝",
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/32G/1T/16吋 太空灰｛1VH93TWC94AH｝",
        "price": 57999,
        "list_price": null,
        "discount": 0,
@@ -4127,7 +4133,7 @@
        ]
       },
       {
-       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 幻月白｛1VH93TWC94DH｝",
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/32G/1T/16吋 幻月白｛1VH93TWC94DH｝",
        "price": 57999,
        "list_price": null,
        "discount": 0,
@@ -4148,12 +4154,14 @@
        ]
       },
       {
-       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/32G/1T/16吋 太空灰｛1WH93TWC94AH｝",
        "price": 65999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 幻月白｛1WH93TWC94DH｝▼下殺到 1/3 23:59",
@@ -4167,12 +4175,14 @@
        ]
       },
       {
-       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/32G/1T/16吋 太空灰｛1WH93TWC94AH｝",
        "price": 65999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       }
      ]
     },
@@ -4227,7 +4237,7 @@
        ]
       },
       {
-       "name": "【32G特仕版】技嘉 GAMING A16 i5-13420H/RTX5060/16G/512G/16吋 黑｛CVHH3TW893SH｝",
+       "name": "【32G特仕版】技嘉 GAMING A16 i5-13420H/RTX5060/32G/512G/16吋 黑｛CVHH3TW893SH｝",
        "price": 46999,
        "list_price": null,
        "discount": 0,
@@ -4245,12 +4255,14 @@
        "flags": []
       },
       {
-       "name": "【32G特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
+       "name": "【32G特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/32G/512G/16吋 黑｛CWHI3TW893SH｝",
        "price": 54999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "技嘉 GAMING A16 Ryzen 7 260/RTX5060/16G/512G/16吋 黑｛3VHK3TW893SH｝",
@@ -4294,7 +4306,7 @@
        "flags": []
       },
       {
-       "name": "【32G特仕版】技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/16G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
+       "name": "【32G特仕版】技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/32G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
        "price": 85999,
        "list_price": null,
        "discount": 0,
@@ -4637,7 +4649,7 @@
       {
        "name": "微星 Raider 16 Ultra 9-275HX/RTX5080/16G/1T/16吋 黑｛B2WI-025TW｝▼下殺到 1/3 23:59",
        "price": 109999,
-       "list_price": 119000,
+       "list_price": 119900,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -5390,22 +5402,6 @@
     {
      "label": "酷！PC 限量優惠套裝主機【預載最新 Windows 11！所有驅動一次到位，開機即用】",
      "items": [
-      {
-       "name": "酷！PC【英豪】- 黑 I5-14400/B760/16G DDR4/1TB SSD/RX5060Ti 8G/750W電供",
-       "price": 37900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "酷！PC【英豪】- 白 I5-14400/B760/16G DDR4/1TB SSD/RX5060Ti 8G/750W電供",
-       "price": 37900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
       {
        "name": "酷！PC【輕巧全家餐】I5-14400/H610/16G DDR4/512G SSD/原廠機殼/650W電供",
        "price": 19600,
@@ -10233,14 +10229,6 @@
        "flags": []
       },
       {
-       "name": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮RGB白｛AX5U6000C3616G-DTLABRWH｝",
-       "price": 18099,
-       "list_price": null,
-       "discount": 0,
-       "watt": 4,
-       "flags": []
-      },
-      {
        "name": "威剛 32G(雙通16G*2)D5-6000/CL30 LancerBlade矮RGB黑｛AX5U6000C3016G-DTLABRBK｝",
        "price": 19099,
        "list_price": null,
@@ -10639,14 +10627,6 @@
        "flags": []
       },
       {
-       "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 白色散熱片",
-       "price": 30888,
-       "list_price": null,
-       "discount": 0,
-       "watt": 4,
-       "flags": []
-      },
-      {
        "name": "海盜船 VENGEANCE 32G(16G*2)DDR5-6000/CL36 灰｛CMK32GX5M2E6000Z36｝",
        "price": 18190,
        "list_price": null,
@@ -10999,6 +10979,14 @@
        "discount": 0,
        "watt": 2,
        "flags": []
+      },
+      {
+       "name": "美光｛Micron Crucial NB 32GB DDR5 5600｝/CL46",
+       "price": 13999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 2,
+       "flags": []
       }
      ]
     },
@@ -11189,17 +11177,6 @@
     {
      "label": "桌上型記憶體 DDR4 雙通道",
      "items": [
-      {
-       "name": "｛UMAX 16GB(雙通8GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)",
-       "price": 4450,
-       "list_price": 3388,
-       "discount": 0,
-       "watt": 4,
-       "flags": [
-        "價格異動",
-        "漲價"
-       ]
-      },
       {
        "name": "｛UMAX 32GB(雙通16GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)CL16",
        "price": 7880,
@@ -11650,7 +11627,7 @@
       },
       {
        "name": "｛金士頓 A400 480G｝/2.5吋/讀500/寫450/TLC顆粒【三年保】",
-       "price": 2680,
+       "price": 2650,
        "list_price": 2880,
        "discount": 0,
        "watt": 3,
@@ -11661,7 +11638,7 @@
       },
       {
        "name": "｛金士頓 A400 960G｝/2.5吋/讀500/寫450/TLC顆粒【三年保】",
-       "price": 4900,
+       "price": 4850,
        "list_price": 5600,
        "discount": 0,
        "watt": 3,
@@ -11864,7 +11841,7 @@
      "items": [
       {
        "name": "鎧俠｛KIOXIA EXCERIA G3 1TB｝PCIe 5.0 讀10000/寫8900/QLC【五年保】",
-       "price": 7399,
+       "price": 6666,
        "list_price": null,
        "discount": 0,
        "watt": 3,
@@ -12006,17 +11983,6 @@
        "name": "｛金士頓 FURY Renegade G5 1TB｝/讀14200/寫11000/TLC/DRAM快取【五年保】",
        "price": 7200,
        "list_price": 13000,
-       "discount": 0,
-       "watt": 3,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛金士頓 FURY Renegade G5 2TB｝/讀14700/寫14000/TLC/DRAM快取【五年保】",
-       "price": 13500,
-       "list_price": 18000,
        "discount": 0,
        "watt": 3,
        "flags": [
@@ -16093,6 +16059,14 @@
        "flags": []
       },
       {
+       "name": "｛酷碼 V8 Ace 3DHP AMD 黑 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【X】",
+       "price": 3490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
        "name": "｛酷碼 V8 Ace 3DHP AMD 白 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【X】",
        "price": 3590,
        "list_price": null,
@@ -16590,7 +16564,23 @@
      "label": "微星 MSI 散熱器",
      "items": [
       {
+       "name": "｛微星 PRO COREFROZR AR15｝散熱器/5導管(6mm)/高15.5cm【XZ】",
+       "price": 690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
        "name": "｛微星 MAG COREFROZR AA13｝黑 散熱器/4導管(6mm)/高15.2cm/TDP:240【XZ】",
+       "price": 790,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
+       "name": "｛微星 MAG COREFROZR AA13｝白 散熱器/4導管(6mm)/高15.2cm/TDP:240【XZ】",
        "price": 790,
        "list_price": null,
        "discount": 0,
@@ -18639,6 +18629,14 @@
        "discount": 0,
        "watt": 10,
        "flags": []
+      },
+      {
+       "name": "｛利民 Wonder Vision 360 UB ARGB WHITE｝6.67吋曲面液晶/一體式風扇/6年【WXZ】",
+       "price": 7090,
+       "list_price": null,
+       "discount": 0,
+       "watt": 10,
+       "flags": []
       }
      ]
     },
@@ -19436,14 +19434,6 @@
        ]
       },
       {
-       "name": "｛ZOTAC RTX3050 ECO SOLO｝1777MHz/15cm/單風扇/註冊四年保",
-       "price": 11490,
-       "list_price": null,
-       "discount": 0,
-       "watt": 115,
-       "flags": []
-      },
-      {
        "name": "｛INNO3D RTX3050 TWIN X2｝1777MHZ/24cm/超頻雙風扇/註冊四年保/[1711VA41]",
        "price": 9888,
        "list_price": null,
@@ -20048,16 +20038,6 @@
     {
      "label": "NVIDIA RTX5060Ti-16GB(GDDR7)",
      "items": [
-      {
-       "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固 *尾盤",
-       "price": 25590,
-       "list_price": null,
-       "discount": 190,
-       "watt": 180,
-       "flags": [
-        "任搭折190"
-       ]
-      },
       {
        "name": "｛華碩 PRIME-RTX5060TI-O16G｝2647MHz/31cm/三風扇/註冊五年保固",
        "price": 27590,
@@ -29683,6 +29663,14 @@
      "label": "技嘉 GIGABYTE 機殼",
      "items": [
       {
+       "name": "｛技嘉 C102 GLASS｝顯卡長41/CPU高16.5/磁吸面板/玻璃透側/M-ATX",
+       "price": 1390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛技嘉 C102 GLASS ICE 白｝顯卡長41/CPU高16.5/磁吸面板/玻璃透側/M-ATX",
        "price": 1490,
        "list_price": null,
@@ -31447,21 +31435,17 @@
        "name": "｛Fractal Design Epoch TG RGB 黑｝淺色玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-04)",
        "price": 4390,
        "list_price": null,
-       "discount": 300,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
+       "flags": []
       },
       {
        "name": "｛Fractal Design Epoch TG RGB 白｝透明玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-05)",
        "price": 4390,
        "list_price": null,
-       "discount": 300,
+       "discount": 0,
        "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
+       "flags": []
       },
       {
        "name": "｛Fractal Design Epoch XL 黑｝金屬側板/顯卡42.5/CPU高17.6/背插/E-ATX(EPO1X-01)",
@@ -35136,14 +35120,6 @@
        "flags": []
       },
       {
-       "name": "｛海韻 FOCUS GX-750(750W)｝雙8/金牌/全模組/10年保",
-       "price": 2990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛海韻 FOCUS GX-850(850W)｝雙8/金牌/全模組/10年保",
        "price": 3490,
        "list_price": null,
@@ -38295,6 +38271,62 @@
        "flags": []
       },
       {
+       "name": "｛darkFlash IG12 黑｝12cm 風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+       "price": 299,
+       "list_price": null,
+       "discount": 0,
+       "watt": 2,
+       "flags": []
+      },
+      {
+       "name": "｛darkFlash IG12 白｝12cm 風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+       "price": 299,
+       "list_price": null,
+       "discount": 0,
+       "watt": 2,
+       "flags": []
+      },
+      {
+       "name": "｛darkFlash IG24R 黑(反向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+       "price": 690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
+       "name": "｛darkFlash IG36 黑(正向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+       "price": 890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
+       "name": "｛darkFlash IG36R 黑(反向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+       "price": 890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
+       "name": "｛darkFlash IG36 白(正向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+       "price": 890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
+       "name": "｛darkFlash IG36R 白(反向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+       "price": 890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 5,
+       "flags": []
+      },
+      {
        "name": "｛darkFlash GAUSS 磁軌扇 7-Pin to PWM｝ARGB(3-PIN) 訊號線",
        "price": 149,
        "list_price": null,
@@ -38663,6 +38695,14 @@
     {
      "label": "鎌刀 Scythe 機殼風扇【全品項三年保固】",
      "items": [
+      {
+       "name": "｛Scythe Wonder Tornado 120 蒼風丸 2500 白色｝PWM(WT1225FD25W-P)",
+       "price": 290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 2,
+       "flags": []
+      },
       {
        "name": "｛Scythe Wonder Tornado 120 霓風丸 2500 白色/三顆裝｝ARGB(WT1225FD25WARX3-P)",
        "price": 990,
@@ -39525,6 +39565,22 @@
      "label": "RGB燈條、發光套件",
      "items": [
       {
+       "name": "｛darkFlash NeoFlash INF PCIe發光擋板｝黑色(三入) 無限鏡燈效/A.RGB/3Pin-5V",
+       "price": 699,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛darkFlash NeoFlash INF PCIe發光擋板｝白色(三入) 無限鏡燈效/A.RGB/3Pin-5V",
+       "price": 699,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛微星 MAG VIEW XPANDER 12(黑) 副螢幕｝12.3吋/1920*720/USB介面可外接/一年",
        "price": 3090,
        "list_price": null,
@@ -39967,27 +40023,13 @@
        ]
       },
       {
-       "name": "｛Royal Kludge S98｝三模鍵盤(橘澄青檸)/96%配置/有線/無線/藍牙/PBT/雪皇軸/中文/熱插拔",
-       "price": 2190,
-       "list_price": 2590,
+       "name": "｛Raymii GameArm LRACE-6｝賽車遊戲模擬器駕駛艙(廠商指送)",
+       "price": 18999,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Royal Kludge S98｝三模鍵盤(空山藍語)/96%配置/有線/無線/藍牙/PBT/雪皇軸/中文/熱插拔",
-       "price": 2190,
-       "list_price": 2590,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       }
      ]
@@ -40425,6 +40467,319 @@
        "watt": 0,
        "flags": [
         "熱賣"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Razer 鍵盤",
+     "items": [
+      {
+       "name": "｛Razer BlackWidow V4 X Minecraft｝限定版鍵盤/有線/綠軸/中文/六個巨集鍵/多功能滾輪/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro Tkl CS2｝絕對武力2聯名鍵盤/有線/二代光軸/磁吸手托/英文",
+       "price": 5290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer BlackWidow V4 Tkl｝鳴潮限定版鍵盤/無線/藍牙/熱插拔/多功能滾輪/超長續航力",
+       "price": 6990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer BlackWidow V4 Tkl｝星穹鐵道版鍵盤/無線/藍牙/熱插拔/橘軸/英文/Rgb",
+       "price": 6990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛Razer BlackWidow V4 Tkl EVA-01｝新世紀福音戰士聯名款鍵盤/有線/無線/藍牙/橘軸",
+       "price": 7290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛Razer Tartarus V2 Pro｝單手電競遊戲鍵盤/有線/二代類比光軸/類比TMR拇指搖桿",
+       "price": 7390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer Reclusa X Mini｝65% 機械式鍵盤/有線/橘軸/熱插拔/單鍵背光設計",
+       "price": 1890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer Reclusa Mini｝65% 無線磁軸鍵盤/有線/2.4g/藍芽/熱插拔/南向LED單鍵背光設計",
+       "price": 4590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer Ornata V3X｝薄膜電競鍵盤/有線/中文/手托/編織線/巨集",
+       "price": 1249,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Ornata V3 Tkl｝機械式薄膜鍵盤/有線/中文/無數字鍵區/短軸按鍵/專用媒體鍵/Rgb",
+       "price": 1788,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Ornata V3｝機械式薄膜鍵盤/有線/中文/短軸按鍵/手托/編織線/專用媒體鍵/巨集/Rgb",
+       "price": 1888,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer BlackWidow V3｝機械式鍵盤/有線/綠軸/中文/手托/鋁製結構/Rgb",
+       "price": 1988,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer BlackWidow V4 X｝機械式鍵盤/有線/綠軸/中文/六個巨集鍵/多功能滾輪/Rgb",
+       "price": 2990,
+       "list_price": null,
+       "discount": 200,
+       "watt": 0,
+       "flags": [
+        "酷幣200"
+       ]
+      },
+      {
+       "name": "｛Razer BlackWidow V4｝機械式鍵盤/有線/綠軸/中文/六個巨集鍵/磁吸手托/多功能滾輪+媒體鍵/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer BlackWidow V4｝機械式鍵盤/有線/黃軸/中文/六個巨集鍵/磁吸手托/多功能滾輪+媒體鍵/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer BlackWidow V4 Pro｝機械式鍵盤/有線/綠軸/中文/控制轉盤/手托/鋁合金結構/Rgb",
+       "price": 4990,
+       "list_price": 5490,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer BlackWidow V4 Pro｝機械式鍵盤/有線/黃軸/中文/控制轉盤/手托/鋁合金結構/Rgb",
+       "price": 4990,
+       "list_price": 5490,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Pro Type Ultra｝三模機械式鍵盤(白色)/有線/無線/藍芽/黃軸/中文/附護腕墊",
+       "price": 3112,
+       "list_price": 3490,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Pro Type Ergo｝分離式鍵盤/有線/無線/藍牙/英文/鍵帽採用球面凹陷設計/5顆巨集鍵",
+       "price": 5490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 HE｝65% 8K 磁軸鍵盤/有線/英文/磁軸/8000HZ/Rgb",
+       "price": 4090,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 HE TKL 8K｝磁軸鍵盤/有線/英文/磁軸/8000HZ/Rgb",
+       "price": 4990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 HE TKL 8K｝磁軸鍵盤/有線/中文/磁軸/8000HZ/Rgb",
+       "price": 4990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Tkl 8K｝機械式鍵盤/有線/二代光軸/8000HZ/英文",
+       "price": 4990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro mini｝機械式鍵盤/有線/光軸/磁吸式手托/60%外型/中文/Rgb",
+       "price": 3490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro mini 8K｝機械式鍵盤/有線/光軸/磁吸式手托/60%外型/英文/Rgb",
+       "price": 6290,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro TKL｝機械式鍵盤/有線/光軸/磁吸式手托/中文/無數字區/Rgb",
+       "price": 5190,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro｝機械式鍵盤/有線/光軸/手托/中文/多功能數位旋鈕與專用控制鍵/Rgb",
+       "price": 5690,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro TKL 8K｝機械式鍵盤(白)/有線/二代光軸/磁吸手托/英文/8000HZ",
+       "price": 6990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro TKL 8K｝機械式鍵盤/有線/二代光軸/磁吸手托/英文/8000HZ",
+       "price": 7190,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro 8K｝機械式鍵盤/有線/二代光軸/磁吸手托/英文/8000HZ",
+       "price": 7490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Huntsman V3 Pro Low TKL 8K｝機械式鍵盤/有線/類比式光學矮軸/英文",
+       "price": 8290,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
        ]
       }
      ]
@@ -41480,319 +41835,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      }
-     ]
-    },
-    {
-     "label": "Razer 鍵盤",
-     "items": [
-      {
-       "name": "｛Razer BlackWidow V4 X Minecraft｝限定版鍵盤/有線/綠軸/中文/六個巨集鍵/多功能滾輪/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro Tkl CS2｝絕對武力2聯名鍵盤/有線/二代光軸/磁吸手托/英文",
-       "price": 5290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer BlackWidow V4 Tkl｝鳴潮限定版鍵盤/無線/藍牙/熱插拔/多功能滾輪/超長續航力",
-       "price": 6990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer BlackWidow V4 Tkl｝星穹鐵道版鍵盤/無線/藍牙/熱插拔/橘軸/英文/Rgb",
-       "price": 6990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛Razer BlackWidow V4 Tkl EVA-01｝新世紀福音戰士聯名款鍵盤/有線/無線/藍牙/橘軸",
-       "price": 7290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛Razer Tartarus V2 Pro｝單手電競遊戲鍵盤/有線/二代類比光軸/類比TMR拇指搖桿",
-       "price": 7390,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer Reclusa X Mini｝65% 機械式鍵盤/有線/橘軸/熱插拔/單鍵背光設計",
-       "price": 1890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer Reclusa Mini｝65% 無線磁軸鍵盤/有線/2.4g/藍芽/熱插拔/南向LED單鍵背光設計",
-       "price": 4590,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer Ornata V3X｝薄膜電競鍵盤/有線/中文/手托/編織線/巨集",
-       "price": 1249,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Ornata V3 Tkl｝機械式薄膜鍵盤/有線/中文/無數字鍵區/短軸按鍵/專用媒體鍵/Rgb",
-       "price": 1788,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Ornata V3｝機械式薄膜鍵盤/有線/中文/短軸按鍵/手托/編織線/專用媒體鍵/巨集/Rgb",
-       "price": 1888,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer BlackWidow V3｝機械式鍵盤/有線/綠軸/中文/手托/鋁製結構/Rgb",
-       "price": 1988,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer BlackWidow V4 X｝機械式鍵盤/有線/綠軸/中文/六個巨集鍵/多功能滾輪/Rgb",
-       "price": 2990,
-       "list_price": null,
-       "discount": 200,
-       "watt": 0,
-       "flags": [
-        "酷幣200"
-       ]
-      },
-      {
-       "name": "｛Razer BlackWidow V4｝機械式鍵盤/有線/綠軸/中文/六個巨集鍵/磁吸手托/多功能滾輪+媒體鍵/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer BlackWidow V4｝機械式鍵盤/有線/黃軸/中文/六個巨集鍵/磁吸手托/多功能滾輪+媒體鍵/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer BlackWidow V4 Pro｝機械式鍵盤/有線/綠軸/中文/控制轉盤/手托/鋁合金結構/Rgb",
-       "price": 4990,
-       "list_price": 5490,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer BlackWidow V4 Pro｝機械式鍵盤/有線/黃軸/中文/控制轉盤/手托/鋁合金結構/Rgb",
-       "price": 4990,
-       "list_price": 5490,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Pro Type Ultra｝三模機械式鍵盤(白色)/有線/無線/藍芽/黃軸/中文/附護腕墊",
-       "price": 3112,
-       "list_price": 3490,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Pro Type Ergo｝分離式鍵盤/有線/無線/藍牙/英文/鍵帽採用球面凹陷設計/5顆巨集鍵",
-       "price": 5490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 HE｝65% 8K 磁軸鍵盤/有線/英文/磁軸/8000HZ/Rgb",
-       "price": 4090,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 HE TKL 8K｝磁軸鍵盤/有線/英文/磁軸/8000HZ/Rgb",
-       "price": 4990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 HE TKL 8K｝磁軸鍵盤/有線/中文/磁軸/8000HZ/Rgb",
-       "price": 4990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Tkl 8K｝機械式鍵盤/有線/二代光軸/8000HZ/英文",
-       "price": 4990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro mini｝機械式鍵盤/有線/光軸/磁吸式手托/60%外型/中文/Rgb",
-       "price": 3490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro mini 8K｝機械式鍵盤/有線/光軸/磁吸式手托/60%外型/英文/Rgb",
-       "price": 6290,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro TKL｝機械式鍵盤/有線/光軸/磁吸式手托/中文/無數字區/Rgb",
-       "price": 5190,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro｝機械式鍵盤/有線/光軸/手托/中文/多功能數位旋鈕與專用控制鍵/Rgb",
-       "price": 5690,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro TKL 8K｝機械式鍵盤(白)/有線/二代光軸/磁吸手托/英文/8000HZ",
-       "price": 6990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro TKL 8K｝機械式鍵盤/有線/二代光軸/磁吸手托/英文/8000HZ",
-       "price": 7190,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro 8K｝機械式鍵盤/有線/二代光軸/磁吸手托/英文/8000HZ",
-       "price": 7490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Huntsman V3 Pro Low TKL 8K｝機械式鍵盤/有線/類比式光學矮軸/英文",
-       "price": 8290,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
       }
      ]
     },
@@ -46856,7 +46898,9 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "｛Raymii GameArm LRACE-5｝鋁合金RGB賽車遊戲模擬器駕駛艙(廠商指送)",
@@ -47005,6 +47049,418 @@
       {
        "name": "｛Razer Basilisk V4 HyperSpeed｝無線滑鼠(白)/有線/無線/藍牙/33kDpi/12顆自訂按鍵/Rgb",
        "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Razer 滑鼠",
+     "items": [
+      {
+       "name": "｛Razer Cobra Minecraft｝ 限定版滑鼠/有線/8500Dpi/輕量化58g/SpeedFlex 纜線/Rgb",
+       "price": 1790,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Cobra Zenless Zone Zero｝ 絕區零聯名滑鼠/有線/8500Dpi/58g/SpeedFlex 纜線",
+       "price": 1690,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V3 Pro EVA｝新世紀福音戰士聯名款 滑鼠/有線/無線8K/54g/35000Dpi/8000HZ",
+       "price": 4190,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V3 Pro CS2｝CS2聯名款滑鼠/有線/無線/54g/35000Dpi/8000HZ",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V3 Pro Se｝星穹鐵道限定版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer DeathAdder V4 Pro EVA-01｝新世紀福音戰士聯名款 滑鼠)/有線-無線/45000Dpi",
+       "price": 6890,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Pro Click V2 Vertical Edition｝ 直立式滑鼠/有線-無線-藍芽/AI工具快捷鍵/Rgb",
+       "price": 3288,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Orochi V2｝ 八岐大蛇超輕量無線雙模滑鼠(黑)/2.4G+藍牙/18000Dpi/60g",
+       "price": 1088,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Orochi V2｝ 八岐大蛇超輕量無線雙模滑鼠(水銀白)/2.4G+藍牙/18000Dpi/60g",
+       "price": 1088,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Orochi V2｝ 八岐大蛇超輕量無線雙模滑鼠(粉晶)/2.4G+藍牙/18000Dpi/60g",
+       "price": 1088,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Cobra｝ 眼鏡蛇 電競滑鼠/有線/8500Dpi/輕量化58g/SpeedFlex 纜線/Rgb",
+       "price": 1088,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer DeathAdder Essential｝ 煉獄奎蛇電競滑鼠(黑色)/有線/6400Dpi",
+       "price": 518,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer DeathAdder Essential｝ 煉獄奎蛇電競滑鼠(白色)/有線/6400Dpi",
+       "price": 518,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer DeathAdder V3｝ 煉獄奎蛇 電競滑鼠/有線/30000Dpi/超輕量化59g/第三代按鍵軸",
+       "price": 1990,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer DeathAdder V3 HyperSpeed｝ 雙模滑鼠/有線-無線/26000Dpi/55g",
+       "price": 2490,
+       "list_price": null,
+       "discount": 200,
+       "watt": 0,
+       "flags": [
+        "酷幣200"
+       ]
+      },
+      {
+       "name": "｛Razer DeathAdder V4 Pro｝ 煉獄奎蛇雙模滑鼠(黑)/有線-無線/45000Dpi/8KHz/第四代按鍵軸",
+       "price": 4490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer DeathAdder V4 Pro｝ 煉獄奎蛇雙模滑鼠(白)/有線-無線/45000Dpi/8KHz/第四代按鍵軸",
+       "price": 4490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V3 HyperSpeed｝無線電競滑鼠/30000Dpi/82克/二代按鍵軸",
+       "price": 1812,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V3 Pro｝無線滑鼠(黑)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+       "price": 3490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V3 Pro｝無線滑鼠(白)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
+       "price": 3490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V3 Pro ｝無線電競綠限量版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
+       "price": 3790,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V4 Pro｝無線滑鼠(黑)/有線/無線/49g/50000Dpi/180小時的電池續航力",
+       "price": 4690,
+       "list_price": 4990,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "價格異動",
+        "下殺",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Viper V4 Pro｝無線滑鼠(白)/有線/無線/54g/50000Dpi/180小時的電池續航力",
+       "price": 4690,
+       "list_price": 4990,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "價格異動",
+        "下殺",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Naga V2 HyperSpeed｝ 無線電競滑鼠/2.4G+藍牙/19顆可編程按鍵/30000Dpi",
+       "price": 3399,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Naga V2 Pro｝ 三模滑鼠/有線/無線/藍牙/附3種可更換側板/22顆可編程鍵/Rgb",
+       "price": 5899,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Naga V3 Pro｝ 三模滑鼠/有線/無線/藍牙/第三代感測器/第四代按鍵軸/23顆可編程鍵",
+       "price": 6490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk Mobile｝三模滑鼠/有線/無線/藍牙/18000Dpi/三代按鍵軸/Rgb",
+       "price": 2490,
+       "list_price": null,
+       "discount": 200,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣200"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V3｝電競滑鼠/有線/26000Dpi/Rgb/二代按鍵軸/五個記憶設定檔",
+       "price": 1312,
+       "list_price": 1488,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺",
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V3 X HyperSpeed｝無線滑鼠/2.4G+藍牙/18000Dpi/9顆可編程控制鍵/Rgb",
+       "price": 1512,
+       "list_price": 1688,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺",
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V3 35K｝電競滑鼠/有線/35000Dpi/Rgb/三代按鍵軸",
+       "price": 2290,
+       "list_price": null,
+       "discount": 200,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣200"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V3 Pro｝三模滑鼠(黑)/有線/無線/藍牙/30000Dpi/傾斜滾輪/Rgb",
+       "price": 3690,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V3 Pro｝三模滑鼠(白)/有線/無線/藍牙/30000Dpi/傾斜滾輪/Rgb",
+       "price": 3690,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V3 Pro 35K｝三模滑鼠(黑)/有線/無線/藍牙/35000Dpi/傾斜滾輪/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V3 Pro 35K｝三模滑鼠(白)/有線/無線/藍牙/35000Dpi/傾斜滾輪/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V4 HyperSpeed｝無線滑鼠(黑)/有線/無線/藍牙/33kDpi/12顆自訂按鍵/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V4 HyperSpeed｝無線滑鼠(白)/有線/無線/藍牙/33kDpi/12顆自訂按鍵/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V4 Pro｝無線滑鼠(黑)/有線/無線/藍牙/50kDpi/14顆自訂按鍵/Rgb",
+       "price": 5980,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛Razer Basilisk V4 Pro｝無線滑鼠(白)/有線/無線/藍牙/50kDpi/14顆自訂按鍵/Rgb",
+       "price": 5980,
        "list_price": null,
        "discount": 300,
        "watt": 0,
@@ -47461,418 +47917,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      }
-     ]
-    },
-    {
-     "label": "Razer 滑鼠",
-     "items": [
-      {
-       "name": "｛Razer Cobra Minecraft｝ 限定版滑鼠/有線/8500Dpi/輕量化58g/SpeedFlex 纜線/Rgb",
-       "price": 1790,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Cobra Zenless Zone Zero｝ 絕區零聯名滑鼠/有線/8500Dpi/58g/SpeedFlex 纜線",
-       "price": 1690,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V3 Pro EVA｝新世紀福音戰士聯名款 滑鼠/有線/無線8K/54g/35000Dpi/8000HZ",
-       "price": 4190,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V3 Pro CS2｝CS2聯名款滑鼠/有線/無線/54g/35000Dpi/8000HZ",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V3 Pro Se｝星穹鐵道限定版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer DeathAdder V4 Pro EVA-01｝新世紀福音戰士聯名款 滑鼠)/有線-無線/45000Dpi",
-       "price": 6890,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Pro Click V2 Vertical Edition｝ 直立式滑鼠/有線-無線-藍芽/AI工具快捷鍵/Rgb",
-       "price": 3288,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Orochi V2｝ 八岐大蛇超輕量無線雙模滑鼠(黑)/2.4G+藍牙/18000Dpi/60g",
-       "price": 1088,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Orochi V2｝ 八岐大蛇超輕量無線雙模滑鼠(水銀白)/2.4G+藍牙/18000Dpi/60g",
-       "price": 1088,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Orochi V2｝ 八岐大蛇超輕量無線雙模滑鼠(粉晶)/2.4G+藍牙/18000Dpi/60g",
-       "price": 1088,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Cobra｝ 眼鏡蛇 電競滑鼠/有線/8500Dpi/輕量化58g/SpeedFlex 纜線/Rgb",
-       "price": 1088,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer DeathAdder Essential｝ 煉獄奎蛇電競滑鼠(黑色)/有線/6400Dpi",
-       "price": 518,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer DeathAdder Essential｝ 煉獄奎蛇電競滑鼠(白色)/有線/6400Dpi",
-       "price": 518,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer DeathAdder V3｝ 煉獄奎蛇 電競滑鼠/有線/30000Dpi/超輕量化59g/第三代按鍵軸",
-       "price": 1990,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer DeathAdder V3 HyperSpeed｝ 雙模滑鼠/有線-無線/26000Dpi/55g",
-       "price": 2490,
-       "list_price": null,
-       "discount": 200,
-       "watt": 0,
-       "flags": [
-        "酷幣200"
-       ]
-      },
-      {
-       "name": "｛Razer DeathAdder V4 Pro｝ 煉獄奎蛇雙模滑鼠(黑)/有線-無線/45000Dpi/8KHz/第四代按鍵軸",
-       "price": 4490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer DeathAdder V4 Pro｝ 煉獄奎蛇雙模滑鼠(白)/有線-無線/45000Dpi/8KHz/第四代按鍵軸",
-       "price": 4490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V3 HyperSpeed｝無線電競滑鼠/30000Dpi/82克/二代按鍵軸",
-       "price": 1812,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V3 Pro｝無線滑鼠(黑)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
-       "price": 3490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V3 Pro｝無線滑鼠(白)/有線/無線/54g/35000Dpi/8000HZ/8顆可編程控制鍵",
-       "price": 3490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V3 Pro ｝無線電競綠限量版滑鼠/有線/無線/54g/35000Dpi/8000HZ",
-       "price": 3790,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V4 Pro｝無線滑鼠(黑)/有線/無線/49g/50000Dpi/180小時的電池續航力",
-       "price": 4690,
-       "list_price": 4990,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Viper V4 Pro｝無線滑鼠(白)/有線/無線/54g/50000Dpi/180小時的電池續航力",
-       "price": 4690,
-       "list_price": 4990,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Naga V2 HyperSpeed｝ 無線電競滑鼠/2.4G+藍牙/19顆可編程按鍵/30000Dpi",
-       "price": 3399,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Naga V2 Pro｝ 三模滑鼠/有線/無線/藍牙/附3種可更換側板/22顆可編程鍵/Rgb",
-       "price": 5899,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Naga V3 Pro｝ 三模滑鼠/有線/無線/藍牙/第三代感測器/第四代按鍵軸/23顆可編程鍵",
-       "price": 6490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk Mobile｝三模滑鼠/有線/無線/藍牙/18000Dpi/三代按鍵軸/Rgb",
-       "price": 2490,
-       "list_price": null,
-       "discount": 200,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣200"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V3｝電競滑鼠/有線/26000Dpi/Rgb/二代按鍵軸/五個記憶設定檔",
-       "price": 1312,
-       "list_price": 1488,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V3 X HyperSpeed｝無線滑鼠/2.4G+藍牙/18000Dpi/9顆可編程控制鍵/Rgb",
-       "price": 1512,
-       "list_price": 1688,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺",
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V3 35K｝電競滑鼠/有線/35000Dpi/Rgb/三代按鍵軸",
-       "price": 2290,
-       "list_price": null,
-       "discount": 200,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣200"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V3 Pro｝三模滑鼠(黑)/有線/無線/藍牙/30000Dpi/傾斜滾輪/Rgb",
-       "price": 3690,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V3 Pro｝三模滑鼠(白)/有線/無線/藍牙/30000Dpi/傾斜滾輪/Rgb",
-       "price": 3690,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V3 Pro 35K｝三模滑鼠(黑)/有線/無線/藍牙/35000Dpi/傾斜滾輪/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V3 Pro 35K｝三模滑鼠(白)/有線/無線/藍牙/35000Dpi/傾斜滾輪/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V4 HyperSpeed｝無線滑鼠(黑)/有線/無線/藍牙/33kDpi/12顆自訂按鍵/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V4 HyperSpeed｝無線滑鼠(白)/有線/無線/藍牙/33kDpi/12顆自訂按鍵/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V4 Pro｝無線滑鼠(黑)/有線/無線/藍牙/50kDpi/14顆自訂按鍵/Rgb",
-       "price": 5980,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛Razer Basilisk V4 Pro｝無線滑鼠(白)/有線/無線/藍牙/50kDpi/14顆自訂按鍵/Rgb",
-       "price": 5980,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
       }
      ]
     },
@@ -52968,14 +53012,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "｛TOTOLINK C2 Wi-Fi ｝攝影機 300萬畫素 / 360度旋轉鏡頭 (限網單)",
-       "price": 630,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       }
      ]
     },
@@ -54115,6 +54151,71 @@
      "label": "麥克風",
      "items": [
       {
+       "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(黑)/電容式/超心型指向收音模式/內建防震器",
+       "price": 1212,
+       "list_price": 1288,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(粉)/電容式/超心型指向收音模式/內建防震器",
+       "price": 1212,
+       "list_price": 1288,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(白)/電容式/超心型指向收音模式/內建防震器",
+       "price": 1212,
+       "list_price": 1288,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(黑)/有線/超心型指向電容式/AI智慧音訊處理",
+       "price": 2990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(白)/有線/超心型指向電容式/AI智慧音訊處理",
+       "price": 2990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(粉)/有線/超心型指向電容式/AI智慧音訊處理",
+       "price": 2990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Razer Seiren V3 PRO｝ 魔音海妖 麥克風/雙TypeC&XLR連接/30mm動態收音頭/內建防震器",
+       "price": 8390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛華碩 Rog Carnyx｝ 電容式麥克風(黑)/192 kHz-24/高通濾波器/內建防噴網罩/金屬減震架",
        "price": 5490,
        "list_price": null,
@@ -54334,71 +54435,6 @@
         "熱賣",
         "酷幣300"
        ]
-      },
-      {
-       "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(黑)/電容式/超心型指向收音模式/內建防震器",
-       "price": 1212,
-       "list_price": 1288,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(粉)/電容式/超心型指向收音模式/內建防震器",
-       "price": 1212,
-       "list_price": 1288,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(白)/電容式/超心型指向收音模式/內建防震器",
-       "price": 1212,
-       "list_price": 1288,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(黑)/有線/超心型指向電容式/AI智慧音訊處理",
-       "price": 2990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(白)/有線/超心型指向電容式/AI智慧音訊處理",
-       "price": 2990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(粉)/有線/超心型指向電容式/AI智慧音訊處理",
-       "price": 2990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Razer Seiren V3 PRO｝ 魔音海妖 麥克風/雙TypeC&XLR連接/30mm動態收音頭/內建防震器",
-       "price": 8390,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       }
      ]
     },
@@ -54839,232 +54875,6 @@
      ]
     },
     {
-     "label": "華碩 ROG ROG/TUF 耳麥 喇叭",
-     "items": [
-      {
-       "name": "｛ 華碩 ROG Throne II Core｝ 電競耳機架/鋁合金框架/防滑底座",
-       "price": 1490,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Cetra True Wireless SpeedNova｝ 真無線耳機(黑)/2.4g+藍牙/骨傳導AI麥克風/Rgb",
-       "price": 4990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Cetra True Wireless SpeedNova｝ 真無線耳機(白)/2.4g+藍牙/骨傳導AI麥克風/Rgb",
-       "price": 4990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Cetra Open Wireless｝真無線耳機(黑)/14.2mm類鑽碳單體/開放式耳道設計",
-       "price": 6490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Cetra Open Wireless｝真無線耳機(粉)/14.2mm類鑽碳單體/開放式耳道設計",
-       "price": 6490,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Pelta Core｝ 電競耳機(黑)/有線/50mm ROG 鈦膜振膜驅動單元/桿式麥克風/Rgb",
-       "price": 2990,
-       "list_price": null,
-       "discount": 200,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣200"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Pelta｝ 無線三模耳機(黑)/有線/2.4g/藍牙/鍍鈦單體/吊桿式麥克風/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Pelta｝ 無線三模耳機(白)/有線/2.4g/藍牙/鍍鈦單體/吊桿式麥克風/Rgb",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Delta S Core｝ 電競耳機/有線/獨家 Essence 單體/3.5mm/虛擬 7.1/輕量化",
-       "price": 1990,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Delta S Wireless｝ 無線耳機/無線-藍牙/Ai降噪/50mm單體",
-       "price": 3990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Delta II｝ 無線三模電競耳機(黑)/有線/2.4G/藍芽/鍍鈦單體/Dual Flow技術/Rgb",
-       "price": 7490,
-       "list_price": null,
-       "discount": 600,
-       "watt": 0,
-       "flags": [
-        "酷幣600"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Delta II｝ 無線三模電競耳機(白)/有線/2.4G/藍芽/鍍鈦單體/Dual Flow技術/Rgb",
-       "price": 7490,
-       "list_price": null,
-       "discount": 600,
-       "watt": 0,
-       "flags": [
-        "酷幣600"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Delta II-KJP｝ 聯名無線三模電競耳機/有線/2.4G/藍芽/鍍鈦單體",
-       "price": 8990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 ROG Kithara｝ 遊戲耳機/有線/100mm HIFIMAN 平面磁驅動單元/開放式設計/全頻段MEMS麥克風",
-       "price": 9990,
-       "list_price": null,
-       "discount": 300,
-       "watt": 0,
-       "flags": [
-        "酷幣300"
-       ]
-      },
-      {
-       "name": "｛ 華碩 TUF Gaming H1 Gen II｝ 電競耳麥/有線Usb-A/白色Logo燈光/虛擬7.1/297g輕量設計",
-       "price": 1490,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛ 華碩 TUF Gaming H1 Wireless｝ 無線耳機/無線/虛擬 7.1/40mm單體/編織頭帶/懸掛式",
-       "price": 1790,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      },
-      {
-       "name": "｛ 華碩 TUF Gaming H3｝ 電競耳機/有線/50mm單體/類比麥克風/虛擬7.1",
-       "price": 1290,
-       "list_price": null,
-       "discount": 100,
-       "watt": 0,
-       "flags": [
-        "酷幣100"
-       ]
-      }
-     ]
-    },
-    {
-     "label": "MSI 微星 耳麥",
-     "items": [
-      {
-       "name": "｛ 微星 Maestro 300｝輕量化電競耳機/有線/40單體/輕量247g/可拆式單向(心形)麥克風",
-       "price": 2390,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛ 微星 Maestro 500 Black｝三模耳機/有線/無線/藍牙/主動式降噪/40mm單體",
-       "price": 2890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛ 微星 Maestro 500 Navy｝三模耳機/有線/無線/藍牙/主動式降噪/40mm單體",
-       "price": 2890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛ 微星 Maestro 500 W Ivory｝三模耳機(象牙白)/有線/無線/藍牙/主動式降噪/40mm單體",
-       "price": 2890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      }
-     ]
-    },
-    {
      "label": "Razer 耳麥",
      "items": [
       {
@@ -55377,144 +55187,6 @@
      ]
     },
     {
-     "label": "Vivo 耳機",
-     "items": [
-      {
-       "name": "｛Vivo Buds Pro｝ 真無線藍牙耳機(黑色)/55dB智慧主動降噪/超長續航/AI通話降噪",
-       "price": 2490,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Vivo Buds Pro｝ 真無線藍牙耳機(白色)/55dB智慧主動降噪/超長續航/AI通話降噪",
-       "price": 2490,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      }
-     ]
-    },
-    {
-     "label": "Cherry 耳機",
-     "items": [
-      {
-       "name": "｛Cherry HW2.2｝ 三模耳機(春沙白)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
-       "list_price": 1690,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Cherry HW2.2｝ 三模耳機(夏花粉)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
-       "list_price": 1890,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Cherry HW2.2｝ 三模耳機(秋夜黑)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
-       "list_price": 1690,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Cherry HW2.2｝ 三模耳機(東晴藍)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
-       "list_price": 1890,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Cherry XTRFY H3W｝ 無線耳機(黑)/2.4g/藍牙/53MM單體/全指向麥克風/降噪",
-       "price": 2890,
-       "list_price": 3590,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      }
-     ]
-    },
-    {
-     "label": "Gigastone 耳機",
-     "items": [
-      {
-       "name": "｛Gigastone Hi-Fi TM1｝真無線耳機(黑)/藍牙5.4/IPX4防水/高續航/支援語音助理",
-       "price": 399,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Gigastone Hi-Fi TM1｝真無線耳機(白)/藍牙5.4/IPX4防水/高續航/支援語音助理",
-       "price": 399,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Gigastone Hi-Fi TAL1｝真無線耳機(黑)/ANC主動降噪/ENC通話降噪/藍牙5.4/IPX4防水",
-       "price": 599,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Gigastone Hi-Fi TAL1｝真無線耳機(白)/ANC主動降噪/ENC通話降噪/藍牙5.4/IPX4防水",
-       "price": 599,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛Gigastone Hi-Fi TAQ1｝真無線耳機(藍色)ANC主動降噪/藍牙5.1/IPX4防水/HIFI高保真音質",
-       "price": 899,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
-       "name": "｛Gigastone Hi-Fi TAQ1｝真無線耳機(白色)/ANC主動降噪/藍牙5.1/IPX4防水/HIFI高保真音質",
-       "price": 899,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      }
-     ]
-    },
-    {
      "label": "HyperX 耳麥",
      "items": [
       {
@@ -55762,6 +55434,370 @@
        "discount": 0,
        "watt": 0,
        "flags": []
+      }
+     ]
+    },
+    {
+     "label": "華碩 ROG ROG/TUF 耳麥 喇叭",
+     "items": [
+      {
+       "name": "｛ 華碩 ROG Throne II Core｝ 電競耳機架/鋁合金框架/防滑底座",
+       "price": 1490,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Cetra True Wireless SpeedNova｝ 真無線耳機(黑)/2.4g+藍牙/骨傳導AI麥克風/Rgb",
+       "price": 4990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Cetra True Wireless SpeedNova｝ 真無線耳機(白)/2.4g+藍牙/骨傳導AI麥克風/Rgb",
+       "price": 4990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Cetra Open Wireless｝真無線耳機(黑)/14.2mm類鑽碳單體/開放式耳道設計",
+       "price": 6490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Cetra Open Wireless｝真無線耳機(粉)/14.2mm類鑽碳單體/開放式耳道設計",
+       "price": 6490,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Pelta Core｝ 電競耳機(黑)/有線/50mm ROG 鈦膜振膜驅動單元/桿式麥克風/Rgb",
+       "price": 2990,
+       "list_price": null,
+       "discount": 200,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣200"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Pelta｝ 無線三模耳機(黑)/有線/2.4g/藍牙/鍍鈦單體/吊桿式麥克風/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Pelta｝ 無線三模耳機(白)/有線/2.4g/藍牙/鍍鈦單體/吊桿式麥克風/Rgb",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Delta S Core｝ 電競耳機/有線/獨家 Essence 單體/3.5mm/虛擬 7.1/輕量化",
+       "price": 1990,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Delta S Wireless｝ 無線耳機/無線-藍牙/Ai降噪/50mm單體",
+       "price": 3990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Delta II｝ 無線三模電競耳機(黑)/有線/2.4G/藍芽/鍍鈦單體/Dual Flow技術/Rgb",
+       "price": 7490,
+       "list_price": null,
+       "discount": 600,
+       "watt": 0,
+       "flags": [
+        "酷幣600"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Delta II｝ 無線三模電競耳機(白)/有線/2.4G/藍芽/鍍鈦單體/Dual Flow技術/Rgb",
+       "price": 7490,
+       "list_price": null,
+       "discount": 600,
+       "watt": 0,
+       "flags": [
+        "酷幣600"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Delta II-KJP｝ 聯名無線三模電競耳機/有線/2.4G/藍芽/鍍鈦單體",
+       "price": 8990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 ROG Kithara｝ 遊戲耳機/有線/100mm HIFIMAN 平面磁驅動單元/開放式設計/全頻段MEMS麥克風",
+       "price": 9990,
+       "list_price": null,
+       "discount": 300,
+       "watt": 0,
+       "flags": [
+        "酷幣300"
+       ]
+      },
+      {
+       "name": "｛ 華碩 TUF Gaming H1 Gen II｝ 電競耳麥/有線Usb-A/白色Logo燈光/虛擬7.1/297g輕量設計",
+       "price": 1490,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛ 華碩 TUF Gaming H1 Wireless｝ 無線耳機/無線/虛擬 7.1/40mm單體/編織頭帶/懸掛式",
+       "price": 1790,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      },
+      {
+       "name": "｛ 華碩 TUF Gaming H3｝ 電競耳機/有線/50mm單體/類比麥克風/虛擬7.1",
+       "price": 1290,
+       "list_price": null,
+       "discount": 100,
+       "watt": 0,
+       "flags": [
+        "酷幣100"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "MSI 微星 耳麥",
+     "items": [
+      {
+       "name": "｛ 微星 Maestro 300｝輕量化電競耳機/有線/40單體/輕量247g/可拆式單向(心形)麥克風",
+       "price": 2390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛ 微星 Maestro 500 Black｝三模耳機/有線/無線/藍牙/主動式降噪/40mm單體",
+       "price": 2890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛ 微星 Maestro 500 Navy｝三模耳機/有線/無線/藍牙/主動式降噪/40mm單體",
+       "price": 2890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛ 微星 Maestro 500 W Ivory｝三模耳機(象牙白)/有線/無線/藍牙/主動式降噪/40mm單體",
+       "price": 2890,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Vivo 耳機",
+     "items": [
+      {
+       "name": "｛Vivo Buds Pro｝ 真無線藍牙耳機(黑色)/55dB智慧主動降噪/超長續航/AI通話降噪",
+       "price": 2490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Vivo Buds Pro｝ 真無線藍牙耳機(白色)/55dB智慧主動降噪/超長續航/AI通話降噪",
+       "price": 2490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      }
+     ]
+    },
+    {
+     "label": "Cherry 耳機",
+     "items": [
+      {
+       "name": "｛Cherry HW2.2｝ 三模耳機(春沙白)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
+       "price": 1590,
+       "list_price": 1690,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Cherry HW2.2｝ 三模耳機(夏花粉)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
+       "price": 1590,
+       "list_price": 1890,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Cherry HW2.2｝ 三模耳機(秋夜黑)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
+       "price": 1590,
+       "list_price": 1690,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Cherry HW2.2｝ 三模耳機(東晴藍)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
+       "price": 1590,
+       "list_price": 1890,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Cherry XTRFY H3W｝ 無線耳機(黑)/2.4g/藍牙/53MM單體/全指向麥克風/降噪",
+       "price": 2890,
+       "list_price": 3590,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Gigastone 耳機",
+     "items": [
+      {
+       "name": "｛Gigastone Hi-Fi TM1｝真無線耳機(黑)/藍牙5.4/IPX4防水/高續航/支援語音助理",
+       "price": 399,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Gigastone Hi-Fi TM1｝真無線耳機(白)/藍牙5.4/IPX4防水/高續航/支援語音助理",
+       "price": 399,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Gigastone Hi-Fi TAL1｝真無線耳機(黑)/ANC主動降噪/ENC通話降噪/藍牙5.4/IPX4防水",
+       "price": 599,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Gigastone Hi-Fi TAL1｝真無線耳機(白)/ANC主動降噪/ENC通話降噪/藍牙5.4/IPX4防水",
+       "price": 599,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Gigastone Hi-Fi TAQ1｝真無線耳機(藍色)ANC主動降噪/藍牙5.1/IPX4防水/HIFI高保真音質",
+       "price": 899,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛Gigastone Hi-Fi TAQ1｝真無線耳機(白色)/ANC主動降噪/藍牙5.1/IPX4防水/HIFI高保真音質",
+       "price": 899,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
       }
      ]
     },
@@ -60787,17 +60823,6 @@
        ]
       },
       {
-       "name": "｛BenQ MA270U｝〈2H1C/IPS/含喇叭/HDR400〉可升降旋轉.【9成新 拆封品】",
-       "price": 12300,
-       "list_price": 12900,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
        "name": "｛LG 29U511A-B｝〈1H1P/IPS/100Hz/HDR10〉【9成新 拆封品】",
        "price": 3990,
        "list_price": null,
@@ -60890,7 +60915,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6555,
+  "item_count": 6560,
   "skipped_le1_total": 16,
   "arrays_found": {
    "c": [
@@ -61026,26 +61051,26 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798605630,
+  "ftime": 1798623106,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 175,
+    "declared": 174,
     "skipped_le1": 0,
     "disabled": 75,
-    "parsed": 175,
-    "expected": 175,
+    "parsed": 174,
+    "expected": 174,
     "count_match": true
    },
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 345,
+    "declared": 347,
     "skipped_le1": 6,
     "disabled": 84,
-    "parsed": 339,
-    "expected": 339,
+    "parsed": 341,
+    "expected": 341,
     "count_match": true
    },
    {
@@ -61054,7 +61079,7 @@
     "declared": null,
     "skipped_le1": 0,
     "disabled": 26,
-    "parsed": 138,
+    "parsed": 136,
     "expected": null,
     "count_match": null
    },
@@ -61081,21 +61106,21 @@
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 176,
+    "declared": 174,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 176,
-    "expected": 176,
+    "parsed": 174,
+    "expected": 174,
     "count_match": true
    },
    {
     "id": 7,
     "name": "固態硬碟 M.2｜SSD",
-    "declared": 139,
+    "declared": 138,
     "skipped_le1": 0,
     "disabled": 8,
-    "parsed": 139,
-    "expected": 139,
+    "parsed": 138,
+    "expected": 138,
     "count_match": true
    },
    {
@@ -61121,31 +61146,31 @@
    {
     "id": 10,
     "name": "散熱器｜散熱墊｜散熱膏",
-    "declared": 182,
+    "declared": 185,
     "skipped_le1": 2,
     "disabled": 18,
-    "parsed": 180,
-    "expected": 180,
+    "parsed": 183,
+    "expected": 183,
     "count_match": true
    },
    {
     "id": 11,
     "name": "封閉式｜開放式水冷",
-    "declared": 235,
+    "declared": 236,
     "skipped_le1": 0,
     "disabled": 37,
-    "parsed": 235,
-    "expected": 235,
+    "parsed": 236,
+    "expected": 236,
     "count_match": true
    },
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 199,
+    "declared": 197,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 199,
-    "expected": 199,
+    "parsed": 197,
+    "expected": 197,
     "count_match": true
    },
    {
@@ -61161,41 +61186,41 @@
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 726,
+    "declared": 727,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 726,
-    "expected": 726,
+    "parsed": 727,
+    "expected": 727,
     "count_match": true
    },
    {
     "id": 15,
     "name": "電源供應器",
-    "declared": 356,
+    "declared": 355,
     "skipped_le1": 0,
     "disabled": 33,
-    "parsed": 356,
-    "expected": 356,
+    "parsed": 355,
+    "expected": 355,
     "count_match": true
    },
    {
     "id": 16,
     "name": "機殼風扇｜機殼配件",
-    "declared": 308,
+    "declared": 318,
     "skipped_le1": 0,
     "disabled": 9,
-    "parsed": 308,
-    "expected": 308,
+    "parsed": 318,
+    "expected": 318,
     "count_match": true
    },
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 718,
+    "declared": 717,
     "skipped_le1": 5,
-    "disabled": 129,
-    "parsed": 713,
-    "expected": 713,
+    "disabled": 131,
+    "parsed": 712,
+    "expected": 712,
     "count_match": true
    },
    {
@@ -61221,11 +61246,11 @@
    {
     "id": 20,
     "name": "網路NAS｜網路IPCAM",
-    "declared": 105,
+    "declared": 104,
     "skipped_le1": 0,
     "disabled": 12,
-    "parsed": 105,
-    "expected": 105,
+    "parsed": 104,
+    "expected": 104,
     "count_match": true
    },
    {
@@ -61321,11 +61346,11 @@
    {
     "id": 30,
     "name": "福利品出清",
-    "declared": 41,
+    "declared": 40,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 41,
-    "expected": 41,
+    "parsed": 40,
+    "expected": 40,
     "count_match": true
    }
   ],

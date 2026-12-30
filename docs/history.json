@@ -1,6 +1,365 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/30 17:31",
+   "prev_quote_date": "2026/12/30 12:40",
+   "fetched_at": "2026-12-30T18:03:22+08:00",
+   "total_items": 6445,
+   "prev_total_items": 6439,
+   "added": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/32G/1T/16吋 太空灰｛1VH93TWC94AH｝",
+     "price": 57999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/32G/1T/16吋 幻月白｛1VH93TWC94DH｝",
+     "price": 57999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/32G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+     "price": 65999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/32G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
+     "price": 85999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 GAMING A16 i5-13420H/RTX5060/32G/512G/16吋 黑｛CVHH3TW893SH｝",
+     "price": 46999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/32G/512G/16吋 黑｛CWHI3TW893SH｝",
+     "price": 54999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Core 5 320/8G/512G/14吋 午夜藍｛X1404MA-0051B320｝",
+     "price": 22499,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Core 5 320/8G/512G/14吋 幻彩白｛X1404MA-0061W320｝",
+     "price": 22499,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "美光｛Micron Crucial NB 32GB DDR5 5600｝/CL46",
+     "price": 13999,
+     "discount": 0
+    },
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛微星 MAG COREFROZR AA13｝白 散熱器/4導管(6mm)/高15.2cm/TDP:240【XZ】",
+     "price": 790,
+     "discount": 0
+    },
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛微星 PRO COREFROZR AR15｝散熱器/5導管(6mm)/高15.5cm【XZ】",
+     "price": 690,
+     "discount": 0
+    },
+    {
+     "catId": 10,
+     "catName": "散熱器｜散熱墊｜散熱膏",
+     "name": "｛酷碼 V8 Ace 3DHP AMD 黑 散熱器｝6導管/單塔雙扇/高16.7/LCP側滑風扇【X】",
+     "price": 3490,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛利民 Wonder Vision 360 UB ARGB WHITE｝6.67吋曲面液晶/一體式風扇/6年【WXZ】",
+     "price": 7090,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛技嘉 C102 GLASS｝顯卡長41/CPU高16.5/磁吸面板/玻璃透側/M-ATX",
+     "price": 1390,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛Scythe Wonder Tornado 120 蒼風丸 2500 白色｝PWM(WT1225FD25W-P)",
+     "price": 290,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash IG12 白｝12cm 風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+     "price": 299,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash IG12 黑｝12cm 風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+     "price": 299,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash IG24R 黑(反向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+     "price": 690,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash IG36 白(正向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+     "price": 890,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash IG36 黑(正向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+     "price": 890,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash IG36R 白(反向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+     "price": 890,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash IG36R 黑(反向｝一體式風扇/無限鏡/雙層光效/1800RPM/PWM/五年保",
+     "price": 890,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash NeoFlash INF PCIe發光擋板｝白色(三入) 無限鏡燈效/A.RGB/3Pin-5V",
+     "price": 699,
+     "discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛darkFlash NeoFlash INF PCIe發光擋板｝黑色(三入) 無限鏡燈效/A.RGB/3Pin-5V",
+     "price": 699,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI PRO DP180 AI 8HG 1474TW｝Core Ultra 5 225 / 16G / 512GB / WIN11",
+     "price": 27900,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 太空灰｛1VH93TWC94AH｝",
+     "price": 57999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 幻月白｛1VH93TWC94DH｝",
+     "price": 57999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+     "price": 65999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/16G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
+     "price": 85999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 GAMING A16 i5-13420H/RTX5060/16G/512G/16吋 黑｛CVHH3TW893SH｝",
+     "price": 46999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
+     "price": 54999,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【英豪】- 白 I5-14400/B760/16G DDR4/1TB SSD/RX5060Ti 8G/750W電供",
+     "price": 37900,
+     "discount": 0
+    },
+    {
+     "catId": 3,
+     "catName": "酷！PC 套裝產線",
+     "name": "酷！PC【英豪】- 黑 I5-14400/B760/16G DDR4/1TB SSD/RX5060Ti 8G/750W電供",
+     "price": 37900,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "威剛 32G(雙通16G*2)D5-6000/CL36 LancerBlade矮RGB白｛AX5U6000C3616G-DTLABRWH｝",
+     "price": 18099,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 白色散熱片",
+     "price": 30888,
+     "discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛UMAX 16GB(雙通8GB*2) DDR4-3200｝超頻CL16含散熱片(1024*8)",
+     "price": 4450,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 FURY Renegade G5 2TB｝/讀14700/寫14000/TLC/DRAM快取【五年保】",
+     "price": 13500,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛ZOTAC RTX3050 ECO SOLO｝1777MHz/15cm/單風扇/註冊四年保",
+     "price": 11490,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固 *尾盤",
+     "price": 25590,
+     "discount": 190
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛海韻 FOCUS GX-750(750W)｝雙8/金牌/全模組/10年保",
+     "price": 2990,
+     "discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛TOTOLINK C2 Wi-Fi ｝攝影機 300萬畫素 / 360度旋轉鏡頭 (限網單)",
+     "price": 630,
+     "discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛BenQ MA270U｝〈2H1C/IPS/含喇叭/HDR400〉可升降旋轉.【9成新 拆封品】",
+     "price": 12300,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "鎧俠｛KIOXIA EXCERIA G3 1TB｝PCIe 5.0 讀10000/寫8900/QLC【五年保】",
+     "old": 7399,
+     "new": 6666,
+     "diff": -733,
+     "pct": -9.91,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 A400 480G｝/2.5吋/讀500/寫450/TLC顆粒【三年保】",
+     "old": 2680,
+     "new": 2650,
+     "diff": -30,
+     "pct": -1.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 A400 960G｝/2.5吋/讀500/寫450/TLC顆粒【三年保】",
+     "old": 4900,
+     "new": 4850,
+     "diff": -50,
+     "pct": -1.02,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Epoch TG RGB 白｝透明玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-05)",
+     "price": 4390,
+     "old_discount": 300,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Epoch TG RGB 黑｝淺色玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-04)",
+     "price": 4390,
+     "old_discount": 300,
+     "new_discount": 0
+    }
+   ],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/30 12:40",
    "prev_quote_date": "2026/12/30 11:46",
    "fetched_at": "2026-12-30T13:15:53+08:00",
@@ -7707,19 +8066,6 @@
      "new_discount": 0
     }
    ],
-   "discount_changed": [],
-   "renamed": []
-  },
-  {
-   "quote_date": "2026/12/21 19:34",
-   "prev_quote_date": "",
-   "fetched_at": "2026-12-22T10:07:06+08:00",
-   "total_items": 6426,
-   "prev_total_items": 0,
-   "baseline": true,
-   "added": [],
-   "removed": [],
-   "price_changed": [],
    "discount_changed": [],
    "renamed": []
   }
