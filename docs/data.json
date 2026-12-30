@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/30 11:46",
- "fetched_at": "2026-12-30T12:13:33+08:00",
+ "quote_date": "2026/12/30 12:40",
+ "fetched_at": "2026-12-30T13:15:53+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -4085,16 +4085,6 @@
      "label": "16吋 技嘉 GIGABYTE AERO X16 AI筆電",
      "items": [
       {
-       "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
-       "price": 6999,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -4116,6 +4106,16 @@
        ]
       },
       {
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 太空灰｛1VH93TWC94AH｝",
+       "price": 57999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 幻月白｛1VH93TWC94DH｝▼下殺到 1/3 23:59",
        "price": 53999,
        "list_price": 56900,
@@ -4124,6 +4124,16 @@
        "flags": [
         "價格異動",
         "下殺"
+       ]
+      },
+      {
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 幻月白｛1VH93TWC94DH｝",
+       "price": 57999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
        ]
       },
       {
@@ -4138,6 +4148,14 @@
        ]
       },
       {
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+       "price": 65999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 幻月白｛1WH93TWC94DH｝▼下殺到 1/3 23:59",
        "price": 63900,
        "list_price": 65900,
@@ -4147,22 +4165,20 @@
         "價格異動",
         "下殺"
        ]
+      },
+      {
+       "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+       "price": 65999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
       }
      ]
     },
     {
      "label": "16吋 技嘉 GIGABYTE EAGLE",
      "items": [
-      {
-       "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
-       "price": 6999,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
       {
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
@@ -4190,16 +4206,6 @@
      "label": "16吋 技嘉 GIGABYTE GAMING A16",
      "items": [
       {
-       "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
-       "price": 6999,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -4216,14 +4222,31 @@
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
         "價格異動",
         "下殺"
        ]
       },
       {
+       "name": "【32G特仕版】技嘉 GAMING A16 i5-13420H/RTX5060/16G/512G/16吋 黑｛CVHH3TW893SH｝",
+       "price": 46999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
        "price": 51900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "【32G特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
+       "price": 54999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -4253,16 +4276,6 @@
      "label": "16 吋 技嘉 AORUS MASTER 16",
      "items": [
       {
-       "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
-       "price": 6999,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "【技嘉筆電限定 / 僅限1:1搭購】金士頓 NV3 1TB (SNV3S/1000G)",
        "price": 4599,
        "list_price": null,
@@ -4279,6 +4292,16 @@
        "discount": 0,
        "watt": 0,
        "flags": []
+      },
+      {
+       "name": "【32G特仕版】技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/16G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
+       "price": 85999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
       },
       {
        "name": "技嘉 AORUS MASTER 16 R9-9955HX3D/RTX5080/32G/1T/16吋OLED 黑｛6YJM5TWE64SH｝",
@@ -27016,78 +27039,6 @@
      "label": "遊戲TV 〈亮暗點保固視廠商保固條款而定〉",
      "items": [
       {
-       "name": "｛BenQ J55-770 55型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
-       "price": 22900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "BenQ J55-770 55型 + 固定式壁掛支架 含安裝",
-       "price": 24800,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "BenQ J55-770 55型 + 延伸式壁掛支架 含安裝",
-       "price": 26500,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛BenQ J65-770 65型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
-       "price": 32900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "BenQ J65-770 65型 + 固定式壁掛支架 含安裝",
-       "price": 35200,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "BenQ J65-770 65型 + 延伸式壁掛支架 含安裝",
-       "price": 36800,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛BenQ J75-770 75型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
-       "price": 44900,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "BenQ J75-770 75型 + 固定式壁掛支架 含安裝",
-       "price": 49700,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "BenQ J75-770 75型 + 延伸式壁掛支架 含安裝",
-       "price": 56800,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛BenQ S65-960 65型 量子點遊戲Google TV｝〈重低音+天空聲道〉含基本安裝",
        "price": 44900,
        "list_price": null,
@@ -47230,7 +47181,7 @@
        ]
       },
       {
-       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(黑)/有線/無線/藍牙/65000Dpi/56g",
+       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(黑)/有線/無線8K/藍牙/65000Dpi/56g",
        "price": 4590,
        "list_price": null,
        "discount": 0,
@@ -47238,7 +47189,7 @@
        "flags": []
       },
       {
-       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(白)/有線/無線/藍牙/65000Dpi/56g",
+       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(白)/有線/無線8K/藍牙/65000Dpi/56g",
        "price": 4590,
        "list_price": null,
        "discount": 0,
@@ -47246,7 +47197,7 @@
        "flags": []
       },
       {
-       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(藍)/有線/無線/藍牙/65000Dpi/56g",
+       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(藍)/有線/無線8K/藍牙/65000Dpi/56g",
        "price": 4590,
        "list_price": null,
        "discount": 0,
@@ -47254,7 +47205,7 @@
        "flags": []
       },
       {
-       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(紅)/有線/無線/藍牙/65000Dpi/56g",
+       "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(紅)/有線/無線8K/藍牙/65000Dpi/56g",
        "price": 4590,
        "list_price": null,
        "discount": 0,
@@ -47302,7 +47253,7 @@
        ]
       },
       {
-       "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(黑)/有線/無線/藍牙/42000Dpi/49g/8000Hz",
+       "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(黑)/有線/無線8K/藍牙/42000Dpi/49g",
        "price": 3190,
        "list_price": null,
        "discount": 300,
@@ -47313,7 +47264,7 @@
        ]
       },
       {
-       "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(白)/有線/無線/藍牙/42000Dpi/49g/8000Hz",
+       "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(白)/有線/無線8K/藍牙/42000Dpi/49g",
        "price": 3190,
        "list_price": null,
        "discount": 300,
@@ -60939,7 +60890,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6561,
+  "item_count": 6555,
   "skipped_le1_total": 16,
   "arrays_found": {
    "c": [
@@ -61075,7 +61026,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798602415,
+  "ftime": 1798605630,
   "categories": [
    {
     "id": 1,
@@ -61090,11 +61041,11 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 342,
+    "declared": 345,
     "skipped_le1": 6,
     "disabled": 84,
-    "parsed": 336,
-    "expected": 336,
+    "parsed": 339,
+    "expected": 339,
     "count_match": true
    },
    {
@@ -61200,11 +61151,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 760,
+    "declared": 751,
     "skipped_le1": 0,
     "disabled": 140,
-    "parsed": 760,
-    "expected": 760,
+    "parsed": 751,
+    "expected": 751,
     "count_match": true
    },
    {

@@ -1,6 +1,216 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/30 12:40",
+   "prev_quote_date": "2026/12/30 11:46",
+   "fetched_at": "2026-12-30T13:15:53+08:00",
+   "total_items": 6439,
+   "prev_total_items": 6443,
+   "added": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 太空灰｛1VH93TWC94AH｝",
+     "price": 57999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5060/16G/1T/16吋 幻月白｛1VH93TWC94DH｝",
+     "price": 57999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/16G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+     "price": 65999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AORUS MASTER 16 R9-8940HX/RTX5070Ti/16G/1T/16吋OLED 黑｛8XJJ4TWE94SH｝",
+     "price": 85999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 GAMING A16 i5-13420H/RTX5060/16G/512G/16吋 黑｛CVHH3TW893SH｝",
+     "price": 46999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
+     "price": 54999,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(白)/有線/無線8K/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(紅)/有線/無線8K/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(藍)/有線/無線8K/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(黑)/有線/無線8K/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(白)/有線/無線8K/藍牙/42000Dpi/49g",
+     "price": 3190,
+     "discount": 300
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(黑)/有線/無線8K/藍牙/42000Dpi/49g",
+     "price": 3190,
+     "discount": 300
+    }
+   ],
+   "removed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【技嘉筆電限定 / 僅限1:1搭購】創見JetRam 16GB DDR5-5600 NB",
+     "price": 6999,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ J55-770 55型 + 固定式壁掛支架 含安裝",
+     "price": 24800,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ J55-770 55型 + 延伸式壁掛支架 含安裝",
+     "price": 26500,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ J65-770 65型 + 固定式壁掛支架 含安裝",
+     "price": 35200,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ J65-770 65型 + 延伸式壁掛支架 含安裝",
+     "price": 36800,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ J75-770 75型 + 固定式壁掛支架 含安裝",
+     "price": 49700,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ J75-770 75型 + 延伸式壁掛支架 含安裝",
+     "price": 56800,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ J55-770 55型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
+     "price": 22900,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ J65-770 65型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
+     "price": 32900,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ J75-770 75型 量子點遊戲Google TV｝〈微距控光&光動態演算技術〉含基本安裝",
+     "price": 44900,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(白)/有線/無線/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(紅)/有線/無線/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(藍)/有線/無線/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Gladius IV Ace｝三模滑鼠(黑)/有線/無線/藍牙/65000Dpi/56g",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(白)/有線/無線/藍牙/42000Dpi/49g/8000Hz",
+     "price": 3190,
+     "discount": 300
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛華碩 ROG Harpe Ace Mini｝ 三模電競滑鼠(黑)/有線/無線/藍牙/42000Dpi/49g/8000Hz",
+     "price": 3190,
+     "discount": 300
+    }
+   ],
+   "price_changed": [],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/30 11:46",
    "prev_quote_date": "2026/12/29 19:45",
    "fetched_at": "2026-12-30T12:13:33+08:00",
