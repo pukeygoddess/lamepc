@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/29 19:45",
- "fetched_at": "2026-12-29T19:58:44+08:00",
+ "quote_date": "2026/12/30 11:46",
+ "fetched_at": "2026-12-30T12:13:33+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -22854,14 +22854,6 @@
        "flags": []
       },
       {
-       "name": "｛AOPEN 27CL1 P6｝〈1A1H/IPS/144Hz〉",
-       "price": 2599,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛AOPEN 27SB3 P1｝〈1A1H/IPS/144Hz/含喇叭〉",
        "price": 2799,
        "list_price": null,
@@ -44772,6 +44764,16 @@
      "label": "Cougar 電競椅【客訂指送】外島 離島無配送 偏遠地區需額外收運費",
      "items": [
       {
+       "name": "｛Cougar Ranger One Mini｝電競椅-沙發/側邊收納袋/承重60kg/兒童專屬尺寸/亞麻布/灰橘色",
+       "price": 7990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "｛Cougar Ranger One｝電競椅-沙發/側邊收納袋/三段式可調整傾斜角度/平織布/黑橘色",
        "price": 8990,
        "list_price": null,
@@ -48557,6 +48559,30 @@
         "熱賣",
         "酷幣500"
        ]
+      },
+      {
+       "name": "｛Zowie ZA13-EW｝8K 無線電競滑鼠/3200Dpi/對稱人體工學外型/小尺寸",
+       "price": 5490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Zowie U2-EW｝8K 無線電競滑鼠/3200Dpi/對稱人體工學外型/中尺寸",
+       "price": 5490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Zowie FK2-EW｝8K 無線電競滑鼠/3200Dpi/對稱人體工學外型/中尺寸",
+       "price": 5490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
       }
      ]
     },
@@ -60913,7 +60939,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6558,
+  "item_count": 6561,
   "skipped_le1_total": 16,
   "arrays_found": {
    "c": [
@@ -61049,7 +61075,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798544754,
+  "ftime": 1798602415,
   "categories": [
    {
     "id": 1,
@@ -61174,11 +61200,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 761,
+    "declared": 760,
     "skipped_le1": 0,
-    "disabled": 139,
-    "parsed": 761,
-    "expected": 761,
+    "disabled": 140,
+    "parsed": 760,
+    "expected": 760,
     "count_match": true
    },
    {
@@ -61214,21 +61240,21 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 717,
+    "declared": 718,
     "skipped_le1": 5,
     "disabled": 129,
-    "parsed": 712,
-    "expected": 712,
+    "parsed": 713,
+    "expected": 713,
     "count_match": true
    },
    {
     "id": 18,
     "name": "滑鼠｜鼠墊｜數位板",
-    "declared": 370,
+    "declared": 373,
     "skipped_le1": 1,
-    "disabled": 71,
-    "parsed": 368,
-    "expected": 369,
+    "disabled": 74,
+    "parsed": 371,
+    "expected": 372,
     "count_match": false
    },
    {

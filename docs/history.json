@@ -1,6 +1,55 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/30 11:46",
+   "prev_quote_date": "2026/12/29 19:45",
+   "fetched_at": "2026-12-30T12:13:33+08:00",
+   "total_items": 6443,
+   "prev_total_items": 6440,
+   "added": [
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger One Mini｝電競椅-沙發/側邊收納袋/承重60kg/兒童專屬尺寸/亞麻布/灰橘色",
+     "price": 7990,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Zowie FK2-EW｝8K 無線電競滑鼠/3200Dpi/對稱人體工學外型/中尺寸",
+     "price": 5490,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Zowie U2-EW｝8K 無線電競滑鼠/3200Dpi/對稱人體工學外型/中尺寸",
+     "price": 5490,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Zowie ZA13-EW｝8K 無線電競滑鼠/3200Dpi/對稱人體工學外型/小尺寸",
+     "price": 5490,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOPEN 27CL1 P6｝〈1A1H/IPS/144Hz〉",
+     "price": 2599,
+     "discount": 0
+    }
+   ],
+   "price_changed": [],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/29 19:45",
    "prev_quote_date": "2026/12/28 19:31",
    "fetched_at": "2026-12-29T19:58:44+08:00",
