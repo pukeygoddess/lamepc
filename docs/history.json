@@ -1,6 +1,678 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/31 19:21",
+   "prev_quote_date": "2026/12/31 17:39",
+   "fetched_at": "2026-12-31T19:57:14+08:00",
+   "total_items": 6450,
+   "prev_total_items": 6449,
+   "added": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC AGON AG327UXM｝〈2H1P/IPS/HDR1400/可升降旋轉〉 4K-160Hz/FHD-320Hz切換 客訂",
+     "price": 18800,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOPEN 27CL1 P6｝〈1A1H/IPS/144Hz〉",
+     "price": 2599,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA GM 1000W(MIT｝金牌/全模/ATX3.1(PCIe 5.1)/全日系/三防漆塗層/10年保",
+     "price": 6290,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA GM 1200W(MIT｝金牌/全模/ATX3.1(PCIe 5.1)/全日系/三防漆塗層/10年保",
+     "price": 7290,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA GM 850W(MIT｝金牌/全模/ATX3.1(PCIe 5.1)/全日系/三防漆塗層/10年保",
+     "price": 5290,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA TI 1350W(MIT｝鈦金/全模/ATX3.1(雙PCIe 5.1)/全日系/三防漆塗層/10年保",
+     "price": 17500,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA TI 1650W(MIT｝鈦金/全模/ATX3.1(雙PCIe 5.1)/全日系/三防漆塗層/10年保",
+     "price": 19500,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5060 8G VENTUS 2X OC｝2535MHz/20cm/雙風扇/註冊四年",
+     "price": 17590,
+     "discount": 190
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA GM 1000W(MIT)｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/全日系/防潮塗層/10年保",
+     "price": 6290,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA GM 1200W(MIT)｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/全日系/防潮塗層/10年保",
+     "price": 7290,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA GM 850W(MIT)｝雙8/金牌/全模/ATX3.1(PCIe 5.1)/全日系/防潮塗層/10年保",
+     "price": 5290,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA TI 1350W(MIT)｝雙8/鈦金/全模/ATX3.1(雙PCIe 5.1)/全日系/防潮塗層/10年保",
+     "price": 17500,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 MEGA TI 1650W(MIT)｝雙8/鈦金/全模/ATX3.1(雙PCIe 5.1)/全日系/防潮塗層/10年保",
+     "price": 19500,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ PD2732U｝〈1H1P1C/IPS/HDR10〉可升降旋轉.高度Mac相容色彩",
+     "old": 17888,
+     "new": 26888,
+     "diff": 9000,
+     "pct": 50.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Earbuds III｝ 黑 入耳式耳機/有線3.5mm/附4種耳塞尺寸/線控麥克風",
+     "old": 888,
+     "new": 1190,
+     "diff": 302,
+     "pct": 34.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Earbuds III｝ 紅 入耳式耳機/有線3.5mm/附4種耳塞尺寸/線控麥克風",
+     "old": 888,
+     "new": 1190,
+     "diff": 302,
+     "pct": 34.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Vanguard AIR99｝(先鋒者)三模鍵盤(黑)/有線/無線/藍牙/矮光軸/99%佈局/6組可編程SD鍵",
+     "old": 7990,
+     "new": 6490,
+     "diff": -1500,
+     "pct": -18.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Vanguard AIR99｝(先鋒者)三模鍵盤(白)/有線/無線/藍牙/矮光軸/99%佈局/6組可編程SD鍵",
+     "old": 7990,
+     "new": 6490,
+     "diff": -1500,
+     "pct": -18.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Elgato Embrace｝電競椅-人體工學/瀑布式座緣/4D/網布椅背/可調頭枕(不含組裝)",
+     "old": 17900,
+     "new": 14900,
+     "diff": -3000,
+     "pct": -16.76,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛海盜船 M55 Wireless｝雙模滑鼠/無線/藍牙/24000Dpi/六編輯按鈕/AA電池供電",
+     "old": 1111,
+     "new": 1290,
+     "diff": 179,
+     "pct": 16.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX SoloCast 2 USB｝麥克風(黑)/有線/心型指向/內建防震架與防噴濾網",
+     "old": 1290,
+     "new": 1490,
+     "diff": 200,
+     "pct": 15.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Earbuds II｝ 黑 入耳式耳機/有線3.5mm/14mm單體/附4種耳塞尺寸/內建麥克風",
+     "old": 790,
+     "new": 899,
+     "diff": 109,
+     "pct": 13.8,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Earbuds II｝ 紅 入耳式耳機/有線3.5mm/14mm單體/附4種耳塞尺寸/內建麥克風",
+     "old": 790,
+     "new": 899,
+     "diff": 109,
+     "pct": 13.8,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Stinger 3｝ 電競耳機(黑)/有線/50mm單體/金屬頭帶/人造皮革耳墊/記憶泡棉耳罩",
+     "old": 1311,
+     "new": 1490,
+     "diff": 179,
+     "pct": 13.65,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Stinger 3｝ 電競耳機(白)/有線/50mm單體/金屬頭帶/人造皮革耳墊/PS可用",
+     "old": 1311,
+     "new": 1490,
+     "diff": 179,
+     "pct": 13.65,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Stinger 3｝ 無線耳機(黑)/2.4g/藍牙/超長續航/50mm單體/降噪麥克風",
+     "old": 2199,
+     "new": 2499,
+     "diff": 300,
+     "pct": 13.64,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Stinger 3｝ 無線耳機(白)/2.4g/藍牙/超長續航/50mm單體/降噪麥克風/PS可用",
+     "old": 2199,
+     "new": 2499,
+     "diff": 300,
+     "pct": 13.64,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛海盜船 M55｝超輕量電競滑鼠/有線/16000Dpi/55g/對稱設計/六編輯按鈕",
+     "old": 711,
+     "new": 790,
+     "diff": 79,
+     "pct": 11.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ PD2725U｝〈2H1P1C/IPS/含喇叭/HDR400〉可升降旋轉.高度Mac相容色彩",
+     "old": 19888,
+     "new": 17888,
+     "diff": -2000,
+     "pct": -10.06,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛海盜船 Sabre V2 Pro Ultralight｝無線滑鼠(黑)/有線/2.4g/輕量36g/33000Dpi/8000Hz",
+     "old": 1990,
+     "new": 2190,
+     "diff": 200,
+     "pct": 10.05,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛海盜船 Sabre V2 Pro Ultralight｝無線滑鼠(白)/有線/2.4g/輕量36g/33000Dpi/8000Hz",
+     "old": 1990,
+     "new": 2190,
+     "diff": 200,
+     "pct": 10.05,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 電競耳麥(黑)/有線/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 1999,
+     "new": 2199,
+     "diff": 200,
+     "pct": 10.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 電競耳麥(黑紅)/有線/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 1999,
+     "new": 2199,
+     "diff": 200,
+     "pct": 10.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 電競耳麥(粉)/有線/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 1999,
+     "new": 2199,
+     "diff": 200,
+     "pct": 10.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 電競耳麥(白)/有線/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 1999,
+     "new": 2199,
+     "diff": 200,
+     "pct": 10.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 電競耳麥(黑紫)/有線/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 1999,
+     "new": 2199,
+     "diff": 200,
+     "pct": 10.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 電競耳麥(白藍)/有線/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 1999,
+     "new": 2199,
+     "diff": 200,
+     "pct": 10.01,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Galleon 100 SD｝機械式鍵盤/有線/紫軸/中文/插拔軸/Stream Deck 技術/5吋 LCD",
+     "old": 8211,
+     "new": 8990,
+     "diff": 779,
+     "pct": 9.49,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Vanguard 96｝(先鋒者)三模鍵盤(黑)/有線/無線/藍牙/96%/MLX線性紅軸/中文/8000Hz",
+     "old": 5490,
+     "new": 4990,
+     "diff": -500,
+     "pct": -9.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 TC80｝電競椅-辦公椅(黑)布皮款/100mm座椅高度可調/最大可後仰115°",
+     "old": 5990,
+     "new": 5490,
+     "diff": -500,
+     "pct": -8.35,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Vanguard 96｝(先鋒者)機械式鍵盤/有線/96%/MLX線性紅軸/中文/8000Hz/熱插拔/Rgb",
+     "old": 3990,
+     "new": 3690,
+     "diff": -300,
+     "pct": -7.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Vanguard 96｝(先鋒者)機械式鍵盤/有線/96%/MLX觸感黃軸/中文/8000Hz/熱插拔/Rgb",
+     "old": 3990,
+     "new": 3690,
+     "diff": -300,
+     "pct": -7.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III S｝ 無線耳麥(黑)/2.4g/藍芽/53mm單體/金屬框架/續航力長達120小時",
+     "old": 4299,
+     "new": 4590,
+     "diff": 291,
+     "pct": 6.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III S｝ 無線耳麥(黑紅)/2.4g/藍芽/53mm單體/金屬框架/續航力長達120小時",
+     "old": 4299,
+     "new": 4590,
+     "diff": 291,
+     "pct": 6.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III S｝ 無線耳麥(白)/2.4g/藍芽/53mm單體/金屬框架/續航力長達120小時",
+     "old": 4299,
+     "new": 4590,
+     "diff": 291,
+     "pct": 6.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III S｝ 無線耳麥(白紫)/2.4g/藍芽/53mm單體/金屬框架/續航力長達120小時",
+     "old": 4299,
+     "new": 4590,
+     "diff": 291,
+     "pct": 6.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛海盜船 Hs80 Max Wireless｝ 無線耳機(消光灰)無線-藍牙/全指向麥克風/杜比全景環繞音效/Rgb",
+     "old": 3111,
+     "new": 3290,
+     "diff": 179,
+     "pct": 5.75,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛海盜船 Hs80 Max Wireless｝ 無線耳機(雪貂白)無線-藍牙/全指向麥克風/杜比全景環繞音效/Rgb",
+     "old": 3111,
+     "new": 3290,
+     "diff": 179,
+     "pct": 5.75,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Vanguard Pro｝(先鋒者)機械式鍵盤/有線/96%/MGX磁軸/中文/8000Hz/熱插拔/Rgb",
+     "old": 5211,
+     "new": 5490,
+     "diff": 279,
+     "pct": 5.35,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛海盜船 Vanguard 96｝(先鋒者)機械式鍵盤(黑白)/有線/96%/段落紫軸/英文/8000Hz/熱插拔/Rgb",
+     "old": 4190,
+     "new": 3990,
+     "diff": -200,
+     "pct": -4.77,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Flight 2｝ 無線耳麥(黑)/2.4g/藍牙5.3/50mm單體/駐極體電容式麥克風/Rgb",
+     "old": 2911,
+     "new": 2799,
+     "diff": -112,
+     "pct": -3.85,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Flight 2｝ 無線耳麥(白)/2.4g/藍牙5.3/50mm單體/駐極體電容式麥克風/Rgb",
+     "old": 2911,
+     "new": 2799,
+     "diff": -112,
+     "pct": -3.85,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 無線耳麥(黑)/2.4g/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 2899,
+     "new": 2999,
+     "diff": 100,
+     "pct": 3.45,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud III｝ 無線耳麥(黑紅)/2.4g/DTS/53mm單體/降噪麥克風/全金屬結構",
+     "old": 2899,
+     "new": 2999,
+     "diff": 100,
+     "pct": 3.45,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX QuadCast 2｝ 電競麥克風(黑)/有線/USB供電/觸控式靜音控制/內建防震支架",
+     "old": 3499,
+     "new": 3599,
+     "diff": 100,
+     "pct": 2.86,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX QuadCast 2｝ 電競麥克風(白)/有線/USB供電/觸控式靜音控制/內建防震支架",
+     "old": 3499,
+     "new": 3599,
+     "diff": 100,
+     "pct": 2.86,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛HyperX Cloud Stinger 2 Core｝ 電競耳麥(黑)/有線/40mm/DTS/音量控制",
+     "old": 990,
+     "new": 999,
+     "diff": 9,
+     "pct": 0.91,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 CANNON PRO 2500W(MIT｝白金/ATX3.1(4組PCIe 5.1)/3年(限220V T型插座)【無快換】",
+     "old_name": "｛全漢 CANNON PRO 2500W(MIT)｝白金/ATX3.1(4組PCIe 5.1)/3年(限220V T型插座)【無快換】",
+     "price": 26900,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 DAGGER PM 1200W(MIT｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年【SFX-L】",
+     "old_name": "｛全漢 DAGGER PM 1200W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年【SFX-L】",
+     "price": 7990,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 VITA GD 850W(MIT｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/5年保",
+     "old_name": "｛全漢 VITA GD 850W(MIT)｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/5年保",
+     "price": 2690,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 VITA PM 1000W(MIT｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
+     "old_name": "｛全漢 VITA PM 1000W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
+     "price": 5290,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 VITA PM 750W(MIT｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
+     "old_name": "｛全漢 VITA PM 750W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
+     "price": 3890,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 VITA PM 850W(MIT｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
+     "old_name": "｛全漢 VITA PM 850W(MIT)｝雙8/白金/全模/ATX3.1(PCIe 5.1)/主日系/10年保",
+     "price": 4390,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 金鋼彈 650W｝雙8/金牌/全模/全日系/DC-DC/10年保【SFX規格】",
+     "old_name": "｛全漢 金鋼彈 650W｝雙8/金牌/全模/全日系/DC-DC/10年保固【SFX規格】",
+     "price": 3290,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 金鋼彈 750W ATX3.1(PCIe 5.1｝雙8/金牌/全模/主日系/10年保【SFX規格】",
+     "old_name": "｛全漢 金鋼彈 750W ATX3.1(PCIe 5.1)｝雙8/金牌/全模/主日系/10年保【SFX規格】",
+     "price": 3990,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛全漢 金鋼彈 850W ATX3.1(PCIe 5.1｝雙8/金牌/全模/主日系/10年保【SFX規格】",
+     "old_name": "｛全漢 金鋼彈 850W ATX3.1(PCIe 5.1)｝雙8/金牌/全模/主日系/10年保【SFX規格】",
+     "price": 4990,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/31 17:39",
    "prev_quote_date": "2026/12/31 16:51",
    "fetched_at": "2026-12-31T18:04:41+08:00",
@@ -10531,180 +11203,6 @@
      "new": 28900,
      "diff": -211,
      "pct": -0.72,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ],
-   "discount_changed": [],
-   "renamed": []
-  },
-  {
-   "quote_date": "2026/12/22 16:31",
-   "prev_quote_date": "2026/12/22 14:39",
-   "fetched_at": "2026-12-22T17:06:26+08:00",
-   "total_items": 6427,
-   "prev_total_items": 6426,
-   "added": [
-    {
-     "catId": 7,
-     "catName": "固態硬碟 M.2｜SSD",
-     "name": "MSI 微星｛M480PRO 2TB｝/Gen4/讀7400/寫7000/3D TLC顆粒/DRAM快取【五年保】",
-     "price": 10890,
-     "discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛Acer Nitro VG240Y P6｝〈1H1P/IPS/144Hz/含喇叭〉【優惠洽門市】",
-     "price": 2511,
-     "discount": 0
-    },
-    {
-     "catId": 30,
-     "catName": "福利品出清",
-     "name": "｛Acer Nitro VG270K L1｝〈2H1P/IPS/含喇叭〉4K-72Hz/FHD-144Hz切換【9成新 拆封品】",
-     "price": 4588,
-     "discount": 0
-    }
-   ],
-   "removed": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "｛MSI CUBI 5 1M 607TW｝Core 3 100U / 8G / 512G / WIN11",
-     "price": 19900,
-     "discount": 0
-    },
-    {
-     "catId": 7,
-     "catName": "固態硬碟 M.2｜SSD",
-     "name": "MSI 微星｛M480PRO 4TB｝/Gen4/讀7400/寫7000/3D TLC顆粒/DRAM快取【五年保】",
-     "price": 23690,
-     "discount": 0
-    }
-   ],
-   "price_changed": [
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛MSI MAG 271KPD7｝〈2H1P1C/IPS/HDR400/HDMI 2.1〉5K-75Hz/2K-300Hz切換",
-     "old": 15900,
-     "new": 11111,
-     "diff": -4789,
-     "pct": -30.12,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 8,
-     "catName": "2.5/3.5 傳統內接硬碟HDD",
-     "name": "WD 8TB【藍標】(256M/5640轉/3年保)｛WD80EAAZ｝【少量到貨】",
-     "old": 12890,
-     "new": 9891,
-     "diff": -2999,
-     "pct": -23.27,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
-     "old": 6600,
-     "new": 7288,
-     "diff": 688,
-     "pct": 10.42,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 8,
-     "catName": "2.5/3.5 傳統內接硬碟HDD",
-     "name": "WD 18TB【金標】512MB/7200轉/5年保｛WD181KRYZ｝",
-     "old": 39890,
-     "new": 35991,
-     "diff": -3899,
-     "pct": -9.77,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 8,
-     "catName": "2.5/3.5 傳統內接硬碟HDD",
-     "name": "WD 26TB【金標】512MB/7200轉/5年保｛WD261KRYZ｝【少量到貨】",
-     "old": 39888,
-     "new": 35991,
-     "diff": -3897,
-     "pct": -9.77,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛Acer EK220Q J0｝〈1A1H/VA/120Hz〉▼下殺到 1/10 23:59",
-     "old_name": "｛Acer EK220Q J0｝〈1A1H/VA/120Hz〉",
-     "old": 1899,
-     "new": 1777,
-     "diff": -122,
-     "pct": -6.42,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛Acer Predator X32 X2｝〈2H1P/OLED/240Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉▼下殺到 1/10 23:59",
-     "old_name": "｛Acer Predator X32 X2｝〈2H1P/OLED/240Hz/含喇叭/HDR400/HDMI 2.1/無亮點〉",
-     "old": 18888,
-     "new": 17688,
-     "diff": -1200,
-     "pct": -6.35,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
-     "old": 4070,
-     "new": 4288,
-     "diff": 218,
-     "pct": 5.36,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 30,
-     "catName": "福利品出清",
-     "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉【9成新 拆封品】",
-     "old": 2288,
-     "new": 2188,
-     "diff": -100,
-     "pct": -4.37,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛Acer KA242Y P6｝〈1A1H/IPS/144Hz/含喇叭〉",
-     "old": 2388,
-     "new": 2288,
-     "diff": -100,
-     "pct": -4.19,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛Acer EK220Q E3｝〈1A1H/IPS/100Hz〉▼下殺到 1/10 23:59",
-     "old_name": "｛Acer EK220Q E3｝〈1A1H/IPS/100Hz〉",
-     "old": 1811,
-     "new": 1799,
-     "diff": -12,
-     "pct": -0.66,
      "old_discount": 0,
      "new_discount": 0
     }
