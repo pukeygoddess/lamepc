@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/30 17:31",
- "fetched_at": "2026-12-30T19:56:28+08:00",
+ "quote_date": "2026/12/31 12:40",
+ "fetched_at": "2026-12-31T13:14:06+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -79,14 +79,6 @@
       {
        "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
        "price": 269000,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
-       "price": 294250,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -519,11 +511,15 @@
       },
       {
        "name": "｛ASUS NUC 14 Pro Plus RNUC14RVSU700009I｝U7 155H / 白(RAM.DISK.OS選購)",
-       "price": 20999,
-       "list_price": null,
+       "price": 19900,
+       "list_price": 20999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣",
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛ASUS NUC 15 Pro Plus RNUC15CRSU700009｝U7 255H / 白(RAM.DISK.OS選購)",
@@ -1439,15 +1435,12 @@
      "label": "華碩 ASUS AIO 主機",
      "items": [
       {
-       "name": "｛ASUS V440VAK-10UWPC001W｝23.8吋 / Core 3 100U / 16G / 512G / WIN11 / 白▼下殺到 12/30 20:00",
-       "price": 28990,
-       "list_price": 29990,
+       "name": "｛ASUS V440VAK-10UWPC001W｝23.8吋 / Core 3 100U / 16G / 512G / WIN11 / 白",
+       "price": 29990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛ASUS V440VAK-210HWPC002W｝23.8吋 / Core 5 210H / 16G / 1T / WIN11 / 白",
@@ -1508,15 +1501,12 @@
        "flags": []
       },
       {
-       "name": "｛ASUS VM670KA-350WPF002W｝27吋 / Ryzen AI 7 350 / 16G / 1T / WIN11 / 白▼下殺到 12/30 20:00",
-       "price": 41990,
-       "list_price": 45990,
+       "name": "｛ASUS VM670KA-350WPF002W｝27吋 / Ryzen AI 7 350 / 16G / 1T / WIN11 / 白",
+       "price": 45990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       }
      ]
     },
@@ -3881,17 +3871,6 @@
      "label": "14吋 戴爾 DELL Pro 系列",
      "items": [
       {
-       "name": "DELL Pro R5-PRO 230/8G/512G/14吋 灰｛PC14255-2308G512G｝",
-       "price": 29999,
-       "list_price": 34990,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
        "name": "DELL Pro Ultra 7-265U/16G/512G/14吋 銀｛PC14250-U7616G512G｝",
        "price": 47990,
        "list_price": null,
@@ -4265,6 +4244,26 @@
        ]
       },
       {
+       "name": "【1.5T特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
+       "price": 52999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "【32G+1.5T特仕版】技嘉 GAMING A16 i7-13620H/RTX5070/16G/512G/16吋 黑｛CWHI3TW893SH｝",
+       "price": 59999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
        "name": "技嘉 GAMING A16 Ryzen 7 260/RTX5060/16G/512G/16吋 黑｛3VHK3TW893SH｝",
        "price": 48900,
        "list_price": null,
@@ -4283,6 +4282,10 @@
        ]
       }
      ]
+    },
+    {
+     "label": "18吋 技嘉 GIGABYTE GAMING A18",
+     "items": []
     },
     {
      "label": "16 吋 技嘉 AORUS MASTER 16",
@@ -7087,6 +7090,14 @@
        ]
       },
       {
+       "name": "｛華碩 PRIME B760-PLUS D4-CSM｝/ATX/2.5G/註四年/8相",
+       "price": 3990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 25,
+       "flags": []
+      },
+      {
        "name": "｛華碩 TUF GAMING B760-PLUS WIFI D4｝/ATX/2.5G+無線/註五年/12+1相",
        "price": 5990,
        "list_price": null,
@@ -8045,14 +8056,6 @@
        "flags": []
       },
       {
-       "name": "[合購優惠] 技嘉 Z890M FORCE DUO X WIFI7+Ultra 5 250K Plus[18核]4.2G(↑5.3G) *優惠到12/26",
-       "price": 12990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 250,
-       "flags": []
-      },
-      {
        "name": "｛技嘉 Z890 EAGLE WIFI7 PLUS｝/ATX/2.5G+Wi-Fi7/註四年/14+1+2相*優惠至12/31",
        "price": 7290,
        "list_price": null,
@@ -8409,14 +8412,6 @@
        ]
       },
       {
-       "name": "｛華擎 A520M-ITX/ac｝Mini-ITX/1H1P/LAN 1G/ac+BT/註四年/HDMI+Display輸出/8相",
-       "price": 3390,
-       "list_price": null,
-       "discount": 0,
-       "watt": 50,
-       "flags": []
-      },
-      {
        "name": "｛華擎 A520M-HVS｝M-ATX/1A1H/Realtek LAN/註四年/D-SUB+HDMI輸出/6相",
        "price": 1790,
        "list_price": null,
@@ -8484,14 +8479,6 @@
        "flags": [
         "任搭折100"
        ]
-      },
-      {
-       "name": "[合購優惠] 技嘉 B550M H ARGB + AMD R5 5600X MPK【6核/12緒】12/26止",
-       "price": 6190,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
       },
       {
        "name": "｛技嘉 B550M K｝M-ATX/1H1P/LAN 1G/註四年/4DIMM/4+2相",
@@ -9066,14 +9053,6 @@
        "flags": []
       },
       {
-       "name": "[合購優惠] 技嘉 B850 AORUS ELITE-P ICE+AMD R7 7700 MPK[8核/16緒]*優惠至12/26",
-       "price": 14490,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛微星 MPG B850I EDGE TI WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相*任搭優惠12/27止",
        "price": 8590,
        "list_price": null,
@@ -9555,27 +9534,11 @@
        "flags": []
       },
       {
-       "name": "[合購優惠] 技嘉 X870E AERO X3D WOOD+AMD R7 9800X3D[8核/16緒]*優惠至12/26",
-       "price": 25990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛技嘉 X870E AERO X3D DARK WOOD｝木質/ATX/雙5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
        "price": 12990,
        "list_price": null,
        "discount": 0,
        "watt": 125,
-       "flags": []
-      },
-      {
-       "name": "[合購優惠] 技嘉 X870E AERO X3D DARK WOOD+AMD R7 9800X3D[8核/16緒]*優惠至12/26",
-       "price": 25990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
        "flags": []
       },
       {
@@ -10016,17 +9979,6 @@
        "flags": []
       },
       {
-       "name": "｛金士頓 單條16GB DDR5-5600｝/CL46",
-       "price": 9200,
-       "list_price": 8500,
-       "discount": 0,
-       "watt": 2,
-       "flags": [
-        "價格異動",
-        "漲價"
-       ]
-      },
-      {
        "name": "｛金士頓 單條32GB DDR5-5600｝/CL46",
        "price": 19500,
        "list_price": 17300,
@@ -10050,23 +10002,25 @@
       },
       {
        "name": "｛金士頓 單條16GB DDR5-5600｝(CL36) FURY Beast (獸獵者)",
-       "price": 8500,
-       "list_price": null,
+       "price": 8250,
+       "list_price": 8500,
        "discount": 0,
        "watt": 2,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
        "name": "｛金士頓 單條16GB DDR5-6000｝(CL30) FURY Beast Black (獸獵者)",
-       "price": 9500,
+       "price": 8488,
        "list_price": 8888,
        "discount": 0,
        "watt": 2,
        "flags": [
         "價格異動",
-        "漲價"
+        "下殺"
        ]
       },
       {
@@ -12654,7 +12608,7 @@
       },
       {
        "name": "美光 Micron Crucial｛P310 4TB｝/Gen4 PCIe 4.0/讀7100/寫6000/3D QLC【五年保】",
-       "price": 14900,
+       "price": 14500,
        "list_price": 15800,
        "discount": 0,
        "watt": 3,
@@ -17101,32 +17055,12 @@
        "flags": []
       },
       {
-       "name": "華碩 ROG RYUO IV 360 ARGB(黑) 龍王+華碩 ROG STRIX 1000W(黑) 白金(Equalizer)",
-       "price": 15990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 10,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "｛華碩 ROG RYUO IV 360 ARGB(白) 龍王四代｝6.67吋曲面(螢幕2年保)/6年【XZ】",
        "price": 12990,
        "list_price": null,
        "discount": 0,
        "watt": 10,
        "flags": []
-      },
-      {
-       "name": "華碩 ROG RYUO IV 360 ARGB(白) 龍王+華碩 ROG STRIX 1000W(白) 白金(Equalizer)",
-       "price": 15990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 10,
-       "flags": [
-        "熱賣"
-       ]
       },
       {
        "name": "｛華碩 ROG RYUO IV SLC 360 ARGB(黑) 龍王四代｝6.67吋曲面(螢幕2年保)/6年【XZ】",
@@ -17449,20 +17383,15 @@
        "flags": []
       },
       {
-       "name": "｛COUGAR Poseidon Vistek Pro ARGB 240(黑) 水冷｝3.95吋液晶/一體式風扇/5年【WXZ】",
-       "price": 3590,
-       "list_price": null,
-       "discount": 0,
-       "watt": 10,
-       "flags": []
-      },
-      {
        "name": "｛COUGAR Poseidon Vistek Pro ARGB 240(白) 水冷｝3.95吋液晶/一體式風扇/5年【WXZ】",
-       "price": 3690,
-       "list_price": null,
+       "price": 3190,
+       "list_price": 3690,
        "discount": 0,
        "watt": 10,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛COUGAR Poseidon Vistek Pro ARGB 360(黑) 水冷｝3.95吋液晶/一體式風扇/5年【WXZ】",
@@ -18179,6 +18108,14 @@
        "flags": []
       },
       {
+       "name": "｛Antec Ultra 360 ARGB 白 水冷｝多層次鏡面燈效冷頭/厚:5.2cm/3年【WXZ】",
+       "price": 1490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 10,
+       "flags": []
+      },
+      {
        "name": "｛Antec Luna 360 ARGB 水冷｝無限鏡可旋轉冷頭/厚:5.2cm/3年【WXZ】",
        "price": 1590,
        "list_price": null,
@@ -18227,6 +18164,30 @@
        "flags": []
       },
       {
+       "name": "｛Antec Phantom 360 ARGB 水冷｝2.8吋液晶/大面積純銅底座/3年【WXZ】",
+       "price": 2490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 10,
+       "flags": []
+      },
+      {
+       "name": "｛Antec Phantom S 360 ARGB 黑 水冷｝3.95吋液晶/大面積純銅底座/3年【WXZ】",
+       "price": 2690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 10,
+       "flags": []
+      },
+      {
+       "name": "｛Antec Phantom S 360 ARGB 白 水冷｝3.95吋液晶/大面積純銅底座/3年【WXZ】",
+       "price": 2690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 10,
+       "flags": []
+      },
+      {
        "name": "｛Antec Vortex View 360 水冷｝5.0吋 360度可旋轉液晶/Asetek 9th泵浦/6年【WXZ】",
        "price": 3990,
        "list_price": null,
@@ -18269,6 +18230,28 @@
      "label": "追風者 Phanteks",
      "items": [
       {
+       "name": "｛Phanteks Glacier One 360 D30 X2(黑) 水冷｝D-RGB 冷頭風扇/厚:5.7/5年【WXZ】",
+       "price": 3810,
+       "list_price": 4590,
+       "discount": 0,
+       "watt": 10,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Phanteks Glacier One 360 D30 X2(白) 水冷｝D-RGB 冷頭風扇/厚:5.7/5年【WXZ】",
+       "price": 4059,
+       "list_price": 4890,
+       "discount": 0,
+       "watt": 10,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
        "name": "｛Phanteks Glacier One 360M25 G2(黑) 水冷｝無限鏡風扇網蓋冷頭/厚:5.2/5年【WXZ】",
        "price": 3390,
        "list_price": null,
@@ -18299,28 +18282,6 @@
        "discount": 0,
        "watt": 10,
        "flags": []
-      },
-      {
-       "name": "｛Phanteks Glacier One 360 D30 X2(黑) 水冷｝D-RGB 冷頭風扇/厚:5.7/5年【WXZ】",
-       "price": 3810,
-       "list_price": 4590,
-       "discount": 0,
-       "watt": 10,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛Phanteks Glacier One 360 D30 X2(白) 水冷｝D-RGB 冷頭風扇/厚:5.7/5年【WXZ】",
-       "price": 4059,
-       "list_price": 4890,
-       "discount": 0,
-       "watt": 10,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
       }
      ]
     },
@@ -20454,17 +20415,6 @@
        ]
       },
       {
-       "name": "限搭機｛技嘉 AORUS RTX5080 INFINITY 16G｝2805MHz/33cm/渦流雙風扇/註五年",
-       "price": 67990,
-       "list_price": null,
-       "discount": 390,
-       "watt": 360,
-       "flags": [
-        "限搭機",
-        "任搭折390"
-       ]
-      },
-      {
        "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年*限購一張",
        "price": 61990,
        "list_price": null,
@@ -21690,7 +21640,7 @@
       },
       {
        "name": "｛BenQ GW2490C｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧2.0",
-       "price": 2788,
+       "price": 3188,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -23023,14 +22973,6 @@
        "flags": []
       },
       {
-       "name": "｛三星 S3 S27D300GAC｝〈1A1H/IPS/100Hz〉",
-       "price": 3290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛三星 S3 S27D362GAC｝〈1A1H/VA曲面/1800R/100Hz〉內洽驚喜價",
        "price": 3990,
        "list_price": null,
@@ -24039,6 +23981,14 @@
        "flags": []
       },
       {
+       "name": "任搭價｛三星 Odyssey G5 S27CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
+       "price": 4490,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛三星 Odyssey G5 S27FG532EC｝〈1H1P/IPS/200Hz/HDR10〉",
        "price": 4990,
        "list_price": null,
@@ -24079,16 +24029,6 @@
        "flags": [
         "價格異動",
         "下殺"
-       ]
-      },
-      {
-       "name": "｛技嘉 G27Q20T｝〈2H1P/IPS/210Hz/HDR10〉",
-       "price": 4290,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
        ]
       },
       {
@@ -24823,9 +24763,11 @@
        "name": "｛三星 ViewFinity S7 S27H704EAC｝〈1H1P/IPS/HDR10〉",
        "price": 7990,
        "list_price": null,
-       "discount": 0,
+       "discount": 500,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "酷幣500"
+       ]
       },
       {
        "name": "｛三星 ViewFinity S8 S27H802UAC｝〈1H1P1C/IPS/HDR10〉可升降旋轉",
@@ -25104,14 +25046,12 @@
        "flags": []
       },
       {
-       "name": "｛BenQ RD280UG｝〈1H1P1C/IPS/120Hz/含喇叭/HDR400/HDMI 2.1/可升降旋轉〉▼下殺到 12/30 23:59",
+       "name": "｛BenQ RD280UG｝〈1H1P1C/IPS/120Hz/含喇叭/HDR400/HDMI 2.1/可升降旋轉〉",
        "price": 19888,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "下殺"
-       ]
+       "flags": []
       }
      ]
     },
@@ -25216,11 +25156,14 @@
       },
       {
        "name": "｛ViewSonic VX3276-MHD-3｝〈1A1H1P/IPS/含喇叭/HDR10/無亮點〉金屬質感底座",
-       "price": 4490,
-       "list_price": null,
+       "price": 4388,
+       "list_price": 4490,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛ViewSonic VA3209-MH｝〈1A1H/IPS/含喇叭〉",
@@ -25415,6 +25358,14 @@
        "flags": []
       },
       {
+       "name": "任搭價｛三星 Odyssey G5 S32CG552EC｝〈1H1P/VA曲面/1000R/165Hz/HDR10〉",
+       "price": 6690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛三星 Odyssey G5 S32HG552EC｝〈1H1P/VA曲面/1000R/180Hz/HDR10〉 [內洽驚喜價]",
        "price": 6990,
        "list_price": null,
@@ -25534,14 +25485,6 @@
       {
        "name": "｛AOC U32V11N｝〈2H1P/VA/HDR10〉",
        "price": 6799,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛AOC AGON AG327UXM｝〈2H1P/IPS/HDR1400/可升降旋轉〉 4K-160Hz/FHD-320Hz切換 客訂",
-       "price": 19900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -25818,9 +25761,11 @@
        "name": "｛三星 ViewFinity S7 S32H704EAC｝〈1H1P/VA/HDR10〉",
        "price": 8990,
        "list_price": null,
-       "discount": 0,
+       "discount": 500,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "酷幣500"
+       ]
       },
       {
        "name": "｛三星 ViewFinity S8 S32H802UAC｝〈1H1P1C/VA/HDR10〉可升降旋轉",
@@ -26547,6 +26492,14 @@
        "flags": []
       },
       {
+       "name": "｛MSI PRO MP161E6T｝〈15.6吋/1H2C/IPS/含喇叭〉10點觸控",
+       "price": 3588,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛Acer PM131QT｝〈12.3吋/1H2C/IPS/含喇叭/HDR10〉可觸控",
        "price": 4299,
        "list_price": null,
@@ -26624,6 +26577,14 @@
         "價格異動",
         "下殺"
        ]
+      },
+      {
+       "name": "｛Acer PM191Q E｝〈16吋/1H2C/IPS/100Hz/含喇叭/HDR10〉",
+       "price": 3288,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
       },
       {
        "name": "｛Acer PD243Y E｝〈23.8吋/1H2C/IPS/100Hz/含喇叭〉可攜式雙螢幕 內洽驚喜價",
@@ -30221,7 +30182,7 @@
        ]
       },
       {
-       "name": "｛COUGAR Duoface RGB 黑｝ 卡33/U高19/雙面板/Logo燈效/玻璃透側/E-ATX 原價$2490！",
+       "name": "｛COUGAR Duoface RGB 黑｝卡33/U高19/雙面板/Logo燈效/玻璃透側/E-ATX 原價$2490！",
        "price": 1990,
        "list_price": null,
        "discount": 0,
@@ -30754,6 +30715,14 @@
        "flags": []
       },
       {
+       "name": "｛Antec FLUX PRO DIGITAL｝顯卡45.5/U高19/6.28吋LCD/胡桃木飾板/玻璃透側/E-ATX",
+       "price": 5990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛Antec Flux Pro Noctua Edition｝卡45.5/U高19/貓頭鷹風扇*6/溫度顯示/玻璃透側/E-ATX",
        "price": 12999,
        "list_price": null,
@@ -31065,12 +31034,27 @@
      "label": "追風者 Phanteks 機殼",
      "items": [
       {
-       "name": "｛Phanteks EX5 MAX｝卡35.8/U7.2/獨特分艙/含360(6吋LCD)水冷/ATX(EX526M_DBK01)",
-       "price": 7590,
-       "list_price": null,
+       "name": "｛Phanteks Eclipse G370A｝顯卡長40/CPU高17/玻璃透側/EEB(EC370A_DBK01)",
+       "price": 1294,
+       "list_price": 1990,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "熱賣",
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
+       "name": "｛Phanteks EX5 MAX｝顯卡長35.8/CPU高7.2/獨特分艙/含360(6吋LCD)水冷/ATX▼下殺到 1/8 20:00",
+       "price": 6849,
+       "list_price": 7590,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Phanteks XT Pro Ultra 黑｝卡41.5/U18.4/玻璃透側/背插(限ATX)(XT523P1_DBK01)",
@@ -31231,18 +31215,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "｛Phanteks Eclipse G370A｝顯卡長40/CPU高17/玻璃透側/EEB(EC370A_DBK01)",
-       "price": 1294,
-       "list_price": 1990,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
       },
       {
        "name": "｛Phanteks Eclipse G400A 黑｝卡41.5/U高18.4/玻璃透側/背插/E-ATX(EC400GA_DBK01)",
@@ -32903,6 +32875,14 @@
       {
        "name": "｛曜越 The Tower 300 泡泡粉｝顯卡長40/CPU高21/全景玻璃/八角柱造型/支援背插/M-ATX",
        "price": 4290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛曜越 The Tower 600 黑｝顯卡28(40)/CPU高21/全景直立式/三面玻璃/支援背插(限ATX)",
+       "price": 4890,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -40384,16 +40364,6 @@
        ]
       },
       {
-       "name": "｛Ducky Origin｝復古色 機械式鍵盤 有線/靜音紅軸/中文/Pbt/復古/灰蓋/Vintage",
-       "price": 1579,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      },
-      {
        "name": "｛Ducky Origin｝天際線 機械式鍵盤 有線/青軸/中文/Pbt/二色/灰蓋/Skyline",
        "price": 1479,
        "list_price": null,
@@ -41219,7 +41189,7 @@
       },
       {
        "name": "｛Cherry Xtrfy K37｝無線薄膜電競鍵盤(黑)/有線/2.4G/藍牙/薄膜中文/98鍵/防潑水/Rgb",
-       "price": 1090,
+       "price": 1390,
        "list_price": 1690,
        "discount": 0,
        "watt": 0,
@@ -41230,7 +41200,7 @@
       },
       {
        "name": "｛Cherry Xtrfy K37｝無線薄膜電競鍵盤(白)/有線/2.4G/藍牙/薄膜中文/98鍵/防潑水/Rgb",
-       "price": 1090,
+       "price": 1390,
        "list_price": 1690,
        "discount": 0,
        "watt": 0,
@@ -41241,53 +41211,50 @@
       },
       {
        "name": "｛Cherry Kc-200｝Mx2a 機械式鍵盤 /有線/灰橘/玉軸/中文/無光/懸浮/多媒體按鍵",
-       "price": 1890,
-       "list_price": 1990,
+       "price": 2090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Kc-200｝Mx2a 機械式鍵盤 /有線/粉色/玉軸/中文/無光/懸浮/多媒體按鍵",
-       "price": 1890,
-       "list_price": 1990,
+       "price": 2090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Kc-200｝Mx2a 機械式鍵盤 /有線/白青/靜音紅軸/中文/無光/懸浮/多媒體按鍵",
-       "price": 1890,
-       "list_price": 1990,
+       "price": 2090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
        "name": "｛Cherry Kc-200｝Mx2a 機械式鍵盤 /有線/黑/玉軸/中文/無光/懸浮/多媒體按鍵",
-       "price": 1890,
-       "list_price": 1990,
+       "price": 2090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Kc-200｝Mx2a 機械式鍵盤 /有線/白青/玉軸/中文/無光/懸浮/多媒體按鍵",
-       "price": 1890,
-       "list_price": 1990,
+       "price": 2090,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Cherry Mx 1.1 Tkl｝Rgb Mx2a 機械式鍵盤/有線/白色/紅軸/中文/懸浮式無鋼板",
+       "price": 1690,
+       "list_price": 1890,
        "discount": 0,
        "watt": 0,
        "flags": [
@@ -41296,23 +41263,18 @@
        ]
       },
       {
-       "name": "｛Cherry Mx 1.1 Tkl｝Rgb Mx2a 機械式鍵盤/有線/白色/紅軸/中文/懸浮式無鋼板",
-       "price": 1890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛Cherry Mx 1.1 Tkl｝Rgb Mx2a 機械式鍵盤/有線/黑色/茶軸/中文/懸浮式無鋼板",
-       "price": 1890,
-       "list_price": null,
+       "price": 1690,
+       "list_price": 1890,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
-       "name": "｛Cherry Mx Board 2.0S｝Mx2a 機械式鍵盤 黑色/青軸/中文",
+       "name": "｛Cherry Mx Board 2.0s｝Mx2a 機械式鍵盤 黑色/青軸/中文(限網單)",
        "price": 990,
        "list_price": null,
        "discount": 0,
@@ -41327,9 +41289,7 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 機械式鍵盤/有線/黑色/紅軸/中文/無鋼板",
@@ -41337,9 +41297,7 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 機械式鍵盤/有線/白色/靜音紅軸/中文/無鋼板",
@@ -41347,9 +41305,7 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 機械式鍵盤/有線/白色/茶軸/中文/無鋼板",
@@ -41357,140 +41313,107 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 三模機械式 夜鷹(黑)/有線/無線/藍牙/茶軸/中文",
-       "price": 2390,
-       "list_price": 2690,
+       "price": 2690,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 三模機械式 夜鷹(黑)/有線/無線/藍牙/花蜜軸(段落感)/中文",
-       "price": 2690,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 三模機械式 夜鷹(黑)/有線/無線/藍牙/靜音紅軸/中文",
-       "price": 2690,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 三模機械式 蒼穹(白)/有線/無線/藍牙/紅軸/中文",
-       "price": 2390,
-       "list_price": 2690,
+       "price": 2690,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 三模機械式 蒼穹(白)/有線/無線/藍牙/茶軸/中文",
-       "price": 2390,
-       "list_price": 2690,
+       "price": 2690,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 三模機械式 蒼穹(白)/有線/無線/藍牙/花蜜軸(段落感)/中文",
-       "price": 2690,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 2.0s｝Mx2a 三模機械式 蒼穹(白)/有線/無線/藍牙/靜音紅軸/中文",
-       "price": 2690,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Cherry Mx Board 2.0s｝Rgb Mx2a 機械式鍵盤/有線/白色/青軸/中文/無鋼板",
+       "name": "｛Cherry Mx Board 2.0s Rgb｝Mx2a 機械式鍵盤/有線/白色/青軸/中文/無鋼板",
        "price": 2490,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Cherry Mx Board 2.0s｝Rgb Mx2a 機械式鍵盤/有線/白色/茶軸/中文/無鋼板",
+       "name": "｛Cherry Mx Board 2.0s Rgb｝Mx2a 機械式鍵盤/有線/白色/茶軸/中文/無鋼板",
        "price": 2490,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Cherry Mx Board 2.0s｝Rgb Mx2a 機械式鍵盤/有線/白色/靜音紅軸/中文/無鋼板",
+       "name": "｛Cherry Mx Board 2.0s Rgb｝Mx2a 機械式鍵盤/有線/白色/靜音紅軸/中文/無鋼板",
        "price": 2490,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.0s｝Mx2a 機械式鍵盤/有線/白色/茶軸/中文/鋁底/無鋼板",
-       "price": 2490,
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.0s｝Mx2a 機械式鍵盤/有線/白色/靜音紅軸/中文/鋁底/無鋼板",
-       "price": 2490,
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.0s｝Mx2a 機械式鍵盤/有線/黑色/茶軸/中文/鋁底/無鋼板",
-       "price": 2490,
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -41498,7 +41421,7 @@
       },
       {
        "name": "｛Cherry Mx Board 3.0s｝Mx2a 機械式鍵盤/有線/黑色/靜音紅軸/中文/鋁底/無鋼板",
-       "price": 2490,
+       "price": 2290,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -41506,117 +41429,85 @@
       },
       {
        "name": "｛Cherry Mx Board 3.1s｝Rgb Mx2a 機械式鍵盤/黑色/茶軸/中文/鋁底",
-       "price": 2790,
-       "list_price": 3090,
+       "price": 3090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
        "name": "｛Cherry Mx Board 3.1s｝Rgb Mx2a 機械式鍵盤/黑色/花蜜軸/中文/鋁底",
-       "price": 3190,
-       "list_price": 3490,
+       "price": 3490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.1s｝Rgb Mx2a 機械式鍵盤/黑色/極光軸/中文/鋁底",
-       "price": 3190,
-       "list_price": 3490,
+       "price": 3490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.1s｝Rgb Mx2a 機械式鍵盤/白色/茶軸/中文/鋁製底殼",
-       "price": 2790,
-       "list_price": 3090,
+       "price": 3090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.1s｝Rgb Mx2a 機械式鍵盤/白色/花蜜軸/中文/鋁底",
-       "price": 3190,
-       "list_price": 3490,
+       "price": 3490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.1s｝Rgb Mx2a 機械式鍵盤/白色/極光軸/中文/鋁底",
-       "price": 3190,
-       "list_price": 3490,
+       "price": 3490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx Board 3.1s｝Rgb Mx2a 機械式鍵盤/粉色/茶軸/中文/鋁底",
-       "price": 2790,
-       "list_price": 3090,
+       "price": 3090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry XTRFY K5 PRO TMR Rgb V2｝磁軸鍵盤(黑)/有線/中文/65%/8000HZ/熱插拔",
-       "price": 3390,
-       "list_price": 3690,
+       "price": 3690,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry XTRFY K5 PRO TMR Rgb V2｝磁軸鍵盤(白)/有線/中文/65%/8000HZ/熱插拔",
-       "price": 3390,
-       "list_price": 3690,
+       "price": 3690,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry XTRFY K5 PRO TMR Rgb V2｝(折影)磁軸鍵盤(白)/有線/英文/側刻/65%/8000HZ/熱插拔",
-       "price": 3690,
-       "list_price": 3990,
+       "price": 3990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry XTRFY K5V2 Rgb Mx2a AMNIS｝洪流 機械式鍵盤/有線/紅軸/英文",
@@ -41636,14 +41527,11 @@
       },
       {
        "name": "｛Cherry XTRFY MX 10.1｝三模鍵盤(銀)/有線8k/無線4k/藍牙/中文/二代矮紅軸/Rgb",
-       "price": 6290,
-       "list_price": 6890,
+       "price": 6890,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Mx8.2 Pro TMR TKL｝三模鍵盤(黑)/有線/無線/藍牙/8kHZ/魔晶磁軸/熱插拔/Rgb",
@@ -41657,7 +41545,7 @@
       },
       {
        "name": "｛Cherry Mx8.2 Pro TMR TKL MKII｝三模鍵盤(黑)/有線/無線/藍牙/8kHZ/魔晶磁軸MKII/Rgb",
-       "price": 6290,
+       "price": 6590,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -41665,14 +41553,11 @@
       },
       {
        "name": "｛Cherry Mx8.3 TKL｝三模鍵盤(銀)/有線8k/無線4k/藍牙/極光軸/中文/95%鋁合金機身/熱插拔",
-       "price": 7990,
-       "list_price": 8990,
+       "price": 8990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu68｝65% 磁軸鍵盤(櫻粉黑鑽)(黑)/有線16k/凌雲磁軸/全鍵熱插拔",
@@ -41680,9 +41565,7 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu68｝65% 磁軸鍵盤(星藍銀鑽)(白)/有線16k/凌雲磁軸/全鍵熱插拔",
@@ -41690,113 +41573,79 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu75｝Mx2a 三模鍵盤(金箍棒)/有線/無線/藍牙/75%配置/紅軸/中文/熱插拔/Rgb",
-       "price": 2790,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu75｝Mx2a 三模鍵盤(金箍棒)/有線/無線/藍牙/75%配置/茶軸/中文/熱插拔/Rgb",
-       "price": 2790,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu75｝Mx2a 三模鍵盤(渾天綾)/有線/無線/藍牙/75%配置/紅軸/中文/熱插拔/Rgb",
-       "price": 2790,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu75｝Mx2a 三模鍵盤(渾天綾)/有線/無線/藍牙/75%配置/茶軸/中文/熱插拔/Rgb",
-       "price": 2790,
-       "list_price": 2990,
+       "price": 2990,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu98｝Rgb Mx2a 三模鍵盤(烈焰紅霧)/有線8k/無線4k/藍牙/茶軸/中文/熱插拔",
-       "price": 4690,
-       "list_price": 4990,
+       "price": 5090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu98｝Rgb Mx2a 三模鍵盤(烈焰紅霧)/有線8k/無線4k/藍牙/紅軸/中文/熱插拔",
-       "price": 4690,
-       "list_price": 4990,
+       "price": 5090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu98｝Rgb Mx2a 三模鍵盤(冰晶雪霧)/有線8k/無線4k/藍牙/茶軸/中文/熱插拔",
-       "price": 4690,
-       "list_price": 4990,
+       "price": 5090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu98｝Rgb Mx2a 三模鍵盤(冰晶雪霧)/有線8k/無線4k/藍牙/紅軸/中文/熱插拔",
-       "price": 4690,
-       "list_price": 4990,
+       "price": 5090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu98｝Rgb Mx2a 三模鍵盤(冰晶雪霧)/有線8k/無線4k/藍牙/靜音紅軸/中文/熱插拔",
-       "price": 4690,
-       "list_price": 4990,
+       "price": 5090,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry Pixiu99 Rgb｝三模鍵盤(銀)/有線/無線/藍牙/紅軸/鋁合金外殼/雙懸架開放式結構",
@@ -42558,7 +42407,7 @@
       },
       {
        "name": "｛Royal Kludge R75｝三模鍵盤/有線/無線/藍牙/PBT/雪皇軸/中文側刻/熱插拔/Rgb",
-       "price": 1880,
+       "price": 1990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -42592,7 +42441,7 @@
       },
       {
        "name": "｛Royal Kludge G98｝三模鍵盤/有線/無線/藍牙/黃軸/中文/熱插拔(限量贈煙雨軸 V2 軸罐)",
-       "price": 2180,
+       "price": 2190,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -45168,21 +45017,6 @@
      ]
     },
     {
-     "label": "亞碩(Power Master) 電競椅 外島 離島無配送 偏遠地區需額外收運費",
-     "items": [
-      {
-       "name": "｛亞碩 GM37｝標準版 電競椅-網椅/透氣網布/3D扶手/多功能底盤/PU靜音輪/黑(12月優惠)",
-       "price": 3990,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
-      }
-     ]
-    },
-    {
      "label": "Fractal Design 電競椅",
      "items": [
       {
@@ -45227,51 +45061,69 @@
       },
       {
        "name": "｛Fractal Design Refine 2｝電競椅-軟布(沉穩黑)/4D扶手/記憶頭枕/鋁製腳架",
-       "price": 21900,
-       "list_price": null,
+       "price": 20879,
+       "list_price": 21900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Fractal Design Refine 2｝電競椅-軟布(古典灰)/4D扶手/記憶頭枕/鋁製腳架",
-       "price": 21900,
-       "list_price": null,
+       "price": 20879,
+       "list_price": 21900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Fractal Design Refine 2｝電競椅-軟布+網布(沉穩黑)/4D扶手/記憶頭枕/鋁製腳架",
-       "price": 21900,
-       "list_price": null,
+       "price": 20879,
+       "list_price": 21900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Fractal Design Refine 2｝電競椅-軟布+網布(古典灰)/4D扶手/記憶頭枕/鋁製腳架",
-       "price": 21900,
-       "list_price": null,
+       "price": 20879,
+       "list_price": 21900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Fractal Design Refine 2｝電競椅-網布(沉穩黑)/4D扶手/記憶頭枕/鋁製腳架",
-       "price": 21900,
-       "list_price": null,
+       "price": 20879,
+       "list_price": 21900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Fractal Design Refine 2｝電競椅-網布(古典灰)/4D扶手/記憶頭枕/鋁製腳架",
-       "price": 21900,
-       "list_price": null,
+       "price": 20879,
+       "list_price": 21900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -45765,60 +45617,60 @@
        "name": "｛Razer Iskur V2 X NewGen｝電競椅(綠)/2D扶手/二代EPU皮革/內建腰部支撐(需自行組裝)",
        "price": 11990,
        "list_price": null,
-       "discount": 3000,
+       "discount": 3500,
        "watt": 0,
        "flags": [
-        "酷幣3000"
+        "酷幣3500"
        ]
       },
       {
        "name": "｛Razer Iskur V2 X NewGen｝電競椅(粉)/2D扶手/二代EPU皮革/內建腰部支撐(需自行組裝)",
        "price": 11990,
        "list_price": null,
-       "discount": 3000,
+       "discount": 3500,
        "watt": 0,
        "flags": [
-        "酷幣3000"
+        "酷幣3500"
        ]
       },
       {
        "name": "｛Razer Iskur V2 NewGen｝電競椅(黑)/4D扶手/二代EPU皮革/記憶頭枕/內置腰部支撐(需自行組裝)",
        "price": 20990,
        "list_price": null,
-       "discount": 4000,
+       "discount": 5000,
        "watt": 0,
        "flags": [
-        "酷幣4000"
+        "酷幣5000"
        ]
       },
       {
        "name": "｛Razer Iskur V2 NewGen｝電競椅(灰)/4D扶手/二代EPU皮革/記憶頭枕/內置腰部支撐(需自行組裝)",
        "price": 20990,
        "list_price": null,
-       "discount": 4000,
+       "discount": 5000,
        "watt": 0,
        "flags": [
-        "酷幣4000"
+        "酷幣5000"
        ]
       },
       {
        "name": "｛Razer Iskur V2 NewGen｝電競椅(粉)/4D扶手/二代EPU皮革/記憶頭枕/內置腰部支撐(需自行組裝)",
        "price": 20990,
        "list_price": null,
-       "discount": 4000,
+       "discount": 5000,
        "watt": 0,
        "flags": [
-        "酷幣4000"
+        "酷幣5000"
        ]
       },
       {
        "name": "｛Razer Iskur V2 NewGen｝電競椅(綠)/4D扶手/二代EPU皮革/記憶頭枕/內置腰部支撐(需自行組裝)",
        "price": 20990,
        "list_price": null,
-       "discount": 4000,
+       "discount": 5000,
        "watt": 0,
        "flags": [
-        "酷幣4000"
+        "酷幣5000"
        ]
       },
       {
@@ -45833,6 +45685,16 @@
       },
       {
        "name": "｛Razer Enki Black｝電競椅(黑)/高密度泡綿軟墊/4D扶手/EPU合成皮革(需自行組裝)",
+       "price": 14900,
+       "list_price": null,
+       "discount": 4300,
+       "watt": 0,
+       "flags": [
+        "酷幣4300"
+       ]
+      },
+      {
+       "name": "｛Razer Enki Quartz｝電競椅(粉)/高密度泡綿軟墊/4D扶手/EPU合成皮革(需自行組裝)",
        "price": 14900,
        "list_price": null,
        "discount": 4300,
@@ -46302,35 +46164,47 @@
       },
       {
        "name": "｛Turtle Beach Rematch Core｝有線搖桿 黑綠/專利音訊控制/人體工學/雙震動馬達",
-       "price": 749,
-       "list_price": null,
+       "price": 649,
+       "list_price": 749,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Turtle Beach Rematch Core｝有線搖桿 白綠/專利音訊控制/人體工學/雙震動馬達",
-       "price": 749,
-       "list_price": null,
+       "price": 649,
+       "list_price": 749,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Turtle Beach Rematch Core｝有線搖桿 迷彩黑綠/專利音訊控制/人體工學/雙震動馬達",
-       "price": 799,
-       "list_price": null,
+       "price": 699,
+       "list_price": 799,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Turtle Beach Rematch Core 有線搖桿 迷彩黑橘/專利音訊控制/人體工學/雙震動馬達",
-       "price": 799,
-       "list_price": null,
+       "price": 699,
+       "list_price": 799,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Turtle Beach Rematch Advanced｝有線搖桿 黑暗宇宙/專利音訊控制/可自訂遊戲操作",
@@ -46516,7 +46390,7 @@
       },
       {
        "name": "｛Thrustmaster T98-P-FERRARI 296GTB｝法拉利聯名方向盤組/7:10 比例復刻版(廠商指送)",
-       "price": 2712,
+       "price": 2790,
        "list_price": 2980,
        "discount": 0,
        "watt": 0,
@@ -46528,19 +46402,17 @@
       },
       {
        "name": "｛Thrustmaster T248R｝賽車套裝(方向盤+基座+雙踏板)/3.1Nm扭力(廠商指送)",
-       "price": 8611,
-       "list_price": 9490,
+       "price": 9490,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
        "name": "｛Thrustmaster T598｝賽車套裝(方向盤+基座+雙踏板)/5Nm扭力(廠商指送)",
-       "price": 14112,
+       "price": 13990,
        "list_price": 15990,
        "discount": 0,
        "watt": 0,
@@ -48124,19 +47996,17 @@
      "items": [
       {
        "name": "櫻桃｛Cherry Mw5500｝三模滑鼠(黑)/有線/無線8k/藍牙/30000Dpi/62g/3950感應",
-       "price": 1890,
-       "list_price": 2190,
+       "price": 2190,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
        "name": "櫻桃｛Cherry Mw5500｝三模滑鼠(紅)/有線/無線8k/藍牙/30000Dpi/62g/3950感應",
-       "price": 1890,
+       "price": 2190,
        "list_price": 2490,
        "discount": 0,
        "watt": 0,
@@ -48204,13 +48074,19 @@
        "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣"
-       ]
+       "flags": []
       },
       {
        "name": "｛Turtle Beach PURE SEL｝(白)電競滑鼠/有線/PAW3318/8000Dpi/49克/Rgb",
        "price": 590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Turtle Beach PURE SEL｝兩隻入手價!!!",
+       "price": 885,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -48220,50 +48096,54 @@
       },
       {
        "name": "｛Turtle Beach PURE AIR｝(黑)無線滑鼠/2.4g/藍牙/26000Dpi/TITAN光學開關/Rgb",
-       "price": 1290,
-       "list_price": 1390,
+       "price": 1390,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Turtle Beach PURE AIR｝(白)無線滑鼠/2.4g/藍牙/26000Dpi/TITAN光學開關/Rgb",
-       "price": 1290,
-       "list_price": 1390,
+       "price": 1390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Turtle Beach PURE AIR｝兩隻入手價!!!",
+       "price": 2085,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
-       "name": "｛Turtle Beach Burst II Air｝ 輕量化三模滑鼠(黑)/有線/無線/藍牙/26000Dpi/47g/TITAN光學軸",
-       "price": 1490,
-       "list_price": 1590,
+       "name": "｛Turtle Beach Burst II Air｝輕量化三模滑鼠(黑)/有線/無線/藍牙/26000Dpi/47g/TITAN光學軸",
+       "price": 1590,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛Turtle Beach Burst II Air｝ 輕量化三模滑鼠(白)/有線/無線/藍牙/26000Dpi/47g/TITAN光學軸",
-       "price": 1490,
-       "list_price": 1590,
+       "name": "｛Turtle Beach Burst II Air｝輕量化三模滑鼠(白)/有線/無線/藍牙/26000Dpi/47g/TITAN光學軸",
+       "price": 1590,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛Turtle Beach Burst II Air｝兩隻入手價!!!",
+       "price": 2385,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       }
      ]
@@ -48528,6 +48408,30 @@
       {
        "name": "｛HyperX Pulsefire Saga Pro 4K｝ 無線滑鼠(黑)/無線/藍牙/26000Dpi/4000Hz/72g/Rgb",
        "price": 2990,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛HyperX Pulsefire Haste 3 Wired｝電競滑鼠/有線/44g/16000Dpi/HyperX 光學開關",
+       "price": 1690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛HyperX Pulsefire Haste 3｝三模滑鼠/有線/無線8k/藍牙/51g/42000Dpi",
+       "price": 3290,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛HyperX Pulsefire Haste 3 Pro｝三模滑鼠/有線/無線8k/藍牙/47g/42000Dpi/碳纖維外殼",
+       "price": 4590,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -53929,6 +53833,18 @@
        ]
       },
       {
+       "name": "｛圓剛 GC553G2 黑｝Live Gamer Ultra 2.1 擷取盒 / 4K144 / VRR / HDMI2.1 / 3.5mm",
+       "price": 7490,
+       "list_price": 7990,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣",
+        "價格異動",
+        "下殺"
+       ]
+      },
+      {
        "name": "｛圓剛 GC553Pro 黑｝Live Gamer Ultra S 擷取盒 / 4K60 / VRR / HDMI2.0",
        "price": 4590,
        "list_price": null,
@@ -55360,6 +55276,14 @@
        ]
       },
       {
+       "name": "｛HyperX Cloud III｝ 電競耳麥(白藍)/有線/DTS/53mm單體/降噪麥克風/全金屬結構",
+       "price": 1999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛HyperX Cloud III｝ 無線耳麥(黑)/2.4g/DTS/53mm單體/降噪麥克風/全金屬結構",
        "price": 2899,
        "list_price": null,
@@ -55683,18 +55607,15 @@
      "items": [
       {
        "name": "｛Cherry HW2.2｝ 三模耳機(春沙白)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
-       "list_price": 1690,
+       "price": 1690,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry HW2.2｝ 三模耳機(夏花粉)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
+       "price": 1690,
        "list_price": 1890,
        "discount": 0,
        "watt": 0,
@@ -55705,18 +55626,15 @@
       },
       {
        "name": "｛Cherry HW2.2｝ 三模耳機(秋夜黑)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
-       "list_price": 1690,
+       "price": 1690,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "｛Cherry HW2.2｝ 三模耳機(東晴藍)/有線/無線/藍牙/虛擬7.1/50MM單體/ENC智能環境降噪",
-       "price": 1590,
+       "price": 1690,
        "list_price": 1890,
        "discount": 0,
        "watt": 0,
@@ -55727,7 +55645,7 @@
       },
       {
        "name": "｛Cherry XTRFY H3W｝ 無線耳機(黑)/2.4g/藍牙/53MM單體/全指向麥克風/降噪",
-       "price": 2890,
+       "price": 2990,
        "list_price": 3590,
        "discount": 0,
        "watt": 0,
@@ -55837,19 +55755,25 @@
      "items": [
       {
        "name": "｛Fractal Design Scape Dark｝雙模耳機(黑)/無線/藍芽5.3/磁吸式感應充電座/降噪",
-       "price": 5399,
-       "list_price": null,
+       "price": 4999,
+       "list_price": 5399,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛Fractal Design Scape Light｝雙模耳機(灰)/無線/藍芽5.3/磁吸式感應充電座/降噪",
-       "price": 5399,
-       "list_price": null,
+       "price": 4999,
+       "list_price": 5399,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -60169,14 +60093,6 @@
      "label": "KVM SWITCH 切換器",
      "items": [
       {
-       "name": "｛伽利略 HKVM2S｝【2埠-USB】HDMI*2 二進一出(2K/4K@30Hz)/內附USB電腦連接線*2",
-       "price": 880,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛伽利略 HKVM4S｝【4埠-USB】HDMI*4 四進一出(2K/4K@30Hz)/內附USB電腦連接線*4",
        "price": 1225,
        "list_price": null,
@@ -60595,6 +60511,30 @@
        "flags": []
       },
       {
+       "name": "｛華碩 RT-AC52｝AC750/雙頻/四天線/4*100M/支援MOD/三年換新 【未拆封 外盒受潮】",
+       "price": 950,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛華碩 ROG Rapture GT-BE19000AI｝Wi-Fi 7/三頻/8*天線/4*2.5Gb/雙10Gb【未拆封 外盒受潮】",
+       "price": 25900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛華碩 ROG Rapture GT-BE25000｝Wi-Fi 7/四頻/8*天線/4*2.5Gb/雙10Gb 【未拆封 外盒受潮】",
+       "price": 19999,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛華碩 ROG Rapture GT-BE25000 Edition 20｝Wi-Fi 7/四頻/8*天線/4*2.5Gb/雙10Gb【全新 外箱擠壓】",
        "price": 25300,
        "list_price": null,
@@ -60605,14 +60545,6 @@
       {
        "name": "｛華碩 VP227HF｝〈1A1H/VA/100Hz〉【9成新 拆封品】",
        "price": 1690,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
-       "name": "｛華碩 VA249QG｝〈1A1H1P/IPS/120Hz/含喇叭〉【9成新 拆封品】",
-       "price": 2390,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60817,6 +60749,14 @@
        ]
       },
       {
+       "name": "｛BenQ MA270U｝〈2H1C/IPS/含喇叭/HDR400〉可升降旋轉.【9成新 螢幕下方邊框有小傷】",
+       "price": 12300,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
        "name": "｛LG 29U511A-B｝〈1H1P/IPS/100Hz/HDR10〉【9成新 拆封品】",
        "price": 3990,
        "list_price": null,
@@ -60887,14 +60827,6 @@
        ]
       },
       {
-       "name": "｛Acer Nitro VG270K L1｝〈2H1P/IPS/含喇叭〉4K-72Hz/FHD-144Hz切換【9成新 拆封品】",
-       "price": 4388,
-       "list_price": null,
-       "discount": 0,
-       "watt": 0,
-       "flags": []
-      },
-      {
        "name": "｛ASUS ZenBeam Latte L2｝可攜式LED投影機*附Android TV BOX【9成新 原廠整新品】",
        "price": 7888,
        "list_price": null,
@@ -60909,7 +60841,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6560,
+  "item_count": 6565,
   "skipped_le1_total": 16,
   "arrays_found": {
    "c": [
@@ -61045,26 +60977,26 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798623106,
+  "ftime": 1798692041,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
-    "declared": 174,
+    "declared": 173,
     "skipped_le1": 0,
     "disabled": 75,
-    "parsed": 174,
-    "expected": 174,
+    "parsed": 173,
+    "expected": 173,
     "count_match": true
    },
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 347,
+    "declared": 348,
     "skipped_le1": 6,
     "disabled": 84,
-    "parsed": 341,
-    "expected": 341,
+    "parsed": 342,
+    "expected": 342,
     "count_match": true
    },
    {
@@ -61090,21 +61022,21 @@
    {
     "id": 5,
     "name": "主機板 MB",
-    "declared": 332,
+    "declared": 327,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 332,
-    "expected": 332,
+    "parsed": 327,
+    "expected": 327,
     "count_match": true
    },
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 174,
+    "declared": 173,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 174,
-    "expected": 174,
+    "parsed": 173,
+    "expected": 173,
     "count_match": true
    },
    {
@@ -61150,41 +61082,41 @@
    {
     "id": 11,
     "name": "封閉式｜開放式水冷",
-    "declared": 236,
+    "declared": 237,
     "skipped_le1": 0,
     "disabled": 37,
-    "parsed": 236,
-    "expected": 236,
+    "parsed": 237,
+    "expected": 237,
     "count_match": true
    },
    {
     "id": 12,
     "name": "顯示卡VGA",
-    "declared": 197,
+    "declared": 196,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 197,
-    "expected": 197,
+    "parsed": 196,
+    "expected": 196,
     "count_match": true
    },
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 751,
+    "declared": 752,
     "skipped_le1": 0,
     "disabled": 140,
-    "parsed": 751,
-    "expected": 751,
+    "parsed": 752,
+    "expected": 752,
     "count_match": true
    },
    {
     "id": 14,
     "name": "CASE 機殼(+電源)",
-    "declared": 727,
+    "declared": 729,
     "skipped_le1": 0,
     "disabled": 16,
-    "parsed": 727,
-    "expected": 727,
+    "parsed": 729,
+    "expected": 729,
     "count_match": true
    },
    {
@@ -61210,21 +61142,21 @@
    {
     "id": 17,
     "name": "鍵盤+鼠｜搖桿｜桌+椅",
-    "declared": 717,
+    "declared": 716,
     "skipped_le1": 5,
-    "disabled": 131,
-    "parsed": 712,
-    "expected": 712,
+    "disabled": 129,
+    "parsed": 711,
+    "expected": 711,
     "count_match": true
    },
    {
     "id": 18,
     "name": "滑鼠｜鼠墊｜數位板",
-    "declared": 373,
+    "declared": 379,
     "skipped_le1": 1,
     "disabled": 74,
-    "parsed": 371,
-    "expected": 372,
+    "parsed": 377,
+    "expected": 378,
     "count_match": false
    },
    {
@@ -61250,21 +61182,21 @@
    {
     "id": 21,
     "name": "音效卡｜電視卡(盒)｜影音",
-    "declared": 16,
+    "declared": 17,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 16,
-    "expected": 16,
+    "parsed": 17,
+    "expected": 17,
     "count_match": true
    },
    {
     "id": 22,
     "name": "喇叭｜耳機｜麥克風",
-    "declared": 228,
+    "declared": 229,
     "skipped_le1": 2,
     "disabled": 24,
-    "parsed": 226,
-    "expected": 226,
+    "parsed": 227,
+    "expected": 227,
     "count_match": true
    },
    {
@@ -61320,11 +61252,11 @@
    {
     "id": 28,
     "name": "網路、傳輸線、轉頭｜KVM",
-    "declared": 267,
+    "declared": 266,
     "skipped_le1": 0,
     "disabled": 10,
-    "parsed": 267,
-    "expected": 267,
+    "parsed": 266,
+    "expected": 266,
     "count_match": true
    },
    {
@@ -61340,11 +61272,11 @@
    {
     "id": 30,
     "name": "福利品出清",
-    "declared": 40,
+    "declared": 42,
     "skipped_le1": 0,
     "disabled": 5,
-    "parsed": 40,
-    "expected": 40,
+    "parsed": 42,
+    "expected": 42,
     "count_match": true
    }
   ],
