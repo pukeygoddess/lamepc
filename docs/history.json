@@ -1,6 +1,1610 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/31 16:51",
+   "prev_quote_date": "2026/12/31 12:40",
+   "fetched_at": "2026-12-31T17:05:01+08:00",
+   "total_items": 6450,
+   "prev_total_items": 6450,
+   "added": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "技嘉 GAMING A18 Ryzen 7 260/RTX5060/16G/1T/18吋 黑｛3VHK3TWC94SH｝",
+     "price": 49999,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850 EDGE TI WIFI｝/ATX/5G+Wi-Fi7/雪白版/14+2+1相",
+     "price": 8690,
+     "discount": 100
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850I EDGE TI WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相",
+     "price": 8990,
+     "discount": 100
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850M EDGE TI MAX WIFI｝M-ATX/5G+Wi-Fi7/註五年/14+2+1相",
+     "price": 8690,
+     "discount": 100
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870E CARBON WIFI｝/ATX/5G+2.5G+Wi-Fi7/18+2+1相",
+     "price": 15490,
+     "discount": 500
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870E EDGE TI WIFI｝/ATX/5G+Wi-Fi7/註五年/14+2+1相/銀白",
+     "price": 12490,
+     "discount": 190
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870I EDGE TI EVO WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相",
+     "price": 12990,
+     "discount": 100
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-Star 140｝電競桌-電動升降/2組高度記憶/仿碳纖維桌面/承載60公斤",
+     "price": 13990,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Fidom｝電競椅-沙發/可旋轉式搖椅(黑橘)/仿亞麻布材質/椅背傾斜調整按鍵",
+     "price": 10990,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger One｝電競椅-沙發+｛Cougar Ranger One Mini｝組合優惠",
+     "price": 14980,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Stryder｝電競椅-人體工學椅(白色)/仿亞麻布料/可上掀扶手/加寬可調式頭枕",
+     "price": 4990,
+     "discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Ultimus PRO｝三模無線鍵盤(黑)+｛Cougar Revenger Pro 4K｝滑鼠(黑) 組合優惠 現省800",
+     "price": 3180,
+     "discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Ultimus PRO｝三模無線鍵盤(黑)+｛Cougar Revenger Pro 4K｝滑鼠(黑) 組合優惠 現省800",
+     "price": 3180,
+     "discount": 0
+    },
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛Gigastone CC-7800B｝Type-C to C USB10G / 100W充電傳輸線 / 黑 / 1.5M",
+     "price": 299,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI N ADL 265BTW｝Intel N100 準系統 (RAM.DISK.OS選購) / 黑色",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850 EDGE TI WIFI｝/ATX/5G+Wi-Fi7/雪白版/14+2+1相*任搭優惠12/27止",
+     "price": 8350,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850I EDGE TI WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相*任搭優惠12/27止",
+     "price": 8590,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG B850M EDGE TI MAX WIFI｝M-ATX/5G+Wi-Fi7/註五年/14+2+1相*任搭優惠12/27止",
+     "price": 8350,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870E CARBON WIFI｝/ATX/5G+2.5G+Wi-Fi7/18+2+1相*任搭到12/27止",
+     "price": 14350,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870E EDGE TI WIFI｝/ATX/5G+Wi-Fi7/註五年/14+2+1相/銀白*任搭到12/27止",
+     "price": 12150,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛微星 MPG X870I EDGE TI EVO WIFI｝Mini-ITX/5G+Wi-Fi7/註五年/8+2+1相*任搭到12/27止",
+     "price": 12600,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "WD Blue｛SA510 500GB｝(藍標)/2.5吋/讀560/寫530/3D TLC顆粒【五年保】",
+     "price": 3050,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ S65-960 65型 + 固定式壁掛支架 含安裝",
+     "price": 47200,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ S65-960 65型 + 延伸式壁掛支架 含安裝",
+     "price": 48800,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ S85-960 85型 + 固定式壁掛支架 含安裝",
+     "price": 79700,
+     "discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "BenQ S85-960 85型 + 延伸式壁掛支架 含安裝",
+     "price": 82000,
+     "discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛MERCUSYS水星 MR80X｝AX3000/Wi-Fi 6/4*天線/3*1Gb/中文APP",
+     "price": 1299,
+     "discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛AOC 22B15H2｝〈1A1H/IPS/120Hz〉【外箱破損】",
+     "price": 1390,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Speeder One｝電競椅(黑色)/透氣網布/2D可調扶手 頭枕/調整腰部支撐與座椅深度",
+     "old": 7990,
+     "new": 10990,
+     "diff": 3000,
+     "pct": 37.55,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Speeder One｝電競椅(白色)/透氣網布/2D可調扶手 頭枕/調整腰部支撐與座椅深度",
+     "old": 7990,
+     "new": 10990,
+     "diff": 3000,
+     "pct": 37.55,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-Star 120｝電競桌-電動升降(黑色)/2組高度記憶/仿碳纖維桌面/承載60公斤",
+     "old": 8990,
+     "new": 11990,
+     "diff": 3000,
+     "pct": 33.37,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-Star 120｝電競桌-電動升降(白色)/2組高度記憶/仿碳纖維桌面/承載60公斤",
+     "old": 8990,
+     "new": 11990,
+     "diff": 3000,
+     "pct": 33.37,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ PD2732U｝〈1H1P1C/IPS/HDR10〉可升降旋轉.高度Mac相容色彩",
+     "old": 25888,
+     "new": 17888,
+     "diff": -8000,
+     "pct": -30.9,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Fusion Ex｝電競椅(黑)/類麂皮布料/動態連動扶手/腰靠內建於椅背/5cm靜音滾輪",
+     "old": 7990,
+     "new": 5990,
+     "diff": -2000,
+     "pct": -25.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Fusion Ex｝電競椅(白)/類麂皮布料/動態連動扶手/腰靠內建於椅背/5cm靜音滾輪",
+     "old": 7990,
+     "new": 5990,
+     "diff": -2000,
+     "pct": -25.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Magus Gray｝電競椅-電動沙發(灰)/透氣仿亞麻布料/270° 自由旋轉底座/大尺寸",
+     "old": 16990,
+     "new": 20990,
+     "diff": 4000,
+     "pct": 23.54,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Terminator Air｝電競椅/X型機械龍骨/全透氣網布/3D PushBack雙軸頭枕/3D旋轉扶手",
+     "old": 13990,
+     "new": 16990,
+     "diff": 3000,
+     "pct": 21.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Explore Neo Royal F｝電競椅/仿亞麻布椅面/可收納腳托/3D扶手/弧形座椅設計",
+     "old": 9990,
+     "new": 11990,
+     "diff": 2000,
+     "pct": 20.02,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Cougar Revenger Pro 4K｝ 無線滑鼠(黑)/26000Dpi/55g/4000Hz/隨附Pulsar 4K 無線接收器",
+     "old": 1690,
+     "new": 1990,
+     "diff": 300,
+     "pct": 17.75,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Cougar Revenger Pro 4K｝ 無線滑鼠(白)/26000Dpi/55g/4000Hz/隨附Pulsar 4K 無線接收器",
+     "old": 1690,
+     "new": 1990,
+     "diff": 300,
+     "pct": 17.75,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro TKL 8K｝機械式鍵盤/有線/二代光軸/磁吸手托/英文/8000HZ",
+     "old": 7190,
+     "new": 5990,
+     "diff": -1200,
+     "pct": -16.69,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro TKL 8K｝機械式鍵盤(白)/有線/二代光軸/磁吸手托/英文/8000HZ",
+     "old": 6990,
+     "new": 5990,
+     "diff": -1000,
+     "pct": -14.31,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger Elite Gold｝電競椅-沙發/天鵝絨布料/側邊收納袋/三段式可調整傾斜角度",
+     "old": 6990,
+     "new": 7990,
+     "diff": 1000,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger Elite｝電競椅-沙發(橘)/PVC皮革/側邊收納袋/三段式可調整傾斜角度",
+     "old": 6990,
+     "new": 7990,
+     "diff": 1000,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger Elite Army Green｝電競椅-沙發(綠)/類皮紋科技布/側邊收納袋",
+     "old": 6990,
+     "new": 7990,
+     "diff": 1000,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger Elite Navy Blue｝電競椅-沙發(藍)/類皮紋科技布/側邊收納袋",
+     "old": 6990,
+     "new": 7990,
+     "diff": 1000,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger Elite Jet Gray ｝電競椅-沙發(灰)/類皮紋科技布/側邊收納袋",
+     "old": 6990,
+     "new": 7990,
+     "diff": 1000,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Speeder Elite｝電競椅-人體工學椅/透氣網布/3D扶手/瀑布式坐墊設計",
+     "old": 6990,
+     "new": 7990,
+     "diff": 1000,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Barracuda V2 Pro｝無線耳機/2.4G/藍牙/3D音訊定位/混合式主動抗噪",
+     "old": 6990,
+     "new": 5990,
+     "diff": -1000,
+     "pct": -14.31,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Speeder｝電競椅/雪尼爾紗線網布(頭枕-坐墊-椅背)/3D扶手/附可伸縮腳踏板",
+     "old": 13990,
+     "new": 11990,
+     "diff": -2000,
+     "pct": -14.3,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Speeder NEO｝電競椅-人體工學椅/雪尼爾紗線網布(椅背)/3D扶手/隱藏式伸縮腳托",
+     "old": 13990,
+     "new": 11990,
+     "diff": -2000,
+     "pct": -14.3,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Titan Pro V2｝電競椅(黑)/4D/LiftBack進階腰靠系統/柔軟絨布/皮革飾邊/大型尺寸",
+     "old": 13990,
+     "new": 15990,
+     "diff": 2000,
+     "pct": 14.3,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 HE TKL 8K｝磁軸鍵盤/有線/英文/磁軸/8000HZ/Rgb",
+     "old": 4990,
+     "new": 4290,
+     "diff": -700,
+     "pct": -14.03,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 HE TKL 8K｝磁軸鍵盤/有線/中文/磁軸/8000HZ/Rgb",
+     "old": 4990,
+     "new": 4290,
+     "diff": -700,
+     "pct": -14.03,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Basilisk V3｝電競滑鼠/有線/26000Dpi/Rgb/二代按鍵軸/五個記憶設定檔",
+     "old": 1312,
+     "new": 1488,
+     "diff": 176,
+     "pct": 13.41,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Kraken V3X｝電競耳麥/有線-Usb/40mm/虛擬7.1/心形麥克風/黑色/Rgb",
+     "old": 1312,
+     "new": 1488,
+     "diff": 176,
+     "pct": 13.41,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro 8K｝機械式鍵盤/有線/二代光軸/磁吸手托/英文/8000HZ",
+     "old": 7490,
+     "new": 6490,
+     "diff": -1000,
+     "pct": -13.35,
+     "old_discount": 300,
+     "new_discount": 600
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-GRAV 160｝電競桌-電動升降 (黑色)/雙馬達/碳纖維紋理桌面/承載120公斤/160x75",
+     "old": 14990,
+     "new": 12990,
+     "diff": -2000,
+     "pct": -13.34,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ GW2490C｝〈1H1P1C/IPS/144Hz/含喇叭〉光智慧2.0",
+     "old": 3188,
+     "new": 2788,
+     "diff": -400,
+     "pct": -12.55,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "｛Gigastone PD-7650W｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC3.0 (白)",
+     "old": 799,
+     "new": 899,
+     "diff": 100,
+     "pct": 12.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Ranger One Mini｝電競椅-沙發/側邊收納袋/承重60kg/兒童專屬尺寸/亞麻布/灰橘色",
+     "old": 7990,
+     "new": 6990,
+     "diff": -1000,
+     "pct": -12.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /帶內顯",
+     "old_name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /帶內顯~任搭價~",
+     "old": 7250,
+     "new": 8150,
+     "diff": 900,
+     "pct": 12.41,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Kraken V4 X Sensa HD｝電競耳麥/有線/HD觸覺回饋/記憶泡棉耳罩/Rgb",
+     "old": 3390,
+     "new": 2990,
+     "diff": -400,
+     "pct": -11.8,
+     "old_discount": 300,
+     "new_discount": 200
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Basilisk V3 X HyperSpeed｝無線滑鼠/2.4G+藍牙/18000Dpi/9顆可編程控制鍵/Rgb",
+     "old": 1512,
+     "new": 1688,
+     "diff": 176,
+     "pct": 11.64,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /帶內顯",
+     "old_name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /帶內顯~任搭價~",
+     "old": 10350,
+     "new": 11550,
+     "diff": 1200,
+     "pct": 11.59,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Armor Elite V2 F｝電競椅(麂皮質感面料)(黑橘)/4D扶手/靜音椅輪/附頭枕與腰枕",
+     "old": 8990,
+     "new": 9990,
+     "diff": 1000,
+     "pct": 11.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Armor Elite V2 Gold F｝電競椅(麂皮質感面料)(黑金)/4D扶手/靜音椅輪/附頭枕與腰枕",
+     "old": 8990,
+     "new": 9990,
+     "diff": 1000,
+     "pct": 11.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Armor Elite V2 Ash F｝電競椅(麂皮質感面料)(白)/4D扶手/靜音椅輪/附頭枕與腰枕",
+     "old": 8990,
+     "new": 9990,
+     "diff": 1000,
+     "pct": 11.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V3｝機械式鍵盤/有線/綠軸/中文/手托/鋁製結構/Rgb",
+     "old": 1988,
+     "new": 2188,
+     "diff": 200,
+     "pct": 10.06,
+     "old_discount": 100,
+     "new_discount": 200
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V3 HyperSpeed｝無線電競滑鼠/30000Dpi/82克/二代按鍵軸",
+     "old": 1812,
+     "new": 1990,
+     "diff": 178,
+     "pct": 9.82,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-Star 140｝電競桌-電動升降(黑色)/2組高度記憶/仿碳纖維桌面/承載60公斤",
+     "old": 10990,
+     "new": 11990,
+     "diff": 1000,
+     "pct": 9.1,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar E-Star 140｝電競桌-電動升降(白色)/2組高度記憶/仿碳纖維桌面/承載60公斤",
+     "old": 10990,
+     "new": 11990,
+     "diff": 1000,
+     "pct": 9.1,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Cobra｝眼鏡蛇 電競滑鼠/有線/8500Dpi/輕量化58g/SpeedFlex 纜線/Rgb",
+     "old_name": "｛Razer Cobra｝ 眼鏡蛇 電競滑鼠/有線/8500Dpi/輕量化58g/SpeedFlex 纜線/Rgb",
+     "old": 1088,
+     "new": 999,
+     "diff": -89,
+     "pct": -8.18,
+     "old_discount": 100,
+     "new_discount": 0
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /帶內顯",
+     "old_name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /帶內顯~任搭價~",
+     "old": 14950,
+     "new": 16150,
+     "diff": 1200,
+     "pct": 8.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Barracuda X 2022｝ 梭魚 無線耳機/虛擬7.1/Flowknit 記憶泡綿耳墊/心型指向麥克風",
+     "old": 2121,
+     "new": 2288,
+     "diff": 167,
+     "pct": 7.87,
+     "old_discount": 200,
+     "new_discount": 200
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 HE｝65% 8K 磁軸鍵盤/有線/英文/磁軸/8000HZ/Rgb",
+     "old": 4090,
+     "new": 3790,
+     "diff": -300,
+     "pct": -7.33,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ MOBIUZ EX271QP｝〈2H1P/260Hz/光智慧/含喇叭/HDR10〉",
+     "old": 6980,
+     "new": 7488,
+     "diff": 508,
+     "pct": 7.28,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC U27B35｝〈2H1P/IPS/HDR10〉",
+     "old": 5390,
+     "new": 4999,
+     "diff": -391,
+     "pct": -7.25,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ EW270Q｝〈1H1P1C/IPS/200Hz/含喇叭/HDR10/白色〉",
+     "old": 5688,
+     "new": 5288,
+     "diff": -400,
+     "pct": -7.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro｝機械式鍵盤/有線/光軸/手托/中文/多功能數位旋鈕與專用控制鍵/Rgb",
+     "old": 5690,
+     "new": 5290,
+     "diff": -400,
+     "pct": -7.03,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R7 7700 MPK｝代理散裝含風扇【8核/16緒】3.8G(↑5.3G)65W/帶內顯",
+     "old_name": "｛AMD R7 7700 MPK｝代理散裝含風扇【8核/16緒】3.8G(↑5.3G)65W/帶內顯~任搭價~",
+     "old": 6840,
+     "new": 7290,
+     "diff": 450,
+     "pct": 6.58,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R5 7500F MPK｝代理散裝含風扇【6核/12緒】3.7G(↑5.0G)/無內顯",
+     "old_name": "｛AMD R5 7500F MPK｝代理散裝含風扇【6核/12緒】3.7G(↑5.0G)/無內顯~任搭價~",
+     "old": 4590,
+     "new": 4890,
+     "diff": 300,
+     "pct": 6.54,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ GW2790QP｝〈2H1P/IPS/144Hz/含喇叭〉光智慧 護眼提醒",
+     "old": 4688,
+     "new": 4988,
+     "diff": 300,
+     "pct": 6.4,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(黑)/電容式/超心型指向收音模式/內建防震器",
+     "old": 1212,
+     "new": 1288,
+     "diff": 76,
+     "pct": 6.27,
+     "old_discount": 0,
+     "new_discount": 100
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(粉)/電容式/超心型指向收音模式/內建防震器",
+     "old": 1212,
+     "new": 1288,
+     "diff": 76,
+     "pct": 6.27,
+     "old_discount": 0,
+     "new_discount": 100
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Seiren V3 Mini｝ 魔音海妖 麥克風(白)/電容式/超心型指向收音模式/內建防震器",
+     "old": 1212,
+     "new": 1288,
+     "diff": 76,
+     "pct": 6.27,
+     "old_discount": 0,
+     "new_discount": 100
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC U27B3CF｝〈1H1C/IPS/HDR10/含喇叭〉可升降支架",
+     "old": 6399,
+     "new": 5999,
+     "diff": -400,
+     "pct": -6.25,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Barracuda X Chroma｝ 梭魚 無線耳機(黑)/虛擬7.1/285g/心型指向麥克風/6區耳罩Rgb",
+     "old": 3288,
+     "new": 3488,
+     "diff": 200,
+     "pct": 6.08,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Barracuda X Chroma｝ 梭魚 無線耳機(水銀白)/虛擬7.1/285g/心型指向麥克風/6區耳罩Rgb",
+     "old": 3288,
+     "new": 3488,
+     "diff": 200,
+     "pct": 6.08,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Defensor S Army green F｝電競椅(軍綠)(類皮紋)/高級腰部支撐系統/4D扶手",
+     "old": 14890,
+     "new": 13990,
+     "diff": -900,
+     "pct": -6.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Defensor S Navy blue F｝電競椅(海軍藍)(類皮紋)/高級腰部支撐系統/4D扶手",
+     "old": 14890,
+     "new": 13990,
+     "diff": -900,
+     "pct": -6.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Cougar Defensor S Jet gray F｝ 電競椅(鐵灰)(類皮紋)/高級腰部支撐系統/4D扶手",
+     "old": 14890,
+     "new": 13990,
+     "diff": -900,
+     "pct": -6.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Kraken V4｝ 三模耳麥/有線/無線/藍牙/TriForce 鈦金屬40mm驅動單體/Rgb",
+     "old": 4712,
+     "new": 4990,
+     "diff": 278,
+     "pct": 5.9,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro mini｝機械式鍵盤/有線/光軸/磁吸式手托/60%外型/中文/Rgb",
+     "old": 3490,
+     "new": 3290,
+     "diff": -200,
+     "pct": -5.73,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Pro Type Ultra｝三模機械式鍵盤(白色)/有線/無線/藍芽/黃軸/中文/附護腕墊",
+     "old": 3112,
+     "new": 3290,
+     "diff": 178,
+     "pct": 5.72,
+     "old_discount": 300,
+     "new_discount": 300
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V2 X｝ 電競耳機(黑色)/有線/3.5mm/虛擬7.1/50mm單體",
+     "old": 1212,
+     "new": 1280,
+     "diff": 68,
+     "pct": 5.61,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V2 X｝ 電競耳機(白色)/有線/3.5mm/虛擬7.1/50mm單體",
+     "old": 1212,
+     "new": 1280,
+     "diff": 68,
+     "pct": 5.61,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V2 X｝ 電競耳機(粉色)/有線/3.5mm/虛擬7.1/50mm單體",
+     "old": 1212,
+     "new": 1280,
+     "diff": 68,
+     "pct": 5.61,
+     "old_discount": 100,
+     "new_discount": 100
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ MOBIUZ EX271QM｝〈2H1P/320Hz/光智慧/含喇叭/HDR10〉可升降",
+     "old": 8988,
+     "new": 8488,
+     "diff": -500,
+     "pct": -5.56,
+     "old_discount": 1000,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS NUC 14 Pro Plus RNUC14RVSU700009I｝U7 155H / 白(RAM.DISK.OS選購)",
+     "old": 19900,
+     "new": 20900,
+     "diff": 1000,
+     "pct": 5.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Cougar Revenger Pro 8K｝ 無線滑鼠(鐵灰)/有線8k/無線8k/藍牙6.0/PixArt 3950/30000Dpi",
+     "old": 1990,
+     "new": 2090,
+     "diff": 100,
+     "pct": 5.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Cougar Revenger Pro 8K｝ 無線滑鼠(白)/有線8k/無線8k/藍牙6.0/PixArt 3950/30000Dpi",
+     "old": 1990,
+     "new": 2090,
+     "diff": 100,
+     "pct": 5.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Cougar Revenger Pro 8K｝ 無線滑鼠(粉)/有線8k/無線8k/藍牙6.0/PixArt 3950/30000Dpi",
+     "old": 1990,
+     "new": 2090,
+     "diff": 100,
+     "pct": 5.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Nommo V2｝ 天狼星 喇叭/有線-藍牙5.3/2個3吋全音域驅動單體/1個5.5吋重低音/Rgb",
+     "old": 6712,
+     "new": 6990,
+     "diff": 278,
+     "pct": 4.14,
+     "old_discount": 300,
+     "new_discount": 600
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/護眼圓偏光/白色〉",
+     "old": 7288,
+     "new": 6988,
+     "diff": -300,
+     "pct": -4.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ MA270UP｝〈2H1C/IPS/含喇叭/HDR400/鏡面面板〉可升降旋轉.即插即準的Mac顯色",
+     "old": 14798,
+     "new": 15388,
+     "diff": 590,
+     "pct": 3.99,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro TKL｝機械式鍵盤/有線/光軸/磁吸式手托/中文/無數字區/Rgb",
+     "old": 5190,
+     "new": 4990,
+     "diff": -200,
+     "pct": -3.85,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛BenQ GW2490P｝〈1H1P/IPS/120Hz/含喇叭〉",
+     "old": 2788,
+     "new": 2688,
+     "diff": -100,
+     "pct": -3.59,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Leviathan V2｝ 利維坦巨獸喇叭/藍牙5.2/THX Spatial Audio/7.1聲道/Rgb",
+     "old": 5512,
+     "new": 5690,
+     "diff": 178,
+     "pct": 3.23,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC 24G50Z｝〈1H1P/IPS/260Hz〉",
+     "old": 3288,
+     "new": 3188,
+     "diff": -100,
+     "pct": -3.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC 27G50Z｝〈1H1P/IPS/260Hz〉",
+     "old": 3688,
+     "new": 3588,
+     "diff": -100,
+     "pct": -2.71,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛DELL P2725QE｝〈1H1P1C/IPS/100Hz/無亮點/四年保〉RJ-45介面.可升降旋轉",
+     "old": 14111,
+     "new": 13888,
+     "diff": -223,
+     "pct": -1.58,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
+     "old": 3999,
+     "new": 3988,
+     "diff": -11,
+     "pct": -0.28,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC C27G4Z｝〈1H1P/VA曲面/1500R/280Hz/HDR10〉",
+     "old": 4799,
+     "new": 4788,
+     "diff": -11,
+     "pct": -0.23,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "ASUS NUC 14 Essential【RNUC14MNK1500009】N150 (DISK.RAM.OS選購)",
+     "price": 7199,
+     "old_discount": 800,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS NUC 15 Pro Plus RNUC15CRSU700009｝U7 255H / 白(RAM.DISK.OS選購)",
+     "price": 23799,
+     "old_discount": 2399,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS NUC 15 Pro RNUC15CRHU500009｝U5 225H / 黑 (DISK.RAM.OS選購)",
+     "price": 16299,
+     "old_discount": 799,
+     "new_discount": 0
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 Pro｝機械式鍵盤/有線/綠軸/中文/控制轉盤/手托/鋁合金結構/Rgb",
+     "price": 4990,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 Pro｝機械式鍵盤/有線/黃軸/中文/控制轉盤/手托/鋁合金結構/Rgb",
+     "price": 4990,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 Tkl EVA-01｝新世紀福音戰士聯名款鍵盤",
+     "price": 7290,
+     "old_discount": 300,
+     "new_discount": 700
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 Tkl EVA-01｝新世紀福音戰士聯名款鍵盤/有線/無線/藍牙/橘軸",
+     "price": 7290,
+     "old_discount": 0,
+     "new_discount": 700
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 Tkl｝星穹鐵道版鍵盤/無線/藍牙/熱插拔/橘軸/英文/Rgb",
+     "price": 6990,
+     "old_discount": 0,
+     "new_discount": 600
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 Tkl｝鳴潮限定版鍵盤/無線/藍牙/熱插拔/多功能滾輪/超長續航力",
+     "price": 6990,
+     "old_discount": 0,
+     "new_discount": 600
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer BlackWidow V4 X Minecraft｝限定版鍵盤/有線/綠軸/中文/六個巨集鍵/多功能滾輪/Rgb",
+     "price": 3990,
+     "old_discount": 0,
+     "new_discount": 300
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro Low TKL 8K｝機械式鍵盤/有線/類比式光學矮軸/英文",
+     "price": 8290,
+     "old_discount": 300,
+     "new_discount": 800
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro Tkl CS2｝絕對武力2聯名鍵盤/有線/二代光軸/磁吸手托/英文",
+     "price": 5290,
+     "old_discount": 0,
+     "new_discount": 500
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Pro mini 8K｝機械式鍵盤/有線/光軸/磁吸式手托/60%外型/英文/Rgb",
+     "price": 6290,
+     "old_discount": 300,
+     "new_discount": 600
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Huntsman V3 Tkl 8K｝機械式鍵盤/有線/二代光軸/8000HZ/英文",
+     "price": 4990,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Pro Type Ergo｝分離式鍵盤/有線/無線/藍牙/英文/鍵帽採用球面凹陷設計/5顆巨集鍵",
+     "price": 5490,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Reclusa Mini｝65% 無線磁軸鍵盤/有線/2.4g/藍芽/熱插拔/南向LED單鍵背光設計",
+     "price": 4590,
+     "old_discount": 0,
+     "new_discount": 400
+    },
+    {
+     "catId": 17,
+     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
+     "name": "｛Razer Reclusa X Mini｝65% 機械式鍵盤/有線/橘軸/熱插拔/單鍵背光設計",
+     "price": 1890,
+     "old_discount": 0,
+     "new_discount": 100
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Basilisk V4 Pro｝無線滑鼠(白)/有線/無線/藍牙/50kDpi/14顆自訂按鍵/Rgb",
+     "price": 5980,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Basilisk V4 Pro｝無線滑鼠(黑)/有線/無線/藍牙/50kDpi/14顆自訂按鍵/Rgb",
+     "price": 5980,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer DeathAdder V4 Pro｝ 煉獄奎蛇雙模滑鼠(白)/有線-無線/45000Dpi/8KHz/第四代按鍵軸",
+     "price": 4490,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer DeathAdder V4 Pro｝ 煉獄奎蛇雙模滑鼠(黑)/有線-無線/45000Dpi/8KHz/第四代按鍵軸",
+     "price": 4490,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Naga V2 Pro｝ 三模滑鼠/有線/無線/藍牙/附3種可更換側板/22顆可編程鍵/Rgb",
+     "price": 5899,
+     "old_discount": 300,
+     "new_discount": 500
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Naga V3 Pro｝ 三模滑鼠/有線/無線/藍牙/第三代感測器/第四代按鍵軸/23顆可編程鍵",
+     "price": 6490,
+     "old_discount": 300,
+     "new_discount": 600
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V4 Pro｝ 無線滑鼠(白)/有線/無線/54g/50000Dpi/180小時的電池續航力",
+     "price": 4690,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V4 Pro｝ 無線滑鼠(黑)/有線/無線/49g/50000Dpi/180小時的電池續航力",
+     "price": 4690,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V4 Pro｝無線滑鼠(白)/有線/無線/54g/50000Dpi/180小時的電池續航力",
+     "price": 4690,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 18,
+     "catName": "滑鼠｜鼠墊｜數位板",
+     "name": "｛Razer Viper V4 Pro｝無線滑鼠(黑)/有線/無線/49g/50000Dpi/180小時的電池續航力",
+     "price": 4690,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V3 Pro｝ 無線耳機(白)/有線(Usb-3.5mm)/2.4g/藍牙/混合式主動抗噪",
+     "price": 6990,
+     "old_discount": 300,
+     "new_discount": 600
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V3 Pro｝ 無線耳機(黑)/有線(Usb-3.5mm)/2.4g/藍牙/混合式主動抗噪",
+     "price": 6990,
+     "old_discount": 300,
+     "new_discount": 600
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V3｝ 三模耳機(白)/有線/無線/藍牙/鈦金屬驅動單體/超寬頻麥克風",
+     "price": 4690,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer BlackShark V3｝ 三模耳機(黑)/有線/無線/藍牙/鈦金屬驅動單體/超寬頻麥克風",
+     "price": 4690,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Hammerhead V3 HyperSpeed｝真無線耳機/藍牙6.0/主動抗噪/續航40hr/Ipx4防水/THX",
+     "price": 4490,
+     "old_discount": 300,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Kraken Kitty V3 PRO｝ 三模耳機(黑)/有線/無線/藍牙/貓咪耳朵設計/伸縮式麥克風/Rgb",
+     "price": 6490,
+     "old_discount": 300,
+     "new_discount": 600
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Kraken V4 Pro｝ 無線耳機/有線(Usb/3.5mm)/無線/藍牙/生物纖維驅動單體",
+     "price": 9990,
+     "old_discount": 300,
+     "new_discount": 900
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Leviathan V2 X SoundBar EVA-01｝利維坦巨獸喇叭/Type C供電/藍牙5.0/Rgb",
+     "price": 4990,
+     "old_discount": 0,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Mako X｝喇叭/有線(type-c/3.5mm)藍牙5.3/7.1環繞音效/2.75吋全音域驅動單體",
+     "price": 4490,
+     "old_discount": 0,
+     "new_discount": 400
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Mako ｝喇叭/有線(type-c/3.5mm)藍牙5.3/7.1環繞音效/後照式Rgb",
+     "price": 6490,
+     "old_discount": 0,
+     "new_discount": 600
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(白)/有線/超心型指向電容式/AI智慧音訊處理",
+     "price": 2990,
+     "old_discount": 0,
+     "new_discount": 200
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(粉)/有線/超心型指向電容式/AI智慧音訊處理",
+     "price": 2990,
+     "old_discount": 0,
+     "new_discount": 200
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Seiren V3 Chroma｝ 魔音海妖 麥克風(黑)/有線/超心型指向電容式/AI智慧音訊處理",
+     "price": 2990,
+     "old_discount": 0,
+     "new_discount": 200
+    },
+    {
+     "catId": 22,
+     "catName": "喇叭｜耳機｜麥克風",
+     "name": "｛Razer Seiren V3 PRO｝ 魔音海妖 麥克風/雙TypeC&XLR連接/30mm動態收音頭/內建防震器",
+     "price": 8390,
+     "old_discount": 0,
+     "new_discount": 800
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛Razer Kiyo V2 4K｝ 清姬 直播網路攝影機(白)/4K 30FPS/AI自動取景/一鍵影像強化/HDR",
+     "price": 4490,
+     "old_discount": 500,
+     "new_discount": 400
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛Razer Kiyo V2 4K｝ 清姬 直播網路攝影機(粉)/4K 30FPS/AI自動取景/一鍵影像強化/HDR",
+     "price": 4490,
+     "old_discount": 500,
+     "new_discount": 400
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛Razer Kiyo V2 4K｝ 清姬 直播網路攝影機(黑)/4K 30FPS/AI自動取景/一鍵影像強化/HDR",
+     "price": 4490,
+     "old_discount": 500,
+     "new_discount": 400
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛Razer Kiyo V2 X｝ 清姬 直播網路攝影機(白)/1440P 60FPS/自動對焦/廣角鏡頭/內建麥克風",
+     "price": 2990,
+     "old_discount": 300,
+     "new_discount": 200
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛Razer Kiyo V2 X｝ 清姬 直播網路攝影機(粉)/1440P 60FPS/自動對焦/廣角鏡頭/內建麥克風",
+     "price": 2990,
+     "old_discount": 300,
+     "new_discount": 200
+    },
+    {
+     "catId": 25,
+     "catName": "行車紀錄器｜USB視訊鏡頭",
+     "name": "｛Razer Kiyo V2 X｝ 清姬 直播網路攝影機(黑)/1440P 60FPS/自動對焦/廣角鏡頭/內建麥克風",
+     "price": 2990,
+     "old_discount": 300,
+     "new_discount": 200
+    }
+   ],
+   "renamed": [
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛威剛 SC735 SSD碟 1TB｝黑灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15",
+     "old_name": "｛威剛 SC735 SSD碟 1TB｝黑灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15~加送32G隨身碟",
+     "price": 4850,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛威剛 SC735 SSD碟 1TB｝黑藍/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15",
+     "old_name": "｛威剛 SC735 SSD碟 1TB｝黑藍/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15~加送32G隨身碟",
+     "price": 4850,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛威剛 SC750 SSD碟 1TB｝灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15",
+     "old_name": "｛威剛 SC750 SSD碟 1TB｝灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15~加送32G隨身碟",
+     "price": 4800,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛威剛 SC750 SSD碟 2TB｝灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15",
+     "old_name": "｛威剛 SC750 SSD碟 2TB｝灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15~加送32G隨身碟",
+     "price": 9200,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛威剛 SC750 SSD碟 500G｝灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15",
+     "old_name": "｛威剛 SC750 SSD碟 500G｝灰/讀取1050MB/s/Type-C接頭隨插即用/支援iPhone15~加送32G隨身碟",
+     "price": 2690,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛威剛 SD820 SSD碟 1TB｝藍/讀取2000MB/s/輕巧/防水/防塵/防摔/支援iPhone15",
+     "old_name": "｛威剛 SD820 SSD碟 1TB｝藍/讀取2000MB/s/輕巧/防水/防塵/防摔/支援iPhone15~加送32G隨身碟",
+     "price": 5199,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛威剛 SD820 SSD碟 1TB｝銀/讀取2000MB/s/輕巧/防水/防塵/防摔/支援iPhone15",
+     "old_name": "｛威剛 SD820 SSD碟 1TB｝銀/讀取2000MB/s/輕巧/防水/防塵/防摔/支援iPhone15~加送32G隨身碟",
+     "price": 5199,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/31 12:40",
    "prev_quote_date": "2026/12/30 17:31",
    "fetched_at": "2026-12-31T13:14:06+08:00",
@@ -9058,225 +10662,6 @@
      "price": 61990,
      "old_discount": 0,
      "new_discount": 0
-    }
-   ]
-  },
-  {
-   "quote_date": "2026/12/22 12:04",
-   "prev_quote_date": "2026/12/22 10:45",
-   "fetched_at": "2026-12-22T12:06:55+08:00",
-   "total_items": 6426,
-   "prev_total_items": 6425,
-   "added": [
-    {
-     "catId": 10,
-     "catName": "散熱器｜散熱墊｜散熱膏",
-     "name": "｛振華 ST4 ARGB 黑 散熱器｝4導管/高15.3cm/黑化版/鋁製上蓋【WXZ】",
-     "price": 590,
-     "discount": 0
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛藍寶石 AI PRO R9700 32GB｝2920MHz/27cm/鼓風扇/註五年/專為AI應用打造",
-     "price": 71990,
-     "discount": 490
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛海韻 CORE GX-650 ATX3(650W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
-     "price": 3090,
-     "discount": 0
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛海韻 CORE GX-750 ATX3(750W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
-     "price": 3390,
-     "discount": 0
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛海韻 CORE GX-850 ATX3(850W) 白色版｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年",
-     "price": 3890,
-     "discount": 0
-    }
-   ],
-   "removed": [
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5060 WINDFORCE OC 8G｝2512MHz/20cm/雙風扇/註冊四年",
-     "price": 16690,
-     "discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "【主機搭購】｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
-     "price": 2388,
-     "discount": 0
-    },
-    {
-     "catId": 14,
-     "catName": "CASE 機殼(+電源)",
-     "name": "XPG VALOR MESH NANO 白/M-ATX+XPG REACTOR II VE 750W金牌/全模 現省$400",
-     "price": 4290,
-     "discount": 0
-    },
-    {
-     "catId": 14,
-     "catName": "CASE 機殼(+電源)",
-     "name": "XPG VALOR MESH NANO 黑/M-ATX+XPG REACTOR II VE 750W金牌/全模 現省$400",
-     "price": 4290,
-     "discount": 0
-    }
-   ],
-   "price_changed": [
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保▼下殺到 12/24 23:59",
-     "old_name": "｛Seagate Expansion 24TB｝Type-A / 3.5吋硬碟 / 3年保",
-     "old": 27490,
-     "new": 20479,
-     "diff": -7011,
-     "pct": -25.5,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-     "old_name": "｛Seagate One Touch 4T極夜黑｝Type-A / 硬體加密、自動備份 / 3年保",
-     "old": 6088,
-     "new": 4889,
-     "diff": -1199,
-     "pct": -19.69,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-     "old_name": "｛Seagate One Touch 4T太空灰｝Type-A / 硬體加密、自動備份 / 3年保",
-     "old": 6088,
-     "new": 4889,
-     "diff": -1199,
-     "pct": -19.69,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 9,
-     "catName": "隨身碟｜隨身硬碟｜記憶卡",
-     "name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保▼下殺到 12/24 23:59",
-     "old_name": "｛Seagate One Touch 4T冰川藍｝Type-A / 硬體加密、自動備份 / 3年保",
-     "old": 6088,
-     "new": 4889,
-     "diff": -1199,
-     "pct": -19.69,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2990",
-     "old_name": "｛銀欣 NovaPeak 360 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2990",
-     "old": 2190,
-     "new": 1790,
-     "diff": -400,
-     "pct": -18.26,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年【WXZ】原價$2590",
-     "old_name": "｛銀欣 NovaPeak 240 ARGB 水冷｝模組化線材/微凸銅底/3年保【WXZ】原價$2590",
-     "old": 1790,
-     "new": 1490,
-     "diff": -300,
-     "pct": -16.76,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭風扇*1",
-     "old_name": "｛銀欣 IceMyst 360 水冷｝堆疊式冷頭風扇(選購)/3年保【WXZ】加送 IMF70冷頭扇*1",
-     "old": 2990,
-     "new": 2590,
-     "diff": -400,
-     "pct": -13.38,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛BenQ GW2491P｝〈1H1P/IPS/120Hz〉",
-     "old": 2488,
-     "new": 2388,
-     "diff": -100,
-     "pct": -4.02,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ],
-   "discount_changed": [],
-   "renamed": [
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
-     "old_name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
-     "price": 61990,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
-     "old_name": "限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
-     "price": 63990,
-     "old_discount": 190,
-     "new_discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
-     "old_name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
-     "price": 64990,
-     "old_discount": 190,
-     "new_discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
-     "old_name": "限搭機｛微星 RTX5080 16G VENTUS 3X OC｝2655MHz/31cm/三風扇/註五年",
-     "price": 61990,
-     "old_discount": 190,
-     "new_discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
-     "old_name": "限搭機｛微星 RTX5080 16G GAMING TRIO OC｝2715MHz/34cm/三風扇/註冊五年保",
-     "price": 63990,
-     "old_discount": 190,
-     "new_discount": 190
     }
    ]
   }
