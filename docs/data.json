@@ -1,6 +1,6 @@
 {
- "quote_date": "2026/12/31 16:51",
- "fetched_at": "2026-12-31T17:05:01+08:00",
+ "quote_date": "2026/12/31 17:39",
+ "fetched_at": "2026-12-31T18:04:41+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -3067,19 +3067,25 @@
       },
       {
        "name": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 曜岩灰｛UX5406AA-0082G355｝",
-       "price": 57999,
-       "list_price": null,
+       "price": 56999,
+       "list_price": 57999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 暖煦白｛UX5406AA-0092W355｝",
-       "price": 57999,
-       "list_price": null,
+       "price": 56999,
+       "list_price": 57999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 Zenbook Ultra 9-386H/32G/1T/14吋 霧岩灰｛UX5406AA-0042G386H｝32G珍品",
@@ -3205,19 +3211,25 @@
       },
       {
        "name": "華碩 Vivobook Core 7 350/16G/512G/14吋 夜幕灰｛S5452MA-0072G350｝",
-       "price": 40999,
-       "list_price": null,
+       "price": 38999,
+       "list_price": 40999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 Vivobook Core 7 350/16G/512G/14吋 酷玩銀｛S5452MA-0082S350｝",
-       "price": 40999,
-       "list_price": null,
+       "price": 38999,
+       "list_price": 40999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -3284,7 +3296,7 @@
      "items": [
       {
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 午夜藍｛X1607AA-0031B325｝",
-       "price": 38999,
+       "price": 37999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -3308,7 +3320,7 @@
       },
       {
        "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 酷玩銀｛S3607AA-0062S325｝",
-       "price": 37999,
+       "price": 38888,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -3345,7 +3357,7 @@
       },
       {
        "name": "華碩 Vivobook Core 7 350/16G/512G/16吋 夜幕灰｛S5652MA-0052G350｝",
-       "price": 40999,
+       "price": 39999,
        "list_price": 41999,
        "discount": 0,
        "watt": 0,
@@ -3356,7 +3368,7 @@
       },
       {
        "name": "華碩 Vivobook Core 7 350/16G/512G/16吋 酷玩銀｛S5652MA-0062S350｝",
-       "price": 40999,
+       "price": 39999,
        "list_price": 41999,
        "discount": 0,
        "watt": 0,
@@ -3367,11 +3379,14 @@
       },
       {
        "name": "華碩 Vivobook Qualcomm/16G/512G/16吋 夜幕灰｛S3607QA-0042G26100｝",
-       "price": 38999,
-       "list_price": null,
+       "price": 36999,
+       "list_price": 37999,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "華碩 V16 Core 7 240H/RTX3050/16G/512G/16吋 黑｛V3607VJ-0151K240H｝酷幣8000",
@@ -3483,7 +3498,7 @@
       },
       {
        "name": "華碩 TUF Core 5 210H/RTX4050/16G/512G/16吋 月影灰｛FX607VU-0103A210H｝",
-       "price": 43999,
+       "price": 45999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -26463,17 +26478,6 @@
        "discount": 0,
        "watt": 0,
        "flags": []
-      },
-      {
-       "name": "｛Acer EI491CUR S ｝〈2H2P/VA曲面/1800R/120Hz/含喇叭/HDR400〉",
-       "price": 16111,
-       "list_price": 18888,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
       },
       {
        "name": "｛三星 Odyssey G9 S49FG916EC｝〈2H1P/VA曲面/1000R/144Hz/HDR600/HDMI 2.1〉",
@@ -51166,12 +51170,14 @@
       },
       {
        "name": "｛ZyXEL合勤 GS1200-5｝【5埠】1Gb交換器/網頁式管理型/鐵殼/桌上、壁掛兩用",
-       "price": 1005,
-       "list_price": null,
+       "price": 979,
+       "list_price": 1005,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "價格異動",
+        "下殺"
        ]
       },
       {
@@ -51221,11 +51227,14 @@
       },
       {
        "name": "｛ZyXEL合勤 GS1100-16S｝【16埠】1Gb 交換器/鐵殼/可壁掛、機架裝載/三年保固",
-       "price": 2511,
-       "list_price": null,
+       "price": 2375,
+       "list_price": 2511,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛ZyXEL合勤 GS1100-24ES｝【24埠】1Gb 交換器/鐵殼/可壁掛、機架裝載/三年保固",
@@ -51296,7 +51305,7 @@
       },
       {
        "name": "｛TP-LINK TL-SX1008｝【8埠】10Gb 桌上型交換器 / 鐵殼 / 可壁掛兩用",
-       "price": 9499,
+       "price": 9999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -51444,7 +51453,7 @@
       },
       {
        "name": "｛TP-LINK RE235BE｝BE3600/Wi-Fi 7/2天線/2.5Gb/AP模式/Wi-Fi訊號延伸器",
-       "price": 1999,
+       "price": 2699,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -51476,7 +51485,7 @@
      "items": [
       {
        "name": "｛TP-LINK M7450｝AC1200/4G LTE 行動WIFI分享，內含3000mAh電池方便攜帶",
-       "price": 3499,
+       "price": 3999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -51970,12 +51979,15 @@
        "flags": []
       },
       {
-       "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新",
-       "price": 4099,
-       "list_price": null,
+       "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新▼下殺到 1/18 23:59",
+       "price": 3999,
+       "list_price": 4099,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華碩 RT-BE82U｝BE6500/Wi-Fi 7/雙頻/4*2.5Gb/三年換新-[內洽驚喜價]",
@@ -53103,7 +53115,7 @@
       },
       {
        "name": "｛MERCUSYS水星 MC500｝ 戶外旋轉式 WiFi 防護攝影機 /1080P/ AI偵測 / IP65",
-       "price": 699,
+       "price": 799,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -53111,7 +53123,7 @@
       },
       {
        "name": "｛MERCUSYS水星 MC510｝ 戶外旋轉式 WiFi 攝影機 /2K QHD/ AI偵測 / IP65",
-       "price": 799,
+       "price": 899,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60853,7 +60865,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6566,
+  "item_count": 6565,
   "skipped_le1_total": 16,
   "arrays_found": {
    "c": [
@@ -60989,7 +61001,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798707067,
+  "ftime": 1798709957,
   "categories": [
    {
     "id": 1,
@@ -61114,11 +61126,11 @@
    {
     "id": 13,
     "name": "螢幕｜投影機｜壁掛",
-    "declared": 748,
+    "declared": 747,
     "skipped_le1": 0,
     "disabled": 140,
-    "parsed": 748,
-    "expected": 748,
+    "parsed": 747,
+    "expected": 747,
     "count_match": true
    },
    {

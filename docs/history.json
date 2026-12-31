@@ -1,6 +1,226 @@
 {
  "entries": [
   {
+   "quote_date": "2026/12/31 17:39",
+   "prev_quote_date": "2026/12/31 16:51",
+   "fetched_at": "2026-12-31T18:04:41+08:00",
+   "total_items": 6449,
+   "prev_total_items": 6450,
+   "added": [],
+   "removed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛Acer EI491CUR S ｝〈2H2P/VA曲面/1800R/120Hz/含喇叭/HDR400〉",
+     "price": 16111,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK RE235BE｝BE3600/Wi-Fi 7/2天線/2.5Gb/AP模式/Wi-Fi訊號延伸器",
+     "old": 1999,
+     "new": 2699,
+     "diff": 700,
+     "pct": 35.02,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛MERCUSYS水星 MC500｝ 戶外旋轉式 WiFi 防護攝影機 /1080P/ AI偵測 / IP65",
+     "old": 699,
+     "new": 799,
+     "diff": 100,
+     "pct": 14.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK M7450｝AC1200/4G LTE 行動WIFI分享，內含3000mAh電池方便攜帶",
+     "old": 3499,
+     "new": 3999,
+     "diff": 500,
+     "pct": 14.29,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛MERCUSYS水星 MC510｝ 戶外旋轉式 WiFi 攝影機 /2K QHD/ AI偵測 / IP65",
+     "old": 799,
+     "new": 899,
+     "diff": 100,
+     "pct": 12.52,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛ZyXEL合勤 GS1100-16S｝【16埠】1Gb 交換器/鐵殼/可壁掛、機架裝載/三年保固",
+     "old": 2511,
+     "new": 2375,
+     "diff": -136,
+     "pct": -5.42,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK TL-SX1008｝【8埠】10Gb 桌上型交換器 / 鐵殼 / 可壁掛兩用",
+     "old": 9499,
+     "new": 9999,
+     "diff": 500,
+     "pct": 5.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Qualcomm/16G/512G/16吋 夜幕灰｛S3607QA-0042G26100｝",
+     "old": 38999,
+     "new": 36999,
+     "diff": -2000,
+     "pct": -5.13,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Core 7 350/16G/512G/14吋 夜幕灰｛S5452MA-0072G350｝",
+     "old": 40999,
+     "new": 38999,
+     "diff": -2000,
+     "pct": -4.88,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Core 7 350/16G/512G/14吋 酷玩銀｛S5452MA-0082S350｝",
+     "old": 40999,
+     "new": 38999,
+     "diff": -2000,
+     "pct": -4.88,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 TUF Core 5 210H/RTX4050/16G/512G/16吋 月影灰｛FX607VU-0103A210H｝",
+     "old": 43999,
+     "new": 45999,
+     "diff": 2000,
+     "pct": 4.55,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛ZyXEL合勤 GS1200-5｝【5埠】1Gb交換器/網頁式管理型/鐵殼/桌上、壁掛兩用",
+     "old": 1005,
+     "new": 979,
+     "diff": -26,
+     "pct": -2.59,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 午夜藍｛X1607AA-0031B325｝",
+     "old": 38999,
+     "new": 37999,
+     "diff": -1000,
+     "pct": -2.56,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Core 7 350/16G/512G/16吋 夜幕灰｛S5652MA-0052G350｝",
+     "old": 40999,
+     "new": 39999,
+     "diff": -1000,
+     "pct": -2.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Core 7 350/16G/512G/16吋 酷玩銀｛S5652MA-0062S350｝",
+     "old": 40999,
+     "new": 39999,
+     "diff": -1000,
+     "pct": -2.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新▼下殺到 1/18 23:59",
+     "old_name": "｛華碩 PRT-BE5000｝BE5000/Wi-Fi 7/5*隱藏天線/雙頻/2*2.5Gb/3*1Gb/三年換新",
+     "old": 4099,
+     "new": 3999,
+     "diff": -100,
+     "pct": -2.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Vivobook Ultra 5-325/16G/512G/16吋 酷玩銀｛S3607AA-0062S325｝",
+     "old": 37999,
+     "new": 38888,
+     "diff": 889,
+     "pct": 2.34,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 曜岩灰｛UX5406AA-0082G355｝",
+     "old": 57999,
+     "new": 56999,
+     "diff": -1000,
+     "pct": -1.72,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 Zenbook Ultra 7-355/16G/512G/14吋 暖煦白｛UX5406AA-0092W355｝",
+     "old": 57999,
+     "new": 56999,
+     "diff": -1000,
+     "pct": -1.72,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2026/12/31 16:51",
    "prev_quote_date": "2026/12/31 12:40",
    "fetched_at": "2026-12-31T17:05:01+08:00",
@@ -10491,179 +10711,6 @@
    ],
    "discount_changed": [],
    "renamed": []
-  },
-  {
-   "quote_date": "2026/12/22 14:39",
-   "prev_quote_date": "2026/12/22 12:04",
-   "fetched_at": "2026-12-22T15:30:17+08:00",
-   "total_items": 6426,
-   "prev_total_items": 6426,
-   "added": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
-     "price": 219000,
-     "discount": 0
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛微星 RTX5070Ti 16G VENTUS 3X OC｝2497MHz/31cm/三風扇/註四年",
-     "price": 50990,
-     "discount": 190
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛酷碼 ELITE PLATINUM 850W 白色｝雙8/白金牌/全模組/ATX3.1(PCIe 5.1)全日系/12年",
-     "price": 3890,
-     "discount": 0
-    }
-   ],
-   "removed": [
-    {
-     "catId": 5,
-     "catName": "主機板 MB",
-     "name": "｛微星 MPG X870E CARBON MAX WIFI｝/ATX/5G+2.5G+Wi-Fi7/18+2+1相",
-     "price": 18490,
-     "discount": 500
-    },
-    {
-     "catId": 5,
-     "catName": "主機板 MB",
-     "name": "｛華碩 PRO WS Z890-ACE SE｝/ATX/M10G+2.5G+R 1G/16+2+1+2相/BMC遠端管理",
-     "price": 18990,
-     "discount": 290
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛Apexgaming GTR Plus-1000MW(1000W) 白色｝白金/全模/ATX3.1(PCIe 5.1)10年 原價$5790",
-     "price": 3590,
-     "discount": 0
-    }
-   ],
-   "price_changed": [
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "芝奇 皇家戟RGB 64GB(雙通32GB*2)D5-6000/CL28銀｛F5-6000J2836G32GX2-TR5NS｝",
-     "old": 48800,
-     "new": 53600,
-     "diff": 4800,
-     "pct": 9.84,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "芝奇Flare X5 烈焰槍256GB(\"雙通\"四根64G*4)D5-6000 CL34黑｛F5-6000J3444F64GX4-FX5｝",
-     "old": 193500,
-     "new": 205000,
-     "diff": 11500,
-     "pct": 5.94,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30黑｛F5-6000J3036F48GX2-FX5｝",
-     "old": 59980,
-     "new": 63500,
-     "diff": 3520,
-     "pct": 5.87,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "芝奇Flare X5 烈焰槍96GB(雙通48G*2)D5-6000 CL30白｛F5-6000J3036F48GX2-FX5W｝",
-     "old": 59980,
-     "new": 63500,
-     "diff": 3520,
-     "pct": 5.87,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC Q27G4SL/WS｝〈2H1P/IPS/320Hz/HDR400/HDMI2.1/圓偏光認證/白色〉",
-     "old": 6999,
-     "new": 6600,
-     "diff": -399,
-     "pct": -5.7,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "芝奇 焰鋒戟RGB 128GB(雙通64GB*2)D5-6000/CL34黑｛F5-6000J3444F64GX2-TZ5NR｝",
-     "old": 98000,
-     "new": 103000,
-     "diff": 5000,
-     "pct": 5.1,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
-     "old": 4288,
-     "new": 4070,
-     "diff": -218,
-     "pct": -5.08,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC Q27G40XMN｝〈2H1P/VA/180Hz/Mini-LED〉",
-     "old": 7388,
-     "new": 7111,
-     "diff": -277,
-     "pct": -3.75,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ],
-   "discount_changed": [],
-   "renamed": [
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
-     "old_name": "｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
-     "price": 64990,
-     "old_discount": 190,
-     "new_discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
-     "old_name": "｛技嘉 RTX5080 GAMING OC 16G｝2730MHz/34cm/三風扇/註冊五年保",
-     "price": 63990,
-     "old_discount": 190,
-     "new_discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
-     "old_name": "｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
-     "price": 61990,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ]
   }
  ]
 }
