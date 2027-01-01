@@ -1,6 +1,1451 @@
 {
  "entries": [
   {
+   "quote_date": "2027/1/1 10:59",
+   "prev_quote_date": "2026/12/31 19:21",
+   "fetched_at": "2027-01-01T11:05:31+08:00",
+   "total_items": 6452,
+   "prev_total_items": 6450,
+   "added": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo LOQ R7-170/RTX4050/16G/512G/15.6吋/灰｛83S000DNTW｝",
+     "price": 35900,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "微星 Crosshair A16 HX R9-8940HX/RTX5060/16G/1T/16吋 黑｛E8WFK-015TW｝",
+     "price": 56900,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M AORUS ELITE WIFI6E-P GEN5｝雕妹/M-ATX/2.5G+無線/12+1+1相 *優惠到1/31",
+     "price": 5490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860 AORUS ELITE WIFI7 ICE｝/ATX/2.5G+Wi-Fi7/註五年/12+1+2相 *優惠到1/31",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860 EAGLE WIFI6E｝/ATX/2.5G+無線/註四年/12+1+2相 *優惠到1/31",
+     "price": 6190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860 GAMING X WIFI6E｝/ATX/2.5G+無線/註五年/12+1+2相 *優惠到1/31",
+     "price": 6490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M AORUS ELITE WIFI6E ICE｝冰魄白 M-ATX/2.5G+無線/12+1+2相*獨家*優惠到1/31",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M AORUS ELITE WIFI6E｝M-ATX/2.5G+無線/註五年/12+1+2相*獨家 *優惠到1/31",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M EAGLE V2｝M-ATX/2.5G/註四年/2DIMM/6+1+2相 *優惠到1/31",
+     "price": 3690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M GAMING WIFI6｝M-ATX/2.5G+無線/註五年/8+1+2相 *優惠到1/31",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M GAMING X WIFI6E｝M-ATX/2.5G+無線/註五年/8+1+2相 *優惠到1/31",
+     "price": 4990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M H｝M-ATX/2.5G/註四年/2DIMM/4+1+2相 *優惠到1/31",
+     "price": 3290,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS ELITE DUO X｝/ATX/5G+Wi-Fi7/註五年/2DIMM/16+1+2相 *優惠至1/31",
+     "price": 10490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS ELITE WIFI7 ICE｝冰魄白/ATX/2.5G+Wi-Fi7/16+1+2相-獨家 *優惠至1/31",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS ELITE WIFI7 PLUS｝/ATX/5G+2.5G+Wi-Fi7/註五年/16+1+2相 *優惠至1/31",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/16+1+2相 *尾盤",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS MASTER｝/ATX/10G+Wi-Fi7/註五年/18+1+2相 *優惠至1/31",
+     "price": 16990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS PRO ICE｝冰魄白/ATX/5G+Wi-Fi7/註五年/16+1+2相 *優惠至1/31",
+     "price": 11990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS XTREME AI TOP(E-ATX/2*10G+Wi-Fi7/22+1+2相 *優惠至1/31",
+     "price": 33990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 EAGLE WIFI7 PLUS｝/ATX/2.5G+Wi-Fi7/註四年/14+1+2相*優惠至1/31",
+     "price": 7290,
+     "discount": 190
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 GAMING X WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/16+1+2相 *優惠至1/31",
+     "price": 8290,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890I AORUS ULTRA｝Mini-ITX/2.5G+Wi-Fi7+註五年/8+1+2相 *優惠至1/31",
+     "price": 10990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890M FORCE DUO X WIFI7｝M-ATX/5G+Wi-Fi7/註五年/12+1+2相 *優惠至1/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890M GAMING X｝M-ATX/2.5G/註五年/8+1+2相 *優惠至 1/31",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUJIN III 360 ARGB Extreme 白龍神｝3.5吋【WXZ】送ESD-S1C白(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 9990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUJIN III 360 ARGB Extreme 龍神三代｝3.5吋【WXZ】送ESD-S1C黑(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 9790,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV 360 ARGB(白) 龍王四代｝6.67吋曲面【XZ】送ESD-S1C白(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV 360 ARGB(黑) 龍王四代｝6.67吋曲面【XZ】送ESD-S1C黑(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 12690,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV SLC 360 ARGB(白) 龍王四代｝6.67吋曲面【XZ】送ESD-S1C白(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV SLC 360 ARGB(黑) 龍王四代｝6.67吋曲面【XZ】送ESD-S1C黑(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 12690,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX LC IV 360 ARGB LCD 白龍｝5.08吋液晶【XZ】送ESD-S1C白(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 6890,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX LC IV 360 ARGB LCD 飛龍｝5.08吋液晶【XZ】送ESD-S1C黑(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 6690,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX SLC IV 360 ARGB LCD 白龍｝5.08吋【XZ】送ESD-S1C白M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 6890,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX SLC IV 360 ARGB LCD 飛龍｝5.08吋【XZ】送ESD-S1C黑(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 6690,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Hyperion GR701 創世神 白｝顯卡46/玻璃透側/E-ATX 送 ESD-S1W(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 14990,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Hyperion GR701 創世神 黑｝顯卡46/玻璃透側/E-ATX 送 ESD-S1W(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 13990,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Strix Helios II GX601S 白｝顯卡45/雙玻璃透側/E-ATX 送 ESD-S1W(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 9890,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Strix Helios II GX601S 黑｝顯卡45/雙玻璃透側/E-ATX 送 ESD-S1W(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 9490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG STRIX 1000W 白金 Equalizer｝全模/ATX3.1(PCIe 5.1) 送Herculx 顯卡支架(黑)▼下殺到 1/31 20:00",
+     "price": 6490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG STRIX 1000W(白色) 白金 Equalizer｝全模/ATX3.1(PCIe 5.1) 送Herculx 顯卡支架(白)▼下殺到 1/31 20:00",
+     "price": 6590,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG STRIX 1200W 白金 Equalizer｝全模/ATX3.1(PCIe 5.1) 送Herculx 顯卡支架(黑)▼下殺到 1/31 20:00",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG THOR III 1000W｝雙8/白金/全模組/ATX3.1(PCIe 5.1) 送Herculx 顯卡支架(黑)▼下殺到 1/31 20:00",
+     "price": 9999,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG THOR III 1200W 白金 Equalizer｝全模/ATX3.1(PCIe 5.1) 送Herculx 顯卡支架(黑)▼下殺到 1/31 20:00",
+     "price": 13990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG THOR III 1200W(白色) 白金 Equalizer｝全模/ATX3.1(PCIe 5.1) 送Herculx 顯卡支架(黑)▼下殺到 1/31 20:00",
+     "price": 14590,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 TUF GAMING 1000W 白金｝雙8/全模組/ATX3.1(PCIe 5.1) 送ESD-T1W(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 4990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 TUF GAMING 1200W 白金｝雙8/全模組/ATX3.1(PCIe 5.1) 送ESD-T1W(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 TUF GAMING 850W 白金｝雙8/全模組/ATX3.1(PCIe 5.1) 送ESD-T1W(M.2外接盒)▼下殺到 1/31 20:00",
+     "price": 4390,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M AORUS ELITE WIFI6E-P GEN5｝雕妹/M-ATX/2.5G+無線/12+1+1相 *優惠到12/31",
+     "price": 5490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860 AORUS ELITE WIFI7 ICE｝/ATX/2.5G+Wi-Fi7/註五年/12+1+2相 *優惠到12/31",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860 EAGLE WIFI6E｝/ATX/2.5G+無線/註四年/12+1+2相 *優惠到12/31",
+     "price": 6190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860 GAMING X WIFI6E｝/ATX/2.5G+無線/註五年/12+1+2相 *優惠到12/31",
+     "price": 6490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M AORUS ELITE WIFI6E ICE｝冰魄白 M-ATX/2.5G+無線/12+1+2相*獨家*優惠到12/31",
+     "price": 6190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M AORUS ELITE WIFI6E｝M-ATX/2.5G+無線/註五年/12+1+2相*獨家 *優惠到12/31",
+     "price": 6190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M EAGLE V2｝M-ATX/2.5G/註四年/2DIMM/6+1+2相 *優惠到12/31",
+     "price": 3690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M GAMING WIFI6｝M-ATX/2.5G+無線/註五年/8+1+2相 *優惠到12/31",
+     "price": 4590,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M GAMING X WIFI6E｝M-ATX/2.5G+無線/註五年/8+1+2相 *優惠到12/31",
+     "price": 4990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B860M H｝M-ATX/2.5G/註四年/2DIMM/4+1+2相 *優惠到12/31",
+     "price": 3290,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS ELITE DUO X｝/ATX/5G+Wi-Fi7/註五年/2DIMM/16+1+2相 *優惠至12/31",
+     "price": 10490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS ELITE WIFI7 ICE｝冰魄白/ATX/2.5G+Wi-Fi7/16+1+2相-獨家 *優惠至12/31",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS ELITE WIFI7 PLUS｝/ATX/5G+2.5G+Wi-Fi7/註五年/16+1+2相 *優惠至12/31",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS MASTER｝/ATX/10G+Wi-Fi7/註五年/18+1+2相 *優惠至12/31",
+     "price": 16990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS PRO ICE｝冰魄白/ATX/5G+Wi-Fi7/註五年/16+1+2相 *優惠至12/31",
+     "price": 11990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 AORUS XTREME AI TOP(E-ATX/2*10G+Wi-Fi7/22+1+2相 *優惠至12/31",
+     "price": 33990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 EAGLE WIFI7 PLUS｝/ATX/2.5G+Wi-Fi7/註四年/14+1+2相*優惠至12/31",
+     "price": 7290,
+     "discount": 190
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890 GAMING X WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/16+1+2相 *優惠至12/31",
+     "price": 8290,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890I AORUS ULTRA｝Mini-ITX/2.5G+Wi-Fi7+註五年/8+1+2相 *優惠至12/31",
+     "price": 10990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890M FORCE DUO X WIFI7｝M-ATX/5G+Wi-Fi7/註五年/12+1+2相 *優惠至12/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 Z890M GAMING X｝M-ATX/2.5G/註五年/8+1+2相 *優惠至 12/31",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUJIN III 360 ARGB Extreme 白龍神｝3.5吋液晶/Asetek8 v2/6年【WXZ】",
+     "price": 9990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUJIN III 360 ARGB Extreme 龍神三代｝3.5吋液晶/Asetek8 v2/6年【WXZ】",
+     "price": 9790,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV 360 ARGB(白) 龍王四代｝6.67吋曲面(螢幕2年保)/6年【XZ】",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV 360 ARGB(黑) 龍王四代｝6.67吋曲面(螢幕2年保)/6年【XZ】",
+     "price": 12690,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV SLC 360 ARGB(白) 龍王四代｝6.67吋曲面(螢幕2年保)/6年【XZ】",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG RYUO IV SLC 360 ARGB(黑) 龍王四代｝6.67吋曲面(螢幕2年保)/6年【XZ】",
+     "price": 12690,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX LC IV 360 ARGB LCD 白龍｝5.08吋液晶/Q-Connector模組/6年【XZ】",
+     "price": 6890,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX LC IV 360 ARGB LCD 飛龍｝5.08吋液晶/Q-Connector模組/6年【XZ】",
+     "price": 6690,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX SLC IV 360 ARGB LCD 白龍｝5.08吋液晶/Q-Connector模組/6年【XZ】",
+     "price": 6890,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛華碩 ROG STRIX SLC IV 360 ARGB LCD 飛龍｝5.08吋液晶/Q-Connector模組/6年【XZ】",
+     "price": 6690,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Hyperion GR701 創世神 白｝顯卡長46/CPU高19/玻璃透側/E-ATX",
+     "price": 14990,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Hyperion GR701 創世神 黑｝顯卡長46/CPU高19/玻璃透側/E-ATX",
+     "price": 13990,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Strix Helios II GX601S 白｝顯卡長45/CPU高19/雙玻璃透側/E-ATX",
+     "price": 9890,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ROG Strix Helios II GX601S 黑｝顯卡長45/CPU高19/雙玻璃透側/E-ATX",
+     "price": 9490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG STRIX 1000W 白金 ROG Equalizer｝全模/ATX3.1(PCIe 5.1)/智慧停轉/10年保",
+     "price": 6490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG STRIX 1000W(白色) 白金 ROG Equalizer｝全模/ATX3.1(PCIe 5.1)/10年保",
+     "price": 6590,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG STRIX 1200W 白金 ROG Equalizer｝全模/ATX3.1(PCIe 5.1)/智慧停轉/10年保",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG THOR III 1000W｝雙8/白金/全模組/OLED監控/ATX3.1(PCIe 5.1)/10年保",
+     "price": 10490,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG THOR III 1200W 白金 ROG Equalizer｝全模/OLED監控/ATX3.1(PCIe 5.1)/10年",
+     "price": 13990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 ROG THOR III 1200W(白色) 白金 ROG Equalizer｝全模/ATX3.1(PCIe 5.1)/10年",
+     "price": 14590,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 TUF GAMING 1000W 白金｝雙8/全模組/ATX3.1(PCIe 5.1)/防潮塗層/8年保",
+     "price": 4990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 TUF GAMING 1200W 白金｝雙8/全模組/ATX3.1(PCIe 5.1)/防潮塗層/8年保",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛華碩 TUF GAMING 850W 白金｝雙8/全模組/ATX3.1(PCIe 5.1)/防潮塗層/8年保",
+     "price": 4390,
+     "discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛QNAP TS-664-8G｝【6Bay】Intel N5095 四核 (↑2.9GHz/8GB/U3*2/2.5Gb*2/HDMI*1)",
+     "price": 26999,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛UNITEK V1423B｝Type-C to HDMI 2.1 轉接線 / 8K60Hz / 1.8米",
+     "old_name": "｛UNITEK V1423B｝Type-C to HDMI 2.1 轉接線 / 8K60Hz / 1.8米▼下殺到 12/31 23:59",
+     "old": 999,
+     "new": 1299,
+     "diff": 300,
+     "pct": 30.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 USB-AX55 Nano｝AX1800/Wi-Fi 6/迷你外型/隱藏天線/三年換新",
+     "old_name": "｛華碩 USB-AX55 Nano｝AX1800/Wi-Fi 6/迷你外型/隱藏天線/三年換新▼下殺到 12/31 23:59",
+     "old": 999,
+     "new": 1299,
+     "diff": 300,
+     "pct": 30.03,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK Deco BE85 三入組｝BE22000/三頻/Mesh WiFi 7/2.5Gb*2/10Gb*2 客訂▼下殺到 1/12 23:59",
+     "old_name": "｛TP-LINK Deco BE85 三入組｝BE22000/三頻/Mesh WiFi 7/2.5Gb*2/10Gb*2 客訂",
+     "old": 48888,
+     "new": 36999,
+     "diff": -11889,
+     "pct": -24.32,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK Deco BE85 兩入組｝BE22000/三頻/Mesh WiFi 7/2.5Gb*2/10Gb*2▼下殺到 1/12 23:59",
+     "old_name": "｛TP-LINK Deco BE85 兩入組｝BE22000/三頻/Mesh WiFi 7/2.5Gb*2/10Gb*2",
+     "old": 32999,
+     "new": 25999,
+     "diff": -7000,
+     "pct": -21.21,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛COUGAR Uniface Mini RGB 黑｝顯卡長34/CPU高16/玻璃透側/M-ATX▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR Uniface Mini RGB 黑｝顯卡長34/CPU高16/玻璃透側/M-ATX 原價$1790",
+     "old": 1490,
+     "new": 1190,
+     "diff": -300,
+     "pct": -20.13,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 24,
+     "catName": "USB週邊｜硬碟座｜讀卡機",
+     "name": "｛華碩 ESD-S1W｝ROG Strix Aiolos / 雙模 / USB-C to C▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ESD-S1W｝ROG Strix Aiolos / 雙模 / USB-C to C",
+     "old": 2490,
+     "new": 1990,
+     "diff": -500,
+     "pct": -20.08,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 24,
+     "catName": "USB週邊｜硬碟座｜讀卡機",
+     "name": "｛UNITEK V1126A｝【2Port/USB5G】HDMI 4K60Hz / VGA MST轉接器",
+     "old_name": "｛UNITEK V1126A｝【2Port/USB5G】HDMI 4K60Hz / VGA MST轉接器▼下殺到 12/31 23:59",
+     "old": 499,
+     "new": 599,
+     "diff": 100,
+     "pct": 20.04,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 24,
+     "catName": "USB週邊｜硬碟座｜讀卡機",
+     "name": "｛華碩 ESD-A1A 塵霧灰｝Cobble / 雙模 / IP55 / USB-C to C▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ESD-A1A 塵霧灰｝Cobble / 雙模 / IP55 / USB-C to C",
+     "old": 999,
+     "new": 799,
+     "diff": -200,
+     "pct": -20.02,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Genuine捷元 輕巧可拆卸電池｛15V｝i7-1355U/8G/500G/3年保 黑 J0076616",
+     "old_name": "Genuine捷元 輕巧可拆卸電池｛15V｝i7-1355U/8G/500G/3年保 黑 J0076616▼下殺到 12/31 23:59",
+     "old": 19999,
+     "new": 23999,
+     "diff": 4000,
+     "pct": 20.0,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛COUGAR Poseidon Vistek ARGB 240(黑) 水冷｝數位監控螢幕/一體式風扇/5年【WXZ】▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR Poseidon Vistek ARGB 240(黑) 水冷｝數位監控螢幕/一體式風扇/5年【WXZ】",
+     "old": 2590,
+     "new": 2090,
+     "diff": -500,
+     "pct": -19.31,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛COUGAR Uniface Mini RGB 白｝顯卡長34/CPU高16/玻璃透側/M-ATX▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR Uniface Mini RGB 白｝顯卡長34/CPU高16/玻璃透側/M-ATX 原價$1890",
+     "old": 1590,
+     "new": 1290,
+     "diff": -300,
+     "pct": -18.87,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛COUGAR Poseidon Vistek ARGB 240(白) 水冷｝數位監控螢幕/一體式風扇/5年【WXZ】▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR Poseidon Vistek ARGB 240(白) 水冷｝數位監控螢幕/一體式風扇/5年【WXZ】",
+     "old": 2690,
+     "new": 2190,
+     "diff": -500,
+     "pct": -18.59,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Epoch XL TG 黑｝淺色玻璃/顯卡42.5/U高17.6/背插/E-ATX(EPO1X-02)▼下殺到 2/28 20:00",
+     "old_name": "｛Fractal Design Epoch XL TG 黑｝淺色玻璃/顯卡42.5/U高17.6/背插/E-ATX(EPO1X-02)",
+     "old": 4690,
+     "new": 3890,
+     "diff": -800,
+     "pct": -17.06,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Epoch TG 黑｝淺色玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-02)▼下殺到 2/28 20:00",
+     "old_name": "｛Fractal Design Epoch TG 黑｝淺色玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-02)",
+     "old": 3590,
+     "new": 2990,
+     "diff": -600,
+     "pct": -16.71,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 24,
+     "catName": "USB週邊｜硬碟座｜讀卡機",
+     "name": "｛UNITEK D1049A｝【4Port/USB5G】HDMI / VGA / USB(1A1C(PD))",
+     "old_name": "｛UNITEK D1049A｝【4Port/USB5G】HDMI / VGA / USB(1A1C(PD))▼下殺到 12/31 23:59",
+     "old": 599,
+     "new": 699,
+     "diff": 100,
+     "pct": 16.69,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛TP-LINK Tapo C230｝Wi-Fi 攝影機 / 3K 5MP / 水平360度旋轉▼下殺到 1/6 23:59",
+     "old_name": "｛TP-LINK Tapo C230｝Wi-Fi 攝影機 / 3K 5MP / 水平360度旋轉",
+     "old": 1199,
+     "new": 999,
+     "diff": -200,
+     "pct": -16.68,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 USB-BE93 MINI｝BE6500/Wi-Fi 7/三頻/迷你外型/隱藏天線/三年換新/Type-C▼下殺到 1/15 23:59",
+     "old_name": "｛華碩 USB-BE93 MINI｝BE6500/Wi-Fi 7/三頻/迷你外型/隱藏天線/三年換新/Type-C",
+     "old": 1799,
+     "new": 1499,
+     "diff": -300,
+     "pct": -16.68,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛Fractal Design Epoch TG RGB 黑｝淺色玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-04)▼下殺到 2/28 20:00",
+     "old_name": "｛Fractal Design Epoch TG RGB 黑｝淺色玻璃/顯卡長37.2/CPU高17/ATX(EPO1A-04)",
+     "old": 4390,
+     "new": 3690,
+     "diff": -700,
+     "pct": -15.95,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ProArt PA602 胡桃木-復古棕｝顯卡長44/CPU高18.5/玻璃透側/灰塵偵測/E-ATX▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ProArt PA602 胡桃木-復古棕｝顯卡長44/CPU高18.5/玻璃透側/灰塵偵測/E-ATX",
+     "old": 8290,
+     "new": 6990,
+     "diff": -1300,
+     "pct": -15.68,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛華碩 ProArt PF120(白) 效能扇/三顆裝｝厚28mm/LCP扇葉/獨家串接頭/轉速控制器/5年保▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ProArt PF120(白) 效能扇/三顆裝｝厚28mm/LCP扇葉/獨家串接頭/轉速控制器/5年保",
+     "old": 2590,
+     "new": 2190,
+     "diff": -400,
+     "pct": -15.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 16,
+     "catName": "機殼風扇｜機殼配件",
+     "name": "｛華碩 ProArt PF120(黑) 效能扇/三顆裝｝厚28mm/LCP扇葉/獨家串接頭/轉速控制器/5年保▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ProArt PF120(黑) 效能扇/三顆裝｝厚28mm/LCP扇葉/獨家串接頭/轉速控制器/5年保",
+     "old": 2590,
+     "new": 2190,
+     "diff": -400,
+     "pct": -15.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ProArt PA602 胡桃木-現代黑｝顯卡長44/CPU高18.5/玻璃透側/灰塵偵測/E-ATX▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ProArt PA602 胡桃木-現代黑｝顯卡長44/CPU高18.5/玻璃透側/灰塵偵測/E-ATX",
+     "old": 7890,
+     "new": 6690,
+     "diff": -1200,
+     "pct": -15.21,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛COUGAR Duoface RGB 黑｝顯卡長33/CPU高19/雙面板/Logo燈效/玻璃透側/E-ATX▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR Duoface RGB 黑｝卡33/U高19/雙面板/Logo燈效/玻璃透側/E-ATX 原價$2490！",
+     "old": 1990,
+     "new": 1690,
+     "diff": -300,
+     "pct": -15.08,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛COUGAR Duoface RGB 白｝顯卡長33/CPU高19/雙面板/Logo燈效/玻璃透側/E-ATX▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR Duoface RGB 白｝卡33/U高19/雙面板/Logo燈效/玻璃透側/E-ATX 原價$2590！",
+     "old": 2090,
+     "new": 1790,
+     "diff": -300,
+     "pct": -14.35,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛COUGAR GEX PRO 850W｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR GEX PRO 850W｝雙8/金牌/全模組/ATX3.1(PCIe 5.1)/10年保",
+     "old": 3590,
+     "new": 3090,
+     "diff": -500,
+     "pct": -13.93,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo IdeaPad 3 Ultra 5-322/16G/512G/16吋/灰｛83US0050TW｝▼下殺到 1/31 23:59",
+     "old_name": "Lenovo IdeaPad 3 Ultra 5-322/16G/512G/16吋/灰｛83US0050TW｝",
+     "old": 32300,
+     "new": 27990,
+     "diff": -4310,
+     "pct": -13.34,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 ZENWIFI BT10 兩入組｝BE18000/Wi-Fi 7/三頻/MESH/隱藏八天線/10Gb*2▼下殺到 1/11 23:59",
+     "old_name": "｛華碩 ZENWIFI BT10 兩入組｝BE18000/Wi-Fi 7/三頻/MESH/隱藏八天線/10Gb*2",
+     "old": 24990,
+     "new": 21999,
+     "diff": -2991,
+     "pct": -11.97,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛UNITEK V1423A｝Type-C to HDMI 2.0 轉接線 / 4K60Hz / 1.8米",
+     "old_name": "｛NITEK V1423A｝Type-C to HDMI 2.0 轉接線 / 4K60Hz / 1.8米▼下殺到 12/31 23:59",
+     "old": 699,
+     "new": 619,
+     "diff": -80,
+     "pct": -11.44,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE88U｝BE7200/Wi-Fi 7/雙頻/4*2.5Gb/4*1Gb/1*10Gb RJ45&SFP+",
+     "old_name": "｛華碩 RT-BE88U｝BE7200/Wi-Fi 7/雙頻/4*2.5Gb/4*1Gb/1*10Gb RJ45&SFP+▼下殺到 12/31 23:59",
+     "old": 8999,
+     "new": 9999,
+     "diff": 1000,
+     "pct": 11.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉",
+     "old_name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉▼下殺到 12/31 23:59",
+     "old": 1999,
+     "new": 2190,
+     "diff": 191,
+     "pct": 9.55,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ProArt PA401 Wood 燕麥色 網狀版 Mesh｝顯卡長31.5/CPU高16/網孔側板/ATX▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ProArt PA401 Wood 燕麥色 網狀版 Mesh｝顯卡長31.5/CPU高16/網孔側板/ATX",
+     "old": 3290,
+     "new": 2990,
+     "diff": -300,
+     "pct": -9.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛華碩 ProArt PA401 Wood 燕麥色 透側版 TG｝顯卡長31.5/CPU高16/玻璃透側/ATX▼下殺到 1/31 20:00",
+     "old_name": "｛華碩 ProArt PA401 Wood 燕麥色 透側版 TG｝顯卡長31.5/CPU高16/玻璃透側/ATX",
+     "old": 3290,
+     "new": 2990,
+     "diff": -300,
+     "pct": -9.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 USB-AC53 Nano｝AC1200/Wi-Fi 5/MU-MIMO/三年換新▼下殺到 1/15 23:59",
+     "old_name": "｛華碩 USB-AC53 Nano｝AC1200/Wi-Fi 5/MU-MIMO/三年換新",
+     "old": 549,
+     "new": 499,
+     "diff": -50,
+     "pct": -9.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-AX1800S｝AX1800/Wi-Fi 6/4*高功率天線/4*1Gb-[內洽驚喜價]",
+     "old_name": "｛華碩 RT-AX1800S｝AX1800/Wi-Fi 6/4*高功率天線/4*1Gb-[內洽驚喜價]▼下殺到 12/31 23:59",
+     "old": 2199,
+     "new": 2399,
+     "diff": 200,
+     "pct": 9.1,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛TP-LINK Tapo C645D KIT｝ 雙鏡頭旋轉式碁套組 /2K 3MP/太陽能板/AI追蹤/IP65",
+     "old_name": "｛TP-LINK Tapo C645D KIT｝ 雙鏡頭旋轉式碁套組 /2K 3MP/太陽能板/AI追蹤/IP65▼下殺到 12/31 23:59",
+     "old": 5499,
+     "new": 5999,
+     "diff": 500,
+     "pct": 9.09,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 TUF Gaming BE3600｝Wi-Fi 7/雙頻/4*天線/4*1Gb/1*2.5Gb-[內洽驚喜價]▼下殺到 1/8 23:59",
+     "old_name": "｛華碩 TUF Gaming BE3600｝Wi-Fi 7/雙頻/4*天線/4*1Gb/1*2.5Gb-[內洽驚喜價]",
+     "old": 4399,
+     "new": 3999,
+     "diff": -400,
+     "pct": -9.09,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛COUGAR POLAR X2 1050W｝雙8/白金/全模組/ATX3.1(PCIe 5.0)/全日系/10年▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR POLAR X2 1050W｝雙8/白金/全模組/ATX3.1(PCIe 5.0)/全日系/10年",
+     "old": 5990,
+     "new": 5490,
+     "diff": -500,
+     "pct": -8.35,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛TP-LINK Tapo C560WS 戶外攝影機｝ / 4K 8MP /星光級全彩夜視 / 360度AI智慧追蹤",
+     "old_name": "｛TP-LINK Tapo C560WS 戶外攝影機｝ / 4K 8MP /星光級全彩夜視 / 360度AI智慧追蹤▼下殺到 12/31 23:59",
+     "old": 3699,
+     "new": 3999,
+     "diff": 300,
+     "pct": 8.11,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE92U｝BE9700/Wi-Fi 7/三頻/4*2.5Gb/10Gb/三年換新-[內洽驚喜價]▼下殺到 1/4 23:59",
+     "old_name": "｛華碩 RT-BE92U｝BE9700/Wi-Fi 7/三頻/4*2.5Gb/10Gb/三年換新-[內洽驚喜價]",
+     "old": 8699,
+     "new": 7999,
+     "diff": -700,
+     "pct": -8.05,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛TP-LINK Tapo C460 KIT｝ 太陽能攝影機套組 /4K 8MP/磁吸式底座/AI 偵測/全彩夜視▼下殺到 1/6 23:59",
+     "old_name": "｛TP-LINK Tapo C460 KIT｝ 太陽能攝影機套組 /4K 8MP/磁吸式底座/AI 偵測/全彩夜視",
+     "old": 4999,
+     "new": 4599,
+     "diff": -400,
+     "pct": -8.0,
+     "old_discount": 500,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛MERCUSYS水星 Halo H80X 三入組｝AX3000/Mesh/隱藏雙天線/3*1Gb▼下殺到 1/14 23:59",
+     "old_name": "｛MERCUSYS水星 Halo H80X 三入組｝AX3000/Mesh/隱藏雙天線/3*1Gb",
+     "old": 4990,
+     "new": 4599,
+     "diff": -391,
+     "pct": -7.84,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 24,
+     "catName": "USB週邊｜硬碟座｜讀卡機",
+     "name": "｛UNITEK V1404B｝【2Port/USB5G】雙HDMI 4K60Hz MST轉接器",
+     "old_name": "｛UNITEK V1404B｝【2Port/USB5G】雙HDMI 4K60Hz MST轉接器▼下殺到 12/31 23:59",
+     "old": 1299,
+     "new": 1399,
+     "diff": 100,
+     "pct": 7.7,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛TP-LINK Tapo C225｝Wi-Fi 攝影機 / 2K QHD / 四百萬畫素 星光全彩",
+     "old_name": "｛TP-LINK Tapo C225｝Wi-Fi 攝影機 / 2K QHD / 四百萬畫素 星光全彩▼下殺到 12/31 23:59",
+     "old": 1299,
+     "new": 1399,
+     "diff": 100,
+     "pct": 7.7,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE58U｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新▼下殺到 1/11 23:59",
+     "old_name": "｛華碩 RT-BE58U｝BE3600/Wi-Fi 7/雙頻/1*2.5Gb/4*1Gb/三年換新",
+     "old": 3999,
+     "new": 3699,
+     "diff": -300,
+     "pct": -7.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK Archer BE225｝BE3600/Wi-Fi 7/雙頻/4*天線/4*1Gb/2.5Gb▼下殺到 1/6 23:59",
+     "old_name": "｛TP-LINK Archer BE225｝BE3600/Wi-Fi 7/雙頻/4*天線/4*1Gb/2.5Gb",
+     "old": 2799,
+     "new": 2599,
+     "diff": -200,
+     "pct": -7.15,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-N12+ B1｝300M/雙天線/4*100M/三年換新▼下殺到 1/15 23:59",
+     "old_name": "｛華碩 RT-N12+ B1｝300M/雙天線/4*100M/三年換新",
+     "old": 699,
+     "new": 649,
+     "diff": -50,
+     "pct": -7.15,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 15,
+     "catName": "電源供應器",
+     "name": "｛COUGAR POLAR X2 1200W｝雙8/白金/全模組/ATX3.1(PCIe 5.0)/全日系/10年▼下殺到 1/31 20:00",
+     "old_name": "｛COUGAR POLAR X2 1200W｝雙8/白金/全模組/ATX3.1(PCIe 5.0)/全日系/10年",
+     "old": 6990,
+     "new": 6490,
+     "diff": -500,
+     "pct": -7.15,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 ROG STRIX GS-BE18000｝Wi-Fi 7/三頻/8*隱藏天線/7*2.5Gb-[內洽驚喜價]▼下殺到 1/11 23:59",
+     "old_name": "｛華碩 ROG STRIX GS-BE18000｝Wi-Fi 7/三頻/8*隱藏天線/7*2.5Gb-[內洽驚喜價]",
+     "old": 10999,
+     "new": 11699,
+     "diff": 700,
+     "pct": 6.36,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo LOQ i5-13450HX/RTX4050/16G/512G/15.6吋/灰｛83DV01J3TW｝▼下殺到 1/31 23:59",
+     "old_name": "Lenovo LOQ i5-13450HX/RTX4050/16G/512G/15.6吋/灰｛83DV01J3TW｝",
+     "old": 32990,
+     "new": 34990,
+     "diff": 2000,
+     "pct": 6.06,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo LOQ i7-13650HX/RTX4050/16G/512G/15.6吋/灰｛83DV01L2TW｝▼下殺到 1/31 23:59",
+     "old_name": "Lenovo LOQ i7-13650HX/RTX4050/16G/512G/15.6吋/灰｛83DV01L2TW｝▼下殺到 12/31 23:59",
+     "old": 40990,
+     "new": 38990,
+     "diff": -2000,
+     "pct": -4.88,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)",
+     "old_name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)▼下殺到 12/31 23:59",
+     "old": 22999,
+     "new": 23999,
+     "diff": 1000,
+     "pct": 4.35,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-AX1800HP｝AX1800/Wi-Fi 6/4*高功率大天線/4*1Gb/三年換新▼下殺到 1/15 23:59",
+     "old_name": "｛華碩 RT-AX1800HP｝AX1800/Wi-Fi 6/4*高功率大天線/4*1Gb/三年換新",
+     "old": 2399,
+     "new": 2299,
+     "diff": -100,
+     "pct": -4.17,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE82U｝BE6500/Wi-Fi 7/雙頻/4*2.5Gb/三年換新▼下殺到 1/11 23:59",
+     "old_name": "｛華碩 RT-BE82U｝BE6500/Wi-Fi 7/雙頻/4*2.5Gb/三年換新-[內洽驚喜價]",
+     "old": 4999,
+     "new": 4799,
+     "diff": -200,
+     "pct": -4.0,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 ZENWIFI BD5 三入組｝BE5000/Wi-Fi 7/雙頻/MESH/隱藏四天線/2.5Gb-[內洽驚喜價]",
+     "old_name": "｛華碩 ZENWIFI BD5 三入組｝BE5000/Wi-Fi 7/雙頻/MESH/隱藏四天線/2.5Gb▼下殺到 12/31 23:59",
+     "old": 7699,
+     "new": 7999,
+     "diff": 300,
+     "pct": 3.9,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo IdeaPad 3 Core 5-320/16G/512G/16吋/灰｛83RS001PTW｝▼下殺到 1/31 23:59",
+     "old_name": "Lenovo IdeaPad 3 Core 5-320/16G/512G/16吋/灰｛83RS001PTW｝▼下殺到 12/31 23:59",
+     "old": 26990,
+     "new": 25990,
+     "diff": -1000,
+     "pct": -3.71,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-BE3600S｝BE3600/Wi-Fi 7雙頻/1*2.5Gb/3*1Gb/三年換新▼下殺到 1/11 23:59",
+     "old_name": "｛華碩 RT-BE3600S｝BE3600/Wi-Fi 7雙頻/1*2.5Gb/3*1Gb/三年換新-[內洽驚喜價]",
+     "old": 2890,
+     "new": 2799,
+     "diff": -91,
+     "pct": -3.15,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK Deco BE22 三入組｝BE3600/雙頻/Mesh WiFi 7隱藏四天線/1Gb*2▼下殺到 1/6 23:59",
+     "old_name": "｛TP-LINK Deco BE22 三入組｝BE3600/雙頻/Mesh WiFi 7隱藏四天線/1Gb*2",
+     "old": 6799,
+     "new": 6999,
+     "diff": 200,
+     "pct": 2.94,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)",
+     "old_name": "｛華芸 FS6706T｝【6Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*6/2.5Gb*2)▼下殺到 12/31 23:59",
+     "old": 11999,
+     "new": 12349,
+     "diff": 350,
+     "pct": 2.92,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "微星 Modern 14S Core 5-320/16G/512G/14吋 銀｛G3MG-018TW｝",
+     "old": 33999,
+     "new": 34900,
+     "diff": 901,
+     "pct": 2.65,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo LOQ R7-250/RTX5050/16G/512G/15.3吋/灰｛83TN008UTW｝▼下殺到 1/31 23:59",
+     "old_name": "Lenovo LOQ R7-250/RTX5050/16G/512G/15.3吋/灰｛83TN008UTW｝▼下殺到 12/31 23:59",
+     "old": 39990,
+     "new": 40990,
+     "diff": 1000,
+     "pct": 2.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Lenovo IdeaPad 3 Core 5-320/16G/512G/17.3吋/灰｛83VS001TTW｝▼下殺到 1/31 23:59",
+     "old_name": "Lenovo IdeaPad 3 Core 5-320/16G/512G/17.3吋/灰｛83VS001TTW｝",
+     "old": 27900,
+     "new": 27990,
+     "diff": 90,
+     "pct": 0.32,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉",
+     "old_name": "｛AOC Q27G40ZDF｝〈1H1P/OLED/240Hz/HDR10〉▼下殺到 12/31 23:59",
+     "price": 8888,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛技嘉 GO27Q24A｝〈2H1P/QD-OLED/240Hz/HDR10〉可升降旋轉",
+     "old_name": "｛技嘉 GO27Q24A｝〈2H1P/QD-OLED/240Hz/HDR10〉可升降旋轉▼下殺到 12/31 23:59",
+     "price": 9278,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK Deco BE25 兩入組｝BE5000/雙頻/Mesh WiFi 7/隱藏四天線/2.5Gb*2▼下殺到 1/6 23:59",
+     "old_name": "｛TP-LINK Deco BE25 兩入組｝BE5000/雙頻/Mesh WiFi 7/隱藏四天線/2.5Gb*2",
+     "price": 5699,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 GX-U1081｝【8埠】1Gb交換器/VIP Port 頻寬優先/霧黑鐵殼/桌上型/三年換新",
+     "old_name": "｛華碩 GX-U1081｝【8埠】1Gb交換器/VIP Port 頻寬優先/霧黑鐵殼/桌上型/三年換新▼下殺到 12/31 23:59",
+     "price": 799,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛華碩 RT-AC1200 V2｝AC1200/雙頻/四天線/4*100M/三年換新-[內洽驚喜價]▼下殺到 1/31 23:59",
+     "old_name": "｛華碩 RT-AC1200 V2｝AC1200/雙頻/四天線/4*100M/三年換新-[內洽驚喜價]▼下殺到 12/31 23:59",
+     "price": 1199,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛TP-LINK Tapo C245D｝ Wi-Fi 攝影機 / 2K 3MP雙鏡頭 / 122°廣角 + 6mm 雙鏡頭 /智慧偵測▼下殺到 1/6 23:59",
+     "old_name": "｛TP-LINK Tapo C245D｝ Wi-Fi 攝影機 / 2K 3MP雙鏡頭 / 122°廣角 + 6mm 雙鏡頭 /智慧偵測",
+     "price": 1499,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2026/12/31 19:21",
    "prev_quote_date": "2026/12/31 17:39",
    "fetched_at": "2026-12-31T19:57:14+08:00",
@@ -10924,290 +12369,6 @@
      "new_discount": 40
     }
    ],
-   "renamed": []
-  },
-  {
-   "quote_date": "2026/12/23 10:18",
-   "prev_quote_date": "2026/12/22 16:31",
-   "fetched_at": "2026-12-23T11:04:56+08:00",
-   "total_items": 6419,
-   "prev_total_items": 6427,
-   "added": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【組合優惠】｛274BTW｝+｛Intel i5-14400｝+ ｛UMAX 16GB DDR4-3200(MSI NUC用)｝ + ｛致態 ZhiTai Ti600 500G｝",
-     "price": 18599,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "｛MSI CUBI NUC AI+ 3MG 018BTW｝Intel Core Ultra 5 322 (RAM.DISK.OS選購)",
-     "price": 16900,
-     "discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "芝奇Flare X5 烈焰槍128GB(雙通64G*2)D5-6000 CL34黑｛F5-6000J3444F64GX2-FX5｝",
-     "price": 102500,
-     "discount": 0
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛華碩 TUF GAMING 1000W Gold｝雙8/金牌/全模組/ATX3.0(PCIe 5.0)/防潮塗層/10年保",
-     "price": 4590,
-     "discount": 0
-    },
-    {
-     "catId": 16,
-     "catName": "機殼風扇｜機殼配件",
-     "name": "｛華碩 TUF Gaming TR120 ARGB(黑) 風扇/單顆裝｝厚28mm/高風壓(量)/PWM/二年保",
-     "price": 569,
-     "discount": 0
-    },
-    {
-     "catId": 18,
-     "catName": "滑鼠｜鼠墊｜數位板",
-     "name": "｛Razer Gigantus V2｝巨甲蟲滑鼠墊(中)/細緻編織紋理布料表面/防滑底部/360x275x3",
-     "price": 330,
-     "discount": 0
-    }
-   ],
-   "removed": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "｛MSI CUBI N ADL 265BTW｝Intel N100 準系統 (RAM.DISK.OS選購) / 黑色",
-     "price": 6990,
-     "discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Swift Go AI Ultra 7-258V/32G/1T/16吋/黑｛SFG16-74-79T3｝",
-     "price": 48900,
-     "discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "｛威剛 PR100-BK｝黑 / 最大20W / USB(1A1C) / 雙孔無線【10000mAh】",
-     "price": 999,
-     "discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 白色散熱片",
-     "price": 30888,
-     "discount": 0
-    },
-    {
-     "catId": 7,
-     "catName": "固態硬碟 M.2｜SSD",
-     "name": "美光 Micron Crucial｛T705 1TB｝含散熱片 Gen5 PCIe 5.0 讀13000/寫10200/TLC【五年保】",
-     "price": 6750,
-     "discount": 0
-    },
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛XPG LEVANTE II 360(黑) 水冷｝無限鏡一體式風扇/高效雙腔水泵/厚:5.4/5年【WXZ】",
-     "price": 2790,
-     "discount": 0
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 RTX5080 AERO OC SFF 16G｝2730MHz/31cm/三風扇/註冊五年保",
-     "price": 64990,
-     "discount": 190
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛華碩 PRIME-RX9070XT-O16G｝3030MHz/32cm/三風扇/五年保",
-     "price": 32000,
-     "discount": 200
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛技嘉 MO27Q28G｝〈2H1P1C/WOLED/280Hz/含喇叭/HDR500/HDMI 2.1/霧面面板〉可升降旋轉",
-     "price": 14990,
-     "discount": 0
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛XPG CORE REACTOR II 850W｝雙8/金牌/全模組/ATX3.0(PCIe 5.0)/全日系/10年保",
-     "price": 3690,
-     "discount": 0
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛酷碼 V Platinum V2 1600W｝雙8/白金/全模組/ATX3.1(PCIe 5.1垂直線)/12年",
-     "price": 10750,
-     "discount": 0
-    },
-    {
-     "catId": 16,
-     "catName": "機殼風扇｜機殼配件",
-     "name": "｛海盜船 iCUE LINK 200mm 連接線(兩入)｝2年(CL-9011120)",
-     "price": 690,
-     "discount": 0
-    },
-    {
-     "catId": 16,
-     "catName": "機殼風扇｜機殼配件",
-     "name": "｛海盜船 iCUE LINK 600mm 連接線｝2年(CL-9011119)",
-     "price": 690,
-     "discount": 0
-    },
-    {
-     "catId": 22,
-     "catName": "喇叭｜耳機｜麥克風",
-     "name": "Razer BlackShark V2 X 電競耳機(黑)+Razer Seiren V3 Mini 麥克風(三色擇一)(組合優惠)",
-     "price": 2190,
-     "discount": 0
-    }
-   ],
-   "price_changed": [
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛MSI MAG 271KPD7｝〈2H1P1C/IPS/HDR400/HDMI 2.1〉5K-75Hz/2K-300Hz切換",
-     "old": 11111,
-     "new": 15900,
-     "diff": 4789,
-     "pct": 43.1,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Swift Lite Core 5-315/16G/512G/14吋/灰｛SFL14-57M-55SC｝▼下殺到 1/3 23:59",
-     "old_name": "Acer Swift Lite Core 5-315/16G/512G/14吋/灰｛SFL14-57M-55SC｝",
-     "old": 27900,
-     "new": 24900,
-     "diff": -3000,
-     "pct": -10.75,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛曜越 Toughpower GF3 1350W ATX3.0(PCIe 5.0)｝雙8/金牌/全模組/10年保",
-     "old": 4390,
-     "new": 3990,
-     "diff": -400,
-     "pct": -9.11,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Nitro V Ryzen AI 9 465/RTX5070/16G/512G/16吋/黑｛ANV16-A71-R2A2｝▼下殺到 1/3 23:59",
-     "old_name": "Acer Nitro V Ryzen AI 9 465/RTX5070/16G/512G/16吋/黑｛ANV16-A71-R2A2｝",
-     "old": 66900,
-     "new": 63900,
-     "diff": -3000,
-     "pct": -4.48,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Swift Blade Core 5-315/16G/512G/14吋/銀｛SFB14-51M-585Y｝【極致輕960克】▼下殺到 1/3 23:59",
-     "old_name": "Acer Swift Blade Core 5-315/16G/512G/14吋/銀｛SFB14-51M-585Y｝【極致輕960克】",
-     "old": 31300,
-     "new": 29900,
-     "diff": -1400,
-     "pct": -4.47,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 4,
-     "catName": "處理器 CPU",
-     "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /帶內顯 /65w 【代理盒裝】",
-     "old": 5800,
-     "new": 5580,
-     "diff": -220,
-     "pct": -3.79,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Swift Air Ryzen AI 5 330/16G/512G/14吋/勃根地紅｛SFA14-61M-R30L｝▼下殺到 1/3 23:59",
-     "old_name": "Acer Swift Air Ryzen AI 5 330/16G/512G/14吋/勃根地紅｛SFA14-61M-R30L｝",
-     "old": 30900,
-     "new": 29900,
-     "diff": -1000,
-     "pct": -3.24,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝▼下殺到 12/27 23:59",
-     "old_name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/鳶尾紫｛SFA14-71M-51BC｝",
-     "old": 32900,
-     "new": 31900,
-     "diff": -1000,
-     "pct": -3.04,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/勃根地紅｛SFA14-71M-54EF｝▼下殺到 12/27 23:59",
-     "old_name": "Acer Swift Air Ultra 5-125H/16G/512G/14吋/勃根地紅｛SFA14-71M-54EF｝",
-     "old": 32900,
-     "new": 31900,
-     "diff": -1000,
-     "pct": -3.04,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Nitro V Core 5-210H/RTX5050/16G/512G/15.6吋/黑｛ANV15-52-5679｝▼下殺到 1/3 23:59",
-     "old_name": "Acer Nitro V Core 5-210H/RTX5050/16G/512G/15.6吋/黑｛ANV15-52-5679｝",
-     "old": 43900,
-     "new": 42900,
-     "diff": -1000,
-     "pct": -2.28,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Swift Lite R5-240/16G/512G/16吋/銀｛SFL16-41M-R10R｝▼下殺到 1/3 23:59",
-     "old_name": "Acer Swift Lite R5-240/16G/512G/16吋/銀｛SFL16-41M-R10R｝",
-     "old": 29111,
-     "new": 28900,
-     "diff": -211,
-     "pct": -0.72,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ],
-   "discount_changed": [],
    "renamed": []
   }
  ]
