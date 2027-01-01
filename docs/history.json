@@ -1,6 +1,641 @@
 {
  "entries": [
   {
+   "quote_date": "2027/1/1 12:16",
+   "prev_quote_date": "2027/1/1 10:59",
+   "fetched_at": "2027-01-01T13:19:02+08:00",
+   "total_items": 6448,
+   "prev_total_items": 6452,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI PRO DP180 AI 8HG 1474TW｝Core Ultra 5 225 / 16G / 512GB / WIN11",
+     "price": 27900,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 TUF R7-155/RTX3050/16G/512G/15吋 黑｛FA506NCG-0202B155H｝",
+     "price": 36999,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "[加購省] 買技嘉 B850/X870主機板加購\"技嘉 鷹神二代 LCD 360水冷(黑/白)\"現省3000 *優惠至1/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "[加購省] 買技嘉 B860/Z890主機板加購\"技嘉 鷹神二代 LCD 360水冷(黑/白)\"現省3000 *優惠至1/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "[合購優惠] 技嘉 Z890 AORUS ELITE DUO X + Intel Core Ultra 7 270K Plus* 優惠至1/31",
+     "price": 19990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B550M GAMING X WIFI6｝M-ATX/LAN 1G+無線/註五年/5+3相 *優惠至1/31",
+     "price": 3300,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B650EM FORCE WIFI6E｝M-ATX/2.5G+無線/註五年/8+2+2相 *優惠至1/31",
+     "price": 4190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M AORUS ARI WIFI6E DDR4｝雕妹/M-ATX/2.5G+無線/12+1+1相*優惠到1/31",
+     "price": 5490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M DS3H WIFI6E GEN5｝M-ATX/2.5G+無線/註四年保/6+2+1相 *優惠到1/31",
+     "price": 3990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M GAMING PLUS WIFI DDR4｝M-ATX/1G+無線/註五年/4+1+1相*優惠到1/31",
+     "price": 3790,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M GAMING WIFI6 PLUS GEN5｝M-ATX/2.5G+無線/註五年/6+2+1相 *優惠到1/31",
+     "price": 3490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M GAMING X WIFI6E GEN5｝M-ATX/2.5G+無線/註五年/8+1+1相 *優惠到1/31",
+     "price": 4490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M H DDR4｝M-ATX/LAN 1G/註四年保/2DIMM/6+1+1相*優惠到1/31",
+     "price": 2890,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M H V2｝M-ATX/LAN 1G/註四年/2DIMM/5+1+1相 *優惠到1/31",
+     "price": 2590,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B840M H｝M-ATX/LAN 1G/註四年/2DIMM/5+2+2相 *優惠至1/31",
+     "price": 2690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AI TOP｝/ATX/2*10GE+Wi-Fi7/註五年/16+2+2相 *優惠至1/31",
+     "price": 12490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS ELITE WIFI7 ICE｝冰魄白 ATX/2.5G+Wi-Fi7/註五年/14+2+2相 *優惠至1/31",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/14+2+2相 *優惠至1/31",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS ELITE-P ICE｝雕妹/ATX/5G+Wi-Fi7/16+2+2相 *優惠至1/31",
+     "price": 7990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS STEALTH ICE｝背插/ATX/5G+Wi-Fi7/白/註五年/14+2+2相 *優惠至1/31",
+     "price": 7790,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS STEALTH｝背插/ATX/5G+Wi-Fi7/註五年/14+2+2相 *優惠至1/31",
+     "price": 7790,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 EAGLE WIFI6E｝/ATX/1G+無線/註四年/8+2+2相 *優惠至1/31",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 GAMING X WIFI6E｝/ATX/2.5G+無線/註五年/12+2+2相 *優惠至1/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M AORUS ELITE WIFI6E ICE｝白 M-ATX/2.5G+無線/12+2+2相 *優惠至1/31",
+     "price": 6490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M AORUS ELITE WIFI7 ICE-P｝雕妹 M-ATX/2.5G+Wi-Fi7/12+2+2相*獨家 *優惠至1/31",
+     "price": 6690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M AORUS STEALTH ICE｝背插/M-ATX/5G+Wi-Fi7/註五年/8+2+2相/白 *優惠至1/31",
+     "price": 5690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M FORCE WIFI6E V2｝M-ATX/2.5G+無線/註五年/8+2+2相 *優惠至1/31",
+     "price": 4690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M GAMING X WIFI6E｝M-ATX/2.5G+無線/註五年/10+2+2相 *優惠至1/31",
+     "price": 6190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS ELITE WIFI7 ICE｝/ATX/2.5G+Wi-Fi 7/獨家-冰魄白/16+2+2相*優惠至1/31",
+     "price": 9990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/16+2+2相 *優惠至1/31",
+     "price": 9990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS STEALTH ICE｝背插/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至1/31",
+     "price": 10990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS STEALTH｝背插/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至1/31",
+     "price": 10990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS TACHYON ICE｝E-ATX/5G+Wi-Fi7/註五年/18+2+2相 *優惠至1/31",
+     "price": 19990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 EAGLE WIFI7｝/ATX/2.5G+Wi-Fi7/註四年/14+2+2相 *優惠至1/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 GAMING X WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/16+2+2相 *優惠至1/31",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AERO X3D DARK WOOD｝木質/ATX/雙5G+Wi-Fi7/註五年/16+2+2相 *優惠至1/31",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AERO X3D WOOD｝木質/ATX/雙5G+Wi-Fi7/註五年/16+2+2相/白*優惠至1/31",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AORUS MASTER X3D ICE｝/ATX/5G+10G+Wi-Fi7/18+2+2相*優惠至1/31",
+     "price": 19990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AORUS MASTER｝/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至1/31",
+     "price": 19490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AORUS PRO X3D ICE｝冰魄白/ATX/5G+Wi-Fi7/註五年/18+2+2相*優惠至1/31",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870I AORUS PRO ICE｝Mini-ITX/2.5G+Wi-Fi7/8+2+1相 *優惠至1/31",
+     "price": 9990,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI CUBI NUC AI+ 3MG 009TW｝Intel Core Ultra 9 386H / 32G / 1TB / WIN11 Pro",
+     "price": 52900,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "華碩 TUF R7-155/RTX3050/16G/512G/15吋 黑｛FA506NCG-0202B155H｝12/31止",
+     "price": 36999,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "｛台達 Innergie C6 Duo 63W 萬用充電器｝USB-C*2 / 摺疊版 / PD3.0 / QC3.0 / QC4.0",
+     "price": 990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "[合購優惠] 華碩 PRIME B550M-K WIFI + AMD R5 5600X MPK【6核/12緒】12/31止",
+     "price": 6590,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B550M GAMING X WIFI6｝M-ATX/LAN 1G+無線/註五年/5+3相 *優惠至12/31",
+     "price": 3300,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B650EM FORCE WIFI6E｝M-ATX/2.5G+無線/註五年/8+2+2相 *優惠至12/31",
+     "price": 4190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M AORUS ARI WIFI6E DDR4｝雕妹/M-ATX/2.5G+無線/12+1+1相*優惠到12/31",
+     "price": 5190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M DS3H WIFI6E GEN5｝M-ATX/2.5G+無線/註四年保/6+2+1相 *優惠到12/31",
+     "price": 3990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M GAMING PLUS WIFI DDR4｝M-ATX/1G+無線/註五年/4+1+1相*優惠到12/31",
+     "price": 3600,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M GAMING WIFI6 PLUS GEN5｝M-ATX/2.5G+無線/註五年/6+2+1相 *優惠到12/31",
+     "price": 2990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M GAMING X WIFI6E GEN5｝M-ATX/2.5G+無線/註五年/8+1+1相 *優惠到12/31",
+     "price": 4490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M H DDR4｝M-ATX/LAN 1G/註四年保/2DIMM/6+1+1相*優惠到12/31",
+     "price": 2790,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B760M H V2｝M-ATX/LAN 1G/註四年/2DIMM/5+1+1相 *優惠到12/31",
+     "price": 2590,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B840M H｝M-ATX/LAN 1G/註四年/2DIMM/5+2+2相 *優惠至12/31",
+     "price": 2690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AI TOP｝/ATX/2*10GE+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
+     "price": 12490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS ELITE WIFI7 ICE｝冰魄白 ATX/2.5G+Wi-Fi7/註五年/14+2+2相 *優惠至12/31",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/14+2+2相 *優惠至12/31",
+     "price": 7490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS ELITE-P ICE｝雕妹/ATX/5G+Wi-Fi7/16+2+2相 *優惠至12/31",
+     "price": 7990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS STEALTH ICE｝背插/ATX/5G+Wi-Fi7/白/註五年/14+2+2相 *優惠至12/31",
+     "price": 7790,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 AORUS STEALTH｝背插/ATX/5G+Wi-Fi7/註五年/14+2+2相 *優惠至12/31",
+     "price": 7790,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 EAGLE WIFI6E｝/ATX/1G+無線/註四年/8+2+2相 *優惠至12/31",
+     "price": 5990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850 GAMING X WIFI6E｝/ATX/2.5G+無線/註五年/12+2+2相 *優惠至12/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M AORUS ELITE WIFI6E ICE｝白 M-ATX/2.5G+無線/12+2+2相 *優惠至12/31",
+     "price": 6490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M AORUS ELITE WIFI7 ICE-P｝雕妹 M-ATX/2.5G+Wi-Fi7/12+2+2相*獨家 *優惠至12/31",
+     "price": 6690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M AORUS STEALTH ICE｝背插/M-ATX/5G+Wi-Fi7/註五年/8+2+2相/白 *優惠至12/31",
+     "price": 5690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M FORCE WIFI6E V2｝M-ATX/2.5G+無線/註五年/8+2+2相 *優惠至12/31",
+     "price": 4690,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 B850M GAMING X WIFI6E｝M-ATX/2.5G+無線/註五年/10+2+2相 *優惠至12/31",
+     "price": 6190,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS ELITE WIFI7 ICE｝/ATX/2.5G+Wi-Fi 7/獨家-冰魄白/16+2+2相*優惠至12/31",
+     "price": 9990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/16+2+2相 *優惠至12/31",
+     "price": 9990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS STEALTH ICE｝背插/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
+     "price": 10990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS STEALTH｝背插/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
+     "price": 10990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 AORUS TACHYON ICE｝E-ATX/5G+Wi-Fi7/註五年/18+2+2相 *優惠至12/31",
+     "price": 19990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 EAGLE WIFI7｝/ATX/2.5G+Wi-Fi7/註四年/14+2+2相 *優惠至12/31",
+     "price": 6990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870 GAMING X WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
+     "price": 8990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AERO X3D DARK WOOD｝木質/ATX/雙5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AERO X3D WOOD｝木質/ATX/雙5G+Wi-Fi7/註五年/16+2+2相/白*優惠至12/31",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AORUS MASTER X3D ICE｝/ATX/5G+10G+Wi-Fi7/18+2+2相*優惠至12/31",
+     "price": 19990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AORUS MASTER｝/ATX/5G+Wi-Fi7/註五年/16+2+2相 *優惠至12/31",
+     "price": 19490,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870E AORUS PRO X3D ICE｝冰魄白/ATX/5G+Wi-Fi7/註五年/18+2+2相*優惠至12/31",
+     "price": 12990,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛技嘉 X870I AORUS PRO ICE｝Mini-ITX/2.5G+Wi-Fi7/8+2+1相 *優惠至12/31",
+     "price": 9990,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
+     "price": 11999,
+     "discount": 0
+    },
+    {
+     "catId": 14,
+     "catName": "CASE 機殼(+電源)",
+     "name": "｛全漢 U500-B｝顯卡長42/CPU高18/雙顯卡支架/支援*9 PCI slot/E-ATX",
+     "price": 3990,
+     "discount": 0
+    },
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "【買一送一】｛3C Pig TC-C+200｝Type-C 公-公 USB20G 傳輸線 / 最高支援5A100W / 2M",
+     "price": 399,
+     "discount": 0
+    },
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "【買一送一】｛3C Pig TC-C+｝Type-C 公-公 USB10G 傳輸線 / 最高支援5A100W / 1M",
+     "price": 339,
+     "discount": 0
+    },
+    {
+     "catId": 29,
+     "catName": "OS+應用軟體｜禮物卡",
+     "name": "卡巴斯基 進階版 1台2年 (標準版+無限、快速 VPN)/無附光碟",
+     "price": 1426,
+     "discount": 0
+    }
+   ],
+   "price_changed": [],
+   "discount_changed": [],
+   "renamed": [
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛3C Pig CA-001｝Type-A to C 磁吸式 / 60W充電線 / 黑 / 1M",
+     "old_name": "【買一送一】｛3C Pig CA-001｝Type-A to C 磁吸式 / 60W充電線 / 黑 / 1M",
+     "price": 249,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 28,
+     "catName": "網路、傳輸線、轉頭｜KVM",
+     "name": "｛3C Pig CC-001｝Type-C to C 磁吸式 / 100W充電線 / 黑 / 1M",
+     "old_name": "【買一送一】｛3C Pig CC-001｝Type-C to C 磁吸式 / 100W充電線 / 黑 / 1M",
+     "price": 249,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ]
+  },
+  {
    "quote_date": "2027/1/1 10:59",
    "prev_quote_date": "2026/12/31 19:21",
    "fetched_at": "2027-01-01T11:05:31+08:00",
@@ -12123,250 +12758,6 @@
      "price": 299,
      "old_discount": 0,
      "new_discount": 19
-    }
-   ],
-   "renamed": []
-  },
-  {
-   "quote_date": "2026/12/23 13:14",
-   "prev_quote_date": "2026/12/23 10:18",
-   "fetched_at": "2026-12-23T14:02:10+08:00",
-   "total_items": 6424,
-   "prev_total_items": 6419,
-   "added": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 美光 NB 16G D5-5600 (一台限購1)",
-     "price": 5199,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-     "price": 3999,
-     "discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Genuine捷元｛ZEUS 18G｝Ultra 9-275HX/RTX 5090/32G/P510 2TB/WIN11 PRO 黑 J0074405",
-     "price": 168888,
-     "discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "｛Gigastone PD-7657B｝65W GaN三孔充電器 USB(1A2C) / PD3.0 / QC4+ (黑)",
-     "price": 699,
-     "discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 6400｝/CL40 黑色散熱片",
-     "price": 30888,
-     "discount": 0
-    },
-    {
-     "catId": 10,
-     "catName": "散熱器｜散熱墊｜散熱膏",
-     "name": "｛喬思伯 M.2-6 灰｝固態硬碟散熱器/2280/鋁合金/單雙面皆適用",
-     "price": 199,
-     "discount": 0
-    },
-    {
-     "catId": 16,
-     "catName": "機殼風扇｜機殼配件",
-     "name": "｛喬思伯 SL-925 白 9cm 風扇｝ARGB/簡約外框/2200RPM/PWM/三年保",
-     "price": 189,
-     "discount": 0
-    },
-    {
-     "catId": 16,
-     "catName": "機殼風扇｜機殼配件",
-     "name": "｛喬思伯 SL-925 黑 9cm 風扇｝ARGB/簡約外框/2200RPM/PWM/三年保",
-     "price": 189,
-     "discount": 0
-    }
-   ],
-   "removed": [
-    {
-     "catId": 7,
-     "catName": "固態硬碟 M.2｜SSD",
-     "name": "WD 黑標｛SN850X 1TB｝/Gen4 PCIe 4.0/讀7300/寫6300/TLC/電競級【五年保】",
-     "price": 6888,
-     "discount": 0
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "限搭機｛技嘉 AORUS RTX5090 XTREME WATERFORCE WB 32G｝開放式水冷",
-     "price": 249990,
-     "discount": 0
-    },
-    {
-     "catId": 14,
-     "catName": "CASE 機殼(+電源)",
-     "name": "｛喬思伯 D300(TW) 黑｝顯卡長43/U高18/SL-120風扇*4/全景曲面玻璃/支援背插/M-ATX",
-     "price": 2690,
-     "discount": 0
-    }
-   ],
-   "price_changed": [
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛NITEK V1423A｝Type-C to HDMI 2.0 轉接線 / 4K60Hz / 1.8米▼下殺到 12/31 23:59",
-     "old_name": "｛NITEK V1423A｝Type-C to HDMI 2.0 轉接線 / 4K60Hz / 1.8米",
-     "old": 769,
-     "new": 699,
-     "diff": -70,
-     "pct": -9.1,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 5,
-     "catName": "主機板 MB",
-     "name": "｛華碩 PRIME Z890-P WIFI-CSM｝/ATX/2.5G+Wi-Fi7/註四年/14+1+2相",
-     "old": 7490,
-     "new": 6990,
-     "diff": -500,
-     "pct": -6.68,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ],
-   "discount_changed": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "｛GIGABYTE BRIX GB-BRU5-225H｝U5 225H (RAM/DISK/OS選購)",
-     "price": 15999,
-     "old_discount": 580,
-     "new_discount": 1150
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "｛GIGABYTE BRIX GB-BTIP-N150｝N150 (RAM/DISK/OS選購)",
-     "price": 5999,
-     "old_discount": 200,
-     "new_discount": 429
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK C11060BK-2M｝HDMI 2.1 公-公 / 鍍金頭 / 支援8K60Hz / 2米",
-     "price": 399,
-     "old_discount": 0,
-     "new_discount": 60
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK C14086BK-1.5M｝USB10G Type-C 公-母 延長線 / 100W / 1.5米",
-     "price": 459,
-     "old_discount": 0,
-     "new_discount": 50
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK C14086BK-1M｝USB10G Type-C 公-母 延長線 / 100W / 1米",
-     "price": 409,
-     "old_discount": 0,
-     "new_discount": 50
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK C14086BK｝USB10G Type-C 公-母 延長線 / 100W / 0.5米",
-     "price": 349,
-     "old_discount": 0,
-     "new_discount": 50
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK C14103BK-2M｝Type-A to C USB5G / 充電傳輸線 / 2米",
-     "price": 239,
-     "old_discount": 0,
-     "new_discount": 30
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C138M｝HDMI 2.0 公-公 / 鍍金頭 / 支援4K60Hz / 2米",
-     "price": 179,
-     "old_discount": 0,
-     "new_discount": 20
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C139M｝HDMI 2.0 公-公 / 鍍金頭 / 支援4K60Hz / 3米",
-     "price": 219,
-     "old_discount": 0,
-     "new_discount": 20
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C477BK｝Type-C to C USB5G / 充電傳輸線 / 1米",
-     "price": 199,
-     "old_discount": 0,
-     "new_discount": 15
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C503G｝D-sub 公-公 / 鍍金頭 / 1080P / 1.5米",
-     "price": 139,
-     "old_discount": 0,
-     "new_discount": 20
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C504G｝D-sub 公-公 / 鍍金頭 / 1080P / 3米",
-     "price": 199,
-     "old_discount": 0,
-     "new_discount": 30
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C505G｝D-sub 公-公 / 鍍金頭 / 1080P / 5米",
-     "price": 249,
-     "old_discount": 0,
-     "new_discount": 40
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C926ABK｝3.5mm 音源線 公-公 / 鍍金頭 / 1米",
-     "price": 179,
-     "old_discount": 0,
-     "new_discount": 20
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C932ABK｝3.5mm 音源線 公-母 延長線 / 鍍金頭 / 1米",
-     "price": 179,
-     "old_discount": 0,
-     "new_discount": 20
-    },
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C957ABK｝3.5mm 音源線 1母-2公 / 鍍金頭 / 轉接線",
-     "price": 199,
-     "old_discount": 0,
-     "new_discount": 40
     }
    ],
    "renamed": []
