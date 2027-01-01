@@ -1,6 +1,6 @@
 {
- "quote_date": "2027/1/1 14:00",
- "fetched_at": "2027-01-01T17:06:16+08:00",
+ "quote_date": "2027/1/1 17:09",
+ "fetched_at": "2027-01-01T18:04:30+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -281,11 +281,14 @@
       },
       {
        "name": "｛ASUS H-VM501MH-0R7260060WB｝R7 260 / 16G / 1T / WIN11 / 黑 / 330W電供",
-       "price": 27990,
-       "list_price": null,
+       "price": 27111,
+       "list_price": 27900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛ASUS H-V501MV-09270H003WB｝C9 270H / 16G / 1T / WIN11 / 黑 / 330W電供",
@@ -342,10 +345,11 @@
        "name": "｛MSI Infinite S3 14NVL5 3484TW｝i5-14400F / 16G / 1T / WIN11 / RTX 5060",
        "price": 48900,
        "list_price": null,
-       "discount": 0,
+       "discount": 2450,
        "watt": 0,
        "flags": [
-        "熱賣"
+        "熱賣",
+        "酷幣2450"
        ]
       },
       {
@@ -1486,7 +1490,7 @@
       },
       {
        "name": "｛ASUS V470VAK-240HWPE002W｝27吋 / Core 7 240H / 16G / 1T / WIN11 / 白",
-       "price": 39990,
+       "price": 40990,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -1518,11 +1522,14 @@
       },
       {
        "name": "｛ASUS VM670KA-350WPF002W｝27吋 / Ryzen AI 7 350 / 16G / 1T / WIN11 / 白",
-       "price": 45990,
-       "list_price": null,
+       "price": 39990,
+       "list_price": 45990,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -4422,11 +4429,14 @@
       },
       {
        "name": "微星 Modern 14S Core 5-320/16G/512G/14吋 銀｛G3MG-018TW｝",
-       "price": 34900,
-       "list_price": null,
+       "price": 33888,
+       "list_price": 34900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "微星 Modern 14S AI+ Ultra 5-322/16G/512G/14吋 銀｛G3MG-026TW｝",
@@ -4641,11 +4651,14 @@
       },
       {
        "name": "微星 Crosshair 16 HX i7-14650HX/RTX5060/16G/1T/16吋 黑｛E14WFK-013TW｝",
-       "price": 69900,
-       "list_price": null,
+       "price": 59888,
+       "list_price": 59900,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "微星 Crosshair 16 HX i9-14900HX/RTX5060/16G/1T/16吋 黑｛E14WFK-014TW｝",
@@ -4791,7 +4804,7 @@
      "items": [
       {
        "name": "LG Gram Pro Ultra 7-355/32G/1T/16吋 純淨白｛16Z90U-G.AU87C2｝",
-       "price": 99600,
+       "price": 79999,
        "list_price": 100278,
        "discount": 0,
        "watt": 0,
@@ -4802,7 +4815,7 @@
       },
       {
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 極光白｛16Z90U-K.AUB7C2｝",
-       "price": 99200,
+       "price": 92000,
        "list_price": 110389,
        "discount": 0,
        "watt": 0,
@@ -4813,11 +4826,14 @@
       },
       {
        "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 星曜黑｛16Z90U-K.AUB8C2｝",
-       "price": 109678,
-       "list_price": null,
+       "price": 92000,
+       "list_price": 109678,
        "discount": 0,
        "watt": 0,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       }
      ]
     },
@@ -10333,14 +10349,6 @@
       },
       {
        "name": "威剛 32G(雙通16G*2)D5-6000/CL30 Lancer RGB黑｛AX5U6000C3016G-DCLARBK｝",
-       "price": 19399,
-       "list_price": null,
-       "discount": 0,
-       "watt": 4,
-       "flags": []
-      },
-      {
-       "name": "威剛 32G(雙通16G*2)D5-6000/CL30 Lancer RGB白｛AX5U6000C3016G-DCLARWH｝",
        "price": 19399,
        "list_price": null,
        "discount": 0,
@@ -17904,14 +17912,6 @@
        "flags": []
       },
       {
-       "name": "｛鈦鉭 TCOMAS NEOX PRO 360(白) 水冷｝6.67吋曲面螢幕/LYNK風扇/厚:5.9/6年【XZ】",
-       "price": 8890,
-       "list_price": null,
-       "discount": 0,
-       "watt": 10,
-       "flags": []
-      },
-      {
        "name": "｛鈦鉭 TCOMAS EXIT D3 360(黑) 水冷｝3.95吋三面螢幕/M-ONE風扇/厚:5.4/6年【XZ】",
        "price": 7490,
        "list_price": null,
@@ -20301,16 +20301,6 @@
        ]
       },
       {
-       "name": "｛微星 RTX5070 12G GAMING TRIO OC｝2625MHz/34cm/三風扇/註五年",
-       "price": 34990,
-       "list_price": null,
-       "discount": 190,
-       "watt": 250,
-       "flags": [
-        "任搭折190"
-       ]
-      },
-      {
        "name": "｛ZOTAC RTX5070 Twin Edge OC｝2542MHz/24cm/雙風扇/註五年",
        "price": 31990,
        "list_price": null,
@@ -20907,6 +20897,16 @@
        "watt": 220,
        "flags": [
         "熱賣",
+        "任搭折190"
+       ]
+      },
+      {
+       "name": "｛撼訊 RX9070GRE 12G-L/OC Hellhound 暗黑犬｝2860MHz/33cm/三風扇/註四年",
+       "price": 22090,
+       "list_price": null,
+       "discount": 190,
+       "watt": 220,
+       "flags": [
         "任搭折190"
        ]
       }
@@ -53427,7 +53427,7 @@
       },
       {
        "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)",
-       "price": 23999,
+       "price": 22799,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60812,7 +60812,7 @@
        "flags": []
       },
       {
-       "name": "｛Acer SA273 P1｝〈1A1H/IPS/144Hz/含喇叭/白色〉",
+       "name": "｛Acer SA273 P1｝〈1A1H/IPS/144Hz/含喇叭/白色〉【9成新 拆封品】",
        "price": 2590,
        "list_price": null,
        "discount": 0,
@@ -60848,7 +60848,7 @@
       },
       {
        "name": "｛ASUS ZenBeam Latte L2｝可攜式LED投影機*附Android TV BOX【9成新 原廠整新品】",
-       "price": 7888,
+       "price": 7777,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60861,7 +60861,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6571,
+  "item_count": 6569,
   "skipped_le1_total": 14,
   "arrays_found": {
    "c": [
@@ -60997,7 +60997,7 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798783210,
+  "ftime": 1798794567,
   "categories": [
    {
     "id": 1,
@@ -61014,7 +61014,7 @@
     "name": "筆電｜平板｜穿戴配件",
     "declared": 349,
     "skipped_le1": 4,
-    "disabled": 84,
+    "disabled": 81,
     "parsed": 345,
     "expected": 345,
     "count_match": true
@@ -61052,11 +61052,11 @@
    {
     "id": 6,
     "name": "記憶體 RAM",
-    "declared": 173,
+    "declared": 172,
     "skipped_le1": 0,
     "disabled": 0,
-    "parsed": 173,
-    "expected": 173,
+    "parsed": 172,
+    "expected": 172,
     "count_match": true
    },
    {
@@ -61102,11 +61102,11 @@
    {
     "id": 11,
     "name": "封閉式｜開放式水冷",
-    "declared": 237,
+    "declared": 236,
     "skipped_le1": 0,
     "disabled": 37,
-    "parsed": 237,
-    "expected": 237,
+    "parsed": 236,
+    "expected": 236,
     "count_match": true
    },
    {
@@ -61124,7 +61124,7 @@
     "name": "螢幕｜投影機｜壁掛",
     "declared": 749,
     "skipped_le1": 0,
-    "disabled": 140,
+    "disabled": 139,
     "parsed": 749,
     "expected": 749,
     "count_match": true
@@ -61194,7 +61194,7 @@
     "name": "網路NAS｜網路IPCAM",
     "declared": 103,
     "skipped_le1": 0,
-    "disabled": 12,
+    "disabled": 13,
     "parsed": 103,
     "expected": 103,
     "count_match": true

@@ -1,6 +1,182 @@
 {
  "entries": [
   {
+   "quote_date": "2027/1/1 17:09",
+   "prev_quote_date": "2027/1/1 14:00",
+   "fetched_at": "2027-01-01T18:04:30+08:00",
+   "total_items": 6447,
+   "prev_total_items": 6449,
+   "added": [
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛撼訊 RX9070GRE 12G-L/OC Hellhound 暗黑犬｝2860MHz/33cm/三風扇/註四年",
+     "price": 22090,
+     "discount": 190
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛Acer SA273 P1｝〈1A1H/IPS/144Hz/含喇叭/白色〉【9成新 拆封品】",
+     "price": 2590,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "威剛 32G(雙通16G*2)D5-6000/CL30 Lancer RGB白｛AX5U6000C3016G-DCLARWH｝",
+     "price": 19399,
+     "discount": 0
+    },
+    {
+     "catId": 11,
+     "catName": "封閉式｜開放式水冷",
+     "name": "｛鈦鉭 TCOMAS NEOX PRO 360(白) 水冷｝6.67吋曲面螢幕/LYNK風扇/厚:5.9/6年【XZ】",
+     "price": 8890,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5070 12G GAMING TRIO OC｝2625MHz/34cm/三風扇/註五年",
+     "price": 34990,
+     "discount": 190
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛Acer SA273 P1｝〈1A1H/IPS/144Hz/含喇叭/白色〉",
+     "price": 2590,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "LG Gram Pro Ultra 7-355/32G/1T/16吋 純淨白｛16Z90U-G.AU87C2｝",
+     "old": 99600,
+     "new": 79999,
+     "diff": -19601,
+     "pct": -19.68,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 星曜黑｛16Z90U-K.AUB8C2｝",
+     "old": 109678,
+     "new": 92000,
+     "diff": -17678,
+     "pct": -16.12,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "微星 Crosshair 16 HX i7-14650HX/RTX5060/16G/1T/16吋 黑｛E14WFK-013TW｝",
+     "old": 69900,
+     "new": 59888,
+     "diff": -10012,
+     "pct": -14.32,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS VM670KA-350WPF002W｝27吋 / Ryzen AI 7 350 / 16G / 1T / WIN11 / 白",
+     "old": 45990,
+     "new": 39990,
+     "diff": -6000,
+     "pct": -13.05,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "LG Gram Pro Ultra X7-358H/32G/1T/16吋 極光白｛16Z90U-K.AUB7C2｝",
+     "old": 99200,
+     "new": 92000,
+     "diff": -7200,
+     "pct": -7.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 FS6712X｝【12Bay】Intel N5105 四核 (2.0GHz/4GB/M.2*12/10Gb)",
+     "old": 23999,
+     "new": 22799,
+     "diff": -1200,
+     "pct": -5.0,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS H-VM501MH-0R7260060WB｝R7 260 / 16G / 1T / WIN11 / 黑 / 330W電供",
+     "old": 27990,
+     "new": 27111,
+     "diff": -879,
+     "pct": -3.14,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "微星 Modern 14S Core 5-320/16G/512G/14吋 銀｛G3MG-018TW｝",
+     "old": 34900,
+     "new": 33888,
+     "diff": -1012,
+     "pct": -2.9,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS V470VAK-240HWPE002W｝27吋 / Core 7 240H / 16G / 1T / WIN11 / 白",
+     "old": 39990,
+     "new": 40990,
+     "diff": 1000,
+     "pct": 2.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 30,
+     "catName": "福利品出清",
+     "name": "｛ASUS ZenBeam Latte L2｝可攜式LED投影機*附Android TV BOX【9成新 原廠整新品】",
+     "old": 7888,
+     "new": 7777,
+     "diff": -111,
+     "pct": -1.41,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI Infinite S3 14NVL5 3484TW｝i5-14400F / 16G / 1T / WIN11 / RTX 5060",
+     "price": 48900,
+     "old_discount": 0,
+     "new_discount": 2450
+    }
+   ],
+   "renamed": []
+  },
+  {
    "quote_date": "2027/1/1 14:00",
    "prev_quote_date": "2027/1/1 12:16",
    "fetched_at": "2027-01-01T15:34:45+08:00",
@@ -12987,269 +13163,6 @@
      "name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/護眼圓偏光〉",
      "old_name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/圓偏光護眼〉",
      "price": 4999,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ]
-  },
-  {
-   "quote_date": "2026/12/23 17:37",
-   "prev_quote_date": "2026/12/23 15:03",
-   "fetched_at": "2026-12-23T18:06:02+08:00",
-   "total_items": 6421,
-   "prev_total_items": 6424,
-   "added": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
-     "price": 2290,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
-     "price": 2290,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
-     "price": 2290,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
-     "price": 2290,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 威剛 Lengend 710 512G SSD(一台限購1)",
-     "price": 2290,
-     "discount": 0
-    },
-    {
-     "catId": 7,
-     "catName": "固態硬碟 M.2｜SSD",
-     "name": "三星 Samsung｛990 EVO Plus 2TB｝/PCIe 4.0 x4/讀7250/寫6300/TLC【五年保】",
-     "price": 11200,
-     "discount": 0
-    }
-   ],
-   "removed": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI 5 1M 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-     "price": 3999,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-     "price": 3999,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI N ADL 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-     "price": 3999,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI NUC AI 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-     "price": 3999,
-     "discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI NUC WCG 準系統 加購 致態小翼e7 1TB SSD(一台限購1)",
-     "price": 3999,
-     "discount": 0
-    },
-    {
-     "catId": 5,
-     "catName": "主機板 MB",
-     "name": "｛華擎 B850M Pro RS WiFi｝M-ATX/2.5G+無線/註五年/8+2+1相",
-     "price": 4590,
-     "discount": 100
-    },
-    {
-     "catId": 12,
-     "catName": "顯示卡VGA",
-     "name": "｛技嘉 RTX5050 OC Low Profile 8G｝2632MHz/18cm/三風扇/註冊四年保",
-     "price": 13990,
-     "discount": 190
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
-     "price": 4990,
-     "discount": 0
-    },
-    {
-     "catId": 16,
-     "catName": "機殼風扇｜機殼配件",
-     "name": "｛darkFlash S100 12cm 白 效能扇｝1800RPM/FDB軸/PWM可串接/10年保",
-     "price": 189,
-     "discount": 0
-    }
-   ],
-   "price_changed": [
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛COUGAR POSEIDON-GT 240 水冷｝90度直角式鰭片/5年保【WXZ】原價$3290",
-     "old_name": "｛COUGAR POSEIDON-GT 240 水冷｝90度直角式鰭片/5年保【WXYZ】原價$3290",
-     "old": 2290,
-     "new": 1790,
-     "diff": -500,
-     "pct": -21.83,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【加購優惠】買 MSI CUBI 5 1MA 準系統 加購 UMAX NB 16G D4-3200 (一台限購1)",
-     "old": 3499,
-     "new": 2990,
-     "diff": -509,
-     "pct": -14.55,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 17,
-     "catName": "鍵盤+鼠｜搖桿｜桌+椅",
-     "name": "｛SONY DualSense｝無線控制器(午夜黑)/藍牙+Type-c連接線/觸覺回饋/自適應扳機",
-     "old": 2380,
-     "new": 2080,
-     "diff": -300,
-     "pct": -12.61,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 15,
-     "catName": "電源供應器",
-     "name": "｛保銳 Cyberbron II 700W｝雙8/銅牌/直出扁線/主日系/5年",
-     "old": 1690,
-     "new": 1490,
-     "diff": -200,
-     "pct": -11.83,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛Acer EK241Y P6｝〈1A1H/IPS/144Hz〉",
-     "old": 2111,
-     "new": 2288,
-     "diff": 177,
-     "pct": 8.38,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC CU34G4H｝〈2H1P/VA/曲面/1500R/200Hz〉可升降 支援 PIP/PBP 智慧分割",
-     "old": 6500,
-     "new": 6880,
-     "diff": 380,
-     "pct": 5.85,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "金士頓16G 5600MT/s D5 ECC Reg CL46 DIMM 1R*8 Hynix A Rambus｛KSM56R46BS8/16HA｝",
-     "old": 22300,
-     "new": 23200,
-     "diff": 900,
-     "pct": 4.04,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 2,
-     "catName": "筆電｜平板｜穿戴配件",
-     "name": "Acer Aspire Lite Ultra 5-125H/16G/512G/16吋/銀｛AL16-74P-5985｝",
-     "old": 26900,
-     "new": 25900,
-     "diff": -1000,
-     "pct": -3.72,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【組合優惠】｛274BTW｝+｛Intel i5-14400｝+ ｛UMAX 16GB DDR4-3200(MSI NUC用)｝ + ｛致態 ZhiTai Ti600 500G｝",
-     "old": 18599,
-     "new": 17990,
-     "diff": -609,
-     "pct": -3.27,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC CU34G4｝〈2H1P/VA/曲面/1500R/180Hz/HDR10〉可升降",
-     "old": 6390,
-     "new": 6190,
-     "diff": -200,
-     "pct": -3.13,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "金士頓32G 5600MT/s D5 ECC Reg CL46 DIMM 2R*8 Hynix A Rambus｛KSM56R46BD8/32HA｝",
-     "old": 46000,
-     "new": 47000,
-     "diff": 1000,
-     "pct": 2.17,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 6,
-     "catName": "記憶體 RAM",
-     "name": "金士頓32G 6400MT/s D5 ECC Reg CL52 DIMM 2R*8 Micron H｛KSM64R52BD8/32MH｝",
-     "old": 46500,
-     "new": 47500,
-     "diff": 1000,
-     "pct": 2.15,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ],
-   "discount_changed": [],
-   "renamed": [
-    {
-     "catId": 11,
-     "catName": "封閉式｜開放式水冷",
-     "name": "｛COUGAR POSEIDON-GT 360 水冷｝90度直角式鰭片/5年保【WXZ】原價$4290",
-     "old_name": "｛COUGAR POSEIDON-GT 360 水冷｝90度直角式鰭片/5年保【WXYZ】原價$4290",
-     "price": 3290,
      "old_discount": 0,
      "new_discount": 0
     }
