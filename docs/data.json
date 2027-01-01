@@ -1,6 +1,6 @@
 {
- "quote_date": "2027/1/1 12:16",
- "fetched_at": "2027-01-01T13:19:02+08:00",
+ "quote_date": "2027/1/1 14:00",
+ "fetched_at": "2027-01-01T15:34:45+08:00",
  "source": "https://coolpc.com.tw/evaluate.php",
  "categories": [
   {
@@ -330,8 +330,8 @@
      "label": "微星 MSI 電競主機專區",
      "items": [
       {
-       "name": "【組合優惠】｛MSI Infinite S3 14NVNL5 3484TW｝+｛MSI MAG 274QRFW E20｝",
-       "price": 49900,
+       "name": "｛MSI Infinite S3 14NVL5 3484TW｝i5-14400F / 16G / 1T / WIN11 / RTX 5060",
+       "price": 48900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -1591,7 +1591,7 @@
      "items": [
       {
        "name": "HTC VIVE Focus Vision",
-       "price": 39900,
+       "price": 54900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -2301,14 +2301,11 @@
      "items": [
       {
        "name": "Acer Nitro V i7-13620H/RTX5060/16G/512G/15.6吋/黑｛ANV15-52-71YL｝",
-       "price": 48111,
-       "list_price": 48900,
+       "price": 48900,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
        "name": "Acer Nitro V Core 5-210H/RTX5050/16G/512G/15.6吋/黑｛ANV15-52-5679｝▼下殺到 1/3 23:59",
@@ -2437,7 +2434,7 @@
      "items": [
       {
        "name": "Acer Helios Neo Ultra 7-255HX/RTX5060/16G/512G/16吋/黑｛PHN16S-71-79XM｝",
-       "price": 59900,
+       "price": 65900,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -5195,7 +5192,7 @@
       },
       {
        "name": "｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
-       "price": 1012,
+       "price": 999,
        "list_price": 1299,
        "discount": 0,
        "watt": 0,
@@ -5206,7 +5203,7 @@
       },
       {
        "name": "【雙入優惠】｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
-       "price": 1699,
+       "price": 1599,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -5269,6 +5266,14 @@
       {
        "name": "｛Gigastone PB-7113B｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
        "price": 399,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "【買一送一】｛Gigastone PB-7113B｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
+       "price": 699,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -6891,11 +6896,13 @@
       },
       {
        "name": "｛華碩 PRIME H610M-F｝M-ATX/LAN 1G/註四年/3+1+1相/2DIMM [DDR5]",
-       "price": 1990,
-       "list_price": null,
+       "price": 1890,
+       "list_price": 1990,
        "discount": 90,
        "watt": 125,
        "flags": [
+        "價格異動",
+        "下殺",
         "任搭折90"
        ]
       },
@@ -8695,11 +8702,14 @@
       },
       {
        "name": "｛華碩 TUF GAMING B650-E WIFI｝/ATX/2.5G+無線/註五年/8+2+2相",
-       "price": 4690,
-       "list_price": null,
+       "price": 4490,
+       "list_price": 4690,
        "discount": 0,
        "watt": 75,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華碩 TUF GAMING B650-PLUS WIFI｝/ATX/2.5G+無線/12+2相",
@@ -8900,7 +8910,7 @@
       },
       {
        "name": "｛華碩 B850M AYW GAMING WIFI｝M-ATX/2.5G+無線/註五年/8+2+1相",
-       "price": 4590,
+       "price": 4490,
        "list_price": 4990,
        "discount": 0,
        "watt": 125,
@@ -8922,7 +8932,7 @@
       },
       {
        "name": "｛華碩 TUF GAMING B850M-PLUS WIFI7｝M-ATX/2.5G+Wi-Fi7/註五年/14+2+1相",
-       "price": 6600,
+       "price": 6490,
        "list_price": 6990,
        "discount": 0,
        "watt": 125,
@@ -8933,7 +8943,7 @@
       },
       {
        "name": "｛華碩 TUF GAMING B850M-PLUS WIFI7 W｝M-ATX/2.5G+Wi-Fi7/14+2+1相/白",
-       "price": 6390,
+       "price": 6590,
        "list_price": 7090,
        "discount": 0,
        "watt": 125,
@@ -8952,7 +8962,7 @@
       },
       {
        "name": "｛華碩 TUF GAMING B850-PLUS WIFI｝/ATX/2.5G+Wi-Fi7/註五年/14+2+1相",
-       "price": 7090,
+       "price": 6990,
        "list_price": 7490,
        "discount": 0,
        "watt": 125,
@@ -13794,20 +13804,8 @@
      "label": "隨身碟 Type-C+A 雙介面",
      "items": [
       {
-       "name": "GIGASTONE｛UAC-4400GY 64G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 349,
-       "list_price": 350,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "GIGASTONE｛UAC-4400GY 128G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 649,
+       "name": "GIGASTONE｛UAC-4400GY 64G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保",
+       "price": 295,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -13816,8 +13814,18 @@
        ]
       },
       {
-       "name": "GIGASTONE｛UAC-4400GY 256G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 999,
+       "name": "GIGASTONE｛UAC-4400GY 128G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保",
+       "price": 450,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "GIGASTONE｛UAC-4400GY 256G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保",
+       "price": 950,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -14063,8 +14071,8 @@
        "flags": []
       },
       {
-       "name": "｛GIGASTONE 64G 格紋碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 240,
+       "name": "｛GIGASTONE 64G 格紋碟｝Type-A / USB3.2 G1 / 5年保",
+       "price": 225,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -14073,8 +14081,8 @@
        ]
       },
       {
-       "name": "｛GIGASTONE 128G 格紋碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 385,
+       "name": "｛GIGASTONE 128G 格紋碟｝Type-A / USB3.2 G1 / 5年保",
+       "price": 360,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -14083,8 +14091,8 @@
        ]
       },
       {
-       "name": "｛GIGASTONE 256G 格紋碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 845,
+       "name": "｛GIGASTONE 256G 格紋碟｝Type-A / USB3.2 G1 / 5年保",
+       "price": 760,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -14093,30 +14101,24 @@
        ]
       },
       {
-       "name": "｛GIGASTONE U310 64G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 330,
-       "list_price": 360,
+       "name": "｛GIGASTONE U310 64G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保",
+       "price": 300,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛GIGASTONE U310 128G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 630,
-       "list_price": 660,
+       "name": "｛GIGASTONE U310 128G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保",
+       "price": 500,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛GIGASTONE U310 256G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
-       "price": 1145,
+       "name": "｛GIGASTONE U310 256G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保",
+       "price": 1000,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -14329,100 +14331,24 @@
        "flags": []
       },
       {
-       "name": "｛GIGASTONE Gaming Plus 32G｝micro SDHC / R:90 W:20 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 255,
-       "list_price": 299,
+       "name": "｛GIGASTONE Gaming Plus 32G｝micro SDHC / R:90 W:20 / 5年保 / 附轉卡",
+       "price": 200,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛GIGASTONE Gaming Plus 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 365,
-       "list_price": 399,
+       "name": "｛GIGASTONE Gaming Plus 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡",
+       "price": 300,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
+       "flags": []
       },
       {
-       "name": "｛GIGASTONE Gaming Plus 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 649,
-       "list_price": 699,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛GIGASTONE Gaming Plus 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 1265,
-       "list_price": 1299,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛GIGASTONE Gaming Plus 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 2699,
-       "list_price": 2799,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛GIGASTONE Gaming Plus 1TB｝micro SDXC / R:150 W:120 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 4899,
-       "list_price": 5499,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛GIGASTONE Data Recovery 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 439,
-       "list_price": 499,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛GIGASTONE Data Recovery 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 769,
-       "list_price": 799,
-       "discount": 0,
-       "watt": 0,
-       "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
-       ]
-      },
-      {
-       "name": "｛GIGASTONE Data Recovery 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 1550,
+       "name": "｛GIGASTONE Gaming Plus 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡",
+       "price": 500,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -14431,27 +14357,79 @@
        ]
       },
       {
-       "name": "｛GIGASTONE Data Recovery 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 2799,
-       "list_price": 3099,
+       "name": "｛GIGASTONE Gaming Plus 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+       "price": 1100,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛GIGASTONE Gaming Plus 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+       "price": 2600,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": []
+      },
+      {
+       "name": "｛GIGASTONE Gaming Plus 1TB｝micro SDXC / R:150 W:120 / 5年保 / 附轉卡",
+       "price": 4700,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
        ]
       },
       {
-       "name": "｛GIGASTONE Data Recovery 1TB｝micro SDXC / R:160 W:140 / 5年保 / 附轉卡 ~任兩件9折~",
-       "price": 4999,
-       "list_price": 5999,
+       "name": "｛GIGASTONE Data Recovery 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡",
+       "price": 360,
+       "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": [
-        "熱賣",
-        "價格異動",
-        "下殺"
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛GIGASTONE Data Recovery 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡",
+       "price": 690,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛GIGASTONE Data Recovery 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+       "price": 1390,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛GIGASTONE Data Recovery 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+       "price": 2750,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
+       ]
+      },
+      {
+       "name": "｛GIGASTONE Data Recovery 1TB｝micro SDXC / R:160 W:140 / 5年保 / 附轉卡",
+       "price": 4900,
+       "list_price": null,
+       "discount": 0,
+       "watt": 0,
+       "flags": [
+        "熱賣"
        ]
       }
      ]
@@ -14546,16 +14524,16 @@
      "label": "CFexpress記憶卡",
      "items": [
       {
-       "name": "｛GIGASTONE 512G CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】~任兩件9折~",
-       "price": 9999,
+       "name": "｛GIGASTONE 512G CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】",
+       "price": 7499,
        "list_price": null,
        "discount": 0,
        "watt": 0,
        "flags": []
       },
       {
-       "name": "｛GIGASTONE 1TB CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】~任兩件9折~",
-       "price": 19999,
+       "name": "｛GIGASTONE 1TB CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】",
+       "price": 13999,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -19533,13 +19511,14 @@
       },
       {
        "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)",
-       "price": 15890,
-       "list_price": null,
-       "discount": 190,
+       "price": 14500,
+       "list_price": 15890,
+       "discount": 0,
        "watt": 170,
        "flags": [
         "熱賣",
-        "任搭折190"
+        "價格異動",
+        "下殺"
        ]
       }
      ]
@@ -19636,11 +19615,11 @@
        "name": "｛技嘉 RTX5060 OC Low Profile 8G｝2512MHz/19cm/三風扇/註冊四年 *任搭優惠中",
        "price": 17490,
        "list_price": null,
-       "discount": 500,
+       "discount": 1000,
        "watt": 165,
        "flags": [
         "熱賣",
-        "任搭折500"
+        "任搭折1000"
        ]
       },
       {
@@ -19686,7 +19665,7 @@
        ]
       },
       {
-       "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白 *活動到12/31",
+       "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白 *活動到1/31",
        "price": 17490,
        "list_price": null,
        "discount": 190,
@@ -19700,10 +19679,10 @@
        "name": "｛技嘉 AORUS RTX5060 ELITE 8G｝2722MHz/33cm/三風扇/註冊五年 *任搭優惠中",
        "price": 19990,
        "list_price": null,
-       "discount": 500,
+       "discount": 1000,
        "watt": 165,
        "flags": [
-        "任搭折500"
+        "任搭折1000"
        ]
       },
       {
@@ -19933,7 +19912,7 @@
       },
       {
        "name": "｛技嘉 RTX5060Ti GAMING OC 8G｝2647MHz/28cm/三風扇/註冊五年保*任搭優惠中",
-       "price": 20990,
+       "price": 20490,
        "list_price": null,
        "discount": 0,
        "watt": 180,
@@ -19964,21 +19943,21 @@
        "name": "｛微星 RTX5060Ti 8G VENTUS 2X PLUS｝2587MHz/23cm/雙風扇/註四年 *任搭優惠中",
        "price": 19900,
        "list_price": null,
-       "discount": 500,
+       "discount": 1000,
        "watt": 180,
        "flags": [
         "熱賣",
-        "任搭折500"
+        "任搭折1000"
        ]
       },
       {
        "name": "｛微星 RTX5060Ti 8G SHADOW 2X OC PLUS｝2617MHz/23cm/雙風扇/註四年 *任搭優惠中",
        "price": 19900,
        "list_price": null,
-       "discount": 500,
+       "discount": 1000,
        "watt": 180,
        "flags": [
-        "任搭折500"
+        "任搭折1000"
        ]
       },
       {
@@ -20162,11 +20141,11 @@
        "name": "｛微星 RTX5060Ti 16G CYCLONE OC｝2617MHz/16cm/免註冊五年保 [獨家-雪螳螂]",
        "price": 28990,
        "list_price": null,
-       "discount": 500,
+       "discount": 1000,
        "watt": 180,
        "flags": [
         "熱賣",
-        "任搭折500"
+        "任搭折1000"
        ]
       },
       {
@@ -20276,7 +20255,7 @@
        ]
       },
       {
-       "name": "｛微星 RTX5070 12G VENTUS 2X OC｝2557MHz/24cm/雙風扇/註四年 優惠到12/31",
+       "name": "｛微星 RTX5070 12G VENTUS 2X OC｝2557MHz/24cm/雙風扇/註四年",
        "price": 31500,
        "list_price": null,
        "discount": 190,
@@ -20286,24 +20265,24 @@
        ]
       },
       {
-       "name": "｛微星 RTX5070 12G INSPIRE 3X OC｝2557MHz/29cm/三風扇/註五年 *任搭優惠中",
+       "name": "｛微星 RTX5070 12G INSPIRE 3X OC｝2557MHz/29cm/三風扇/註五年",
        "price": 31990,
        "list_price": null,
-       "discount": 500,
+       "discount": 190,
        "watt": 250,
        "flags": [
         "熱賣",
-        "任搭折500"
+        "任搭折190"
        ]
       },
       {
        "name": "｛微星 RTX5070 12G VENTUS 3X OC｝2557MHz/31cm/三風扇/註五年 *任搭優惠中",
        "price": 32990,
        "list_price": null,
-       "discount": 500,
+       "discount": 1000,
        "watt": 250,
        "flags": [
-        "任搭折500"
+        "任搭折1000"
        ]
       },
       {
@@ -20390,12 +20369,12 @@
        "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
        "price": 47990,
        "list_price": null,
-       "discount": 1000,
+       "discount": 190,
        "watt": 300,
        "flags": [
         "熱賣",
         "限搭機",
-        "任搭折1000"
+        "任搭折190"
        ]
       },
       {
@@ -20737,11 +20716,14 @@
      "items": [
       {
        "name": "｛華碩 DUAL-RX9060XT-16G｝3250MHz/21cm/雙風扇/註冊四年保",
-       "price": 21000,
-       "list_price": null,
+       "price": 19700,
+       "list_price": 21000,
        "discount": 0,
        "watt": 182,
-       "flags": []
+       "flags": [
+        "價格異動",
+        "下殺"
+       ]
       },
       {
        "name": "｛華碩 PRIME-RX9060XT-O16G｝3330MHz/31cm/三風扇/註冊五年保",
@@ -51543,7 +51525,7 @@
      "items": [
       {
        "name": "｛TP-LINK M7450｝AC1200/4G LTE 行動WIFI分享，內含3000mAh電池方便攜帶",
-       "price": 3999,
+       "price": 3499,
        "list_price": null,
        "discount": 0,
        "watt": 0,
@@ -60864,7 +60846,7 @@
  ],
  "diagnostics": {
   "category_count": 30,
-  "item_count": 6570,
+  "item_count": 6571,
   "skipped_le1_total": 14,
   "arrays_found": {
    "c": [
@@ -61000,14 +60982,14 @@
    "count": 0,
    "examples": []
   },
-  "ftime": 1798776960,
+  "ftime": 1798783210,
   "categories": [
    {
     "id": 1,
     "name": "品牌小主機、AIO｜VR虛擬",
     "declared": 172,
     "skipped_le1": 0,
-    "disabled": 74,
+    "disabled": 73,
     "parsed": 172,
     "expected": 172,
     "count_match": true
@@ -61015,11 +60997,11 @@
    {
     "id": 2,
     "name": "筆電｜平板｜穿戴配件",
-    "declared": 348,
+    "declared": 349,
     "skipped_le1": 4,
     "disabled": 84,
-    "parsed": 344,
-    "expected": 344,
+    "parsed": 345,
+    "expected": 345,
     "count_match": true
    },
    {
@@ -61027,7 +61009,7 @@
     "name": "酷！PC 套裝產線",
     "declared": null,
     "skipped_le1": 0,
-    "disabled": 26,
+    "disabled": 25,
     "parsed": 136,
     "expected": null,
     "count_match": null
@@ -61087,7 +61069,7 @@
     "name": "隨身碟｜隨身硬碟｜記憶卡",
     "declared": 182,
     "skipped_le1": 0,
-    "disabled": 14,
+    "disabled": 10,
     "parsed": 182,
     "expected": 182,
     "count_match": true

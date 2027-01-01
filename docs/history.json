@@ -1,6 +1,610 @@
 {
  "entries": [
   {
+   "quote_date": "2027/1/1 14:00",
+   "prev_quote_date": "2027/1/1 12:16",
+   "fetched_at": "2027-01-01T15:34:45+08:00",
+   "total_items": 6449,
+   "prev_total_items": 6448,
+   "added": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛MSI Infinite S3 14NVL5 3484TW｝i5-14400F / 16G / 1T / WIN11 / RTX 5060",
+     "price": 48900,
+     "discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【買一送一】｛Gigastone PB-7113B｝黑 / 最大20W / USB(2A1C) / 三孔【10000mAh】",
+     "price": 699,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "GIGASTONE｛UAC-4400GY 128G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保",
+     "price": 450,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "GIGASTONE｛UAC-4400GY 256G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保",
+     "price": 950,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "GIGASTONE｛UAC-4400GY 64G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保",
+     "price": 295,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 128G 格紋碟｝Type-A / USB3.2 G1 / 5年保",
+     "price": 360,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 1TB CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】",
+     "price": 13999,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 256G 格紋碟｝Type-A / USB3.2 G1 / 5年保",
+     "price": 760,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 512G CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】",
+     "price": 7499,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 64G 格紋碟｝Type-A / USB3.2 G1 / 5年保",
+     "price": 225,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡",
+     "price": 690,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 1TB｝micro SDXC / R:160 W:140 / 5年保 / 附轉卡",
+     "price": 4900,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+     "price": 1390,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+     "price": 2750,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡",
+     "price": 360,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡",
+     "price": 500,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 1TB｝micro SDXC / R:150 W:120 / 5年保 / 附轉卡",
+     "price": 4700,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+     "price": 1100,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 32G｝micro SDHC / R:90 W:20 / 5年保 / 附轉卡",
+     "price": 200,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡",
+     "price": 2600,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡",
+     "price": 300,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE U310 128G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保",
+     "price": 500,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE U310 256G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保",
+     "price": 1000,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE U310 64G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保",
+     "price": 300,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5070 12G VENTUS 2X OC｝2557MHz/24cm/雙風扇/註四年",
+     "price": 31500,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白 *活動到1/31",
+     "price": 17490,
+     "discount": 190
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "【組合優惠】｛MSI Infinite S3 14NVNL5 3484TW｝+｛MSI MAG 274QRFW E20｝",
+     "price": 49900,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "GIGASTONE｛UAC-4400GY 128G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 649,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "GIGASTONE｛UAC-4400GY 256G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 999,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "GIGASTONE｛UAC-4400GY 64G｝Type-C+A 雙介面隨身碟 / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 349,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 128G 格紋碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 385,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 1TB CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】~任兩件9折~",
+     "price": 19999,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 256G 格紋碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 845,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 512G CFexpress Type B｝R:1800 W:1600 / 5年保【客訂】~任兩件9折~",
+     "price": 9999,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE 64G 格紋碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 240,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 769,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 1TB｝micro SDXC / R:160 W:140 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 4999,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 1550,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 2799,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Data Recovery 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 439,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 128G｝micro SDXC / R:100 W:50 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 649,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 1TB｝micro SDXC / R:150 W:120 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 4899,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 256G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 1265,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 32G｝micro SDHC / R:90 W:20 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 255,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 512G｝micro SDXC / R:100 W:60 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 2699,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE Gaming Plus 64G｝micro SDXC / R:95 W:35 / 5年保 / 附轉卡 ~任兩件9折~",
+     "price": 365,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE U310 128G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 630,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE U310 256G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 1145,
+     "discount": 0
+    },
+    {
+     "catId": 9,
+     "catName": "隨身碟｜隨身硬碟｜記憶卡",
+     "name": "｛GIGASTONE U310 64G 超薄鎳合金隨身碟｝Type-A / USB3.2 G1 / 5年保 ~任兩件9折~",
+     "price": 330,
+     "discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5070 12G VENTUS 2X OC｝2557MHz/24cm/雙風扇/註四年 優惠到12/31",
+     "price": 31500,
+     "discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060 AERO OC 8G｝2595MHz/28cm/三風扇/註冊五年/銀白 *活動到12/31",
+     "price": 17490,
+     "discount": 190
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "HTC VIVE Focus Vision",
+     "old": 39900,
+     "new": 54900,
+     "diff": 15000,
+     "pct": 37.59,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 19,
+     "catName": "IP分享器｜網卡｜網通設備",
+     "name": "｛TP-LINK M7450｝AC1200/4G LTE 行動WIFI分享，內含3000mAh電池方便攜帶",
+     "old": 3999,
+     "new": 3499,
+     "diff": -500,
+     "pct": -12.5,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Helios Neo Ultra 7-255HX/RTX5060/16G/512G/16吋/黑｛PHN16S-71-79XM｝",
+     "old": 59900,
+     "new": 65900,
+     "diff": 6000,
+     "pct": 10.02,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)",
+     "old": 15890,
+     "new": 14500,
+     "diff": -1390,
+     "pct": -8.75,
+     "old_discount": 190,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛華碩 DUAL-RX9060XT-16G｝3250MHz/21cm/雙風扇/註冊四年保",
+     "old": 21000,
+     "new": 19700,
+     "diff": -1300,
+     "pct": -6.19,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【雙入優惠】｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
+     "old": 1699,
+     "new": 1599,
+     "diff": -100,
+     "pct": -5.89,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華碩 PRIME H610M-F｝M-ATX/LAN 1G/註四年/3+1+1相/2DIMM [DDR5]",
+     "old": 1990,
+     "new": 1890,
+     "diff": -100,
+     "pct": -5.03,
+     "old_discount": 90,
+     "new_discount": 90
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華碩 TUF GAMING B650-E WIFI｝/ATX/2.5G+無線/註五年/8+2+2相",
+     "old": 4690,
+     "new": 4490,
+     "diff": -200,
+     "pct": -4.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華碩 TUF GAMING B850M-PLUS WIFI7 W｝M-ATX/2.5G+Wi-Fi7/14+2+1相/白",
+     "old": 6390,
+     "new": 6590,
+     "diff": 200,
+     "pct": 3.13,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060Ti GAMING OC 8G｝2647MHz/28cm/三風扇/註冊五年保*任搭優惠中",
+     "old": 20990,
+     "new": 20490,
+     "diff": -500,
+     "pct": -2.38,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華碩 B850M AYW GAMING WIFI｝M-ATX/2.5G+無線/註五年/8+2+1相",
+     "old": 4590,
+     "new": 4490,
+     "diff": -100,
+     "pct": -2.18,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華碩 TUF GAMING B850M-PLUS WIFI7｝M-ATX/2.5G+Wi-Fi7/註五年/14+2+1相",
+     "old": 6600,
+     "new": 6490,
+     "diff": -110,
+     "pct": -1.67,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "Acer Nitro V i7-13620H/RTX5060/16G/512G/15.6吋/黑｛ANV15-52-71YL｝",
+     "old": 48111,
+     "new": 48900,
+     "diff": 789,
+     "pct": 1.64,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華碩 TUF GAMING B850-PLUS WIFI｝/ATX/2.5G+Wi-Fi7/註五年/14+2+1相",
+     "old": 7090,
+     "new": 6990,
+     "diff": -100,
+     "pct": -1.41,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "｛Gigastone WP-9330G｝23W 三合一摺疊式磁吸無線充電座",
+     "old": 1012,
+     "new": 999,
+     "diff": -13,
+     "pct": -1.28,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
+     "price": 47990,
+     "old_discount": 1000,
+     "new_discount": 190
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5060Ti 16G CYCLONE OC｝2617MHz/16cm/免註冊五年保 [獨家-雪螳螂]",
+     "price": 28990,
+     "old_discount": 500,
+     "new_discount": 1000
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5060Ti 8G SHADOW 2X OC PLUS｝2617MHz/23cm/雙風扇/註四年 *任搭優惠中",
+     "price": 19900,
+     "old_discount": 500,
+     "new_discount": 1000
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5060Ti 8G VENTUS 2X PLUS｝2587MHz/23cm/雙風扇/註四年 *任搭優惠中",
+     "price": 19900,
+     "old_discount": 500,
+     "new_discount": 1000
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5070 12G VENTUS 3X OC｝2557MHz/31cm/三風扇/註五年 *任搭優惠中",
+     "price": 32990,
+     "old_discount": 500,
+     "new_discount": 1000
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 AORUS RTX5060 ELITE 8G｝2722MHz/33cm/三風扇/註冊五年 *任搭優惠中",
+     "price": 19990,
+     "old_discount": 500,
+     "new_discount": 1000
+    },
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛技嘉 RTX5060 OC Low Profile 8G｝2512MHz/19cm/三風扇/註冊四年 *任搭優惠中",
+     "price": 17490,
+     "old_discount": 500,
+     "new_discount": 1000
+    }
+   ],
+   "renamed": [
+    {
+     "catId": 12,
+     "catName": "顯示卡VGA",
+     "name": "｛微星 RTX5070 12G INSPIRE 3X OC｝2557MHz/29cm/三風扇/註五年",
+     "old_name": "｛微星 RTX5070 12G INSPIRE 3X OC｝2557MHz/29cm/三風扇/註五年 *任搭優惠中",
+     "price": 31990,
+     "old_discount": 500,
+     "new_discount": 190
+    }
+   ]
+  },
+  {
    "quote_date": "2027/1/1 12:16",
    "prev_quote_date": "2027/1/1 10:59",
    "fetched_at": "2027-01-01T13:19:02+08:00",
@@ -12650,117 +13254,6 @@
      "new_discount": 0
     }
    ]
-  },
-  {
-   "quote_date": "2026/12/23 15:03",
-   "prev_quote_date": "2026/12/23 13:14",
-   "fetched_at": "2026-12-23T15:30:29+08:00",
-   "total_items": 6424,
-   "prev_total_items": 6424,
-   "added": [],
-   "removed": [],
-   "price_changed": [
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛PHILIPS Evnia 27M2N3500UK｝〈1H1P/IPS/300Hz/HDR400/HDMI2.1/圓偏光護眼〉",
-     "old": 5988,
-     "new": 4999,
-     "diff": -989,
-     "pct": -16.52,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛BenQ MOBIUZ EX271QMZ｝〈2H1P/OLED/240Hz/HDR10〉▼下殺到 1/1 23:59",
-     "old_name": "｛BenQ MOBIUZ EX271QMZ｝〈2H1P/OLED/240Hz/HDR10〉",
-     "old": 14888,
-     "new": 12888,
-     "diff": -2000,
-     "pct": -13.43,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC 24G11ZE｝〈1H1P/IPS/240Hz〉",
-     "old": 3290,
-     "new": 2990,
-     "diff": -300,
-     "pct": -9.12,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC Q27G42ZE｝〈1H1P/IPS/260Hz/HDR10〉",
-     "old": 4288,
-     "new": 3999,
-     "diff": -289,
-     "pct": -6.74,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛PHILIPS Evnia 27M2N3500PF｝〈2H1P/IPS/260Hz/HDR10〉",
-     "old": 4988,
-     "new": 4688,
-     "diff": -300,
-     "pct": -6.01,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC U27B35｝〈2H1P/IPS/HDR10〉",
-     "old": 5190,
-     "new": 4999,
-     "diff": -191,
-     "pct": -3.68,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC 16T20｝〈15.6吋/1H2C/IPS/含喇叭〉",
-     "old": 2250,
-     "new": 2190,
-     "diff": -60,
-     "pct": -2.67,
-     "old_discount": 0,
-     "new_discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛AOC U27B3CF｝〈1H1C/IPS/HDR10/含喇叭〉可升降支架",
-     "old": 6070,
-     "new": 5999,
-     "diff": -71,
-     "pct": -1.17,
-     "old_discount": 0,
-     "new_discount": 0
-    }
-   ],
-   "discount_changed": [
-    {
-     "catId": 28,
-     "catName": "網路、傳輸線、轉頭｜KVM",
-     "name": "｛UNITEK Y-C166K｝HDMI 2.0 公-母 延長線 / 鍍金頭 / 支援4K60Hz / 3米",
-     "price": 299,
-     "old_discount": 0,
-     "new_discount": 19
-    }
-   ],
-   "renamed": []
   }
  ]
 }
