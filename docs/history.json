@@ -1,6 +1,158 @@
 {
  "entries": [
   {
+   "quote_date": "2027/1/2 18:42",
+   "prev_quote_date": "2027/1/2 13:53",
+   "fetched_at": "2027-01-02T18:51:04+08:00",
+   "total_items": 6449,
+   "prev_total_items": 6448,
+   "added": [
+    {
+     "catId": 4,
+     "catName": "處理器 CPU",
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯",
+     "price": 23950,
+     "discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "｛金士頓 FURY Renegade G5 2TB｝/讀14700/寫14000/TLC/DRAM快取【五年保】",
+     "price": 13500,
+     "discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "WD 2TB【紫標】64M/5400轉/3年保｛WD23PURZ｝【搭機價】",
+     "price": 5888,
+     "discount": 0
+    },
+    {
+     "catId": 8,
+     "catName": "2.5/3.5 傳統內接硬碟HDD",
+     "name": "WD 3TB【紫標】128M/5400轉/3年保｛WD34PURZ｝【少量到貨】",
+     "price": 6490,
+     "discount": 0
+    }
+   ],
+   "removed": [
+    {
+     "catId": 1,
+     "catName": "品牌小主機、AIO｜VR虛擬",
+     "name": "｛ASUS NUC 16 Pro RNUC16GDKX76C4H9｝X7 358H / 32G / 1T / WIN 11",
+     "price": 60900,
+     "discount": 0
+    },
+    {
+     "catId": 5,
+     "catName": "主機板 MB",
+     "name": "｛華碩 PRO WS W880-ACE SE｝/ATX/雙2.5G+LAN 1G/8+1+2+2相.支援VPRO",
+     "price": 17990,
+     "discount": 290
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "MSI 微星｛M470PRO 1TB｝/Gen4/讀6000/寫4500/QLC顆粒【五年保】",
+     "price": 4390,
+     "discount": 0
+    }
+   ],
+   "price_changed": [
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛金士頓 32GB(雙通16GB*2) DDR5-6000/CL30 FURY Beast｝黑 (獸獵者)",
+     "old": 19000,
+     "new": 20800,
+     "diff": 1800,
+     "pct": 9.47,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast｝黑",
+     "old": 18300,
+     "new": 19800,
+     "diff": 1500,
+     "pct": 8.2,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast｝白",
+     "old": 18300,
+     "new": 19800,
+     "diff": 1500,
+     "pct": 8.2,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 6,
+     "catName": "記憶體 RAM",
+     "name": "｛金士頓 32GB(雙通16GB*2) DDR5-5600/CL36 FURY Beast RGB｝黑",
+     "old": 18500,
+     "new": 19999,
+     "diff": 1499,
+     "pct": 8.1,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 7,
+     "catName": "固態硬碟 M.2｜SSD",
+     "name": "三星 Samsung｛990 EVO Plus 1TB｝/PCIe 4.0 x4/讀7150/寫6300/TLC【五年保】",
+     "old": 7199,
+     "new": 6800,
+     "diff": -399,
+     "pct": -5.54,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 20,
+     "catName": "網路NAS｜網路IPCAM",
+     "name": "｛華芸 AS3304T v2｝【4Bay】Realtek RTD1619B 四核 (1.7GHz/2GB/2.5Gb*1)",
+     "old": 11399,
+     "new": 10799,
+     "diff": -600,
+     "pct": -5.26,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 13,
+     "catName": "螢幕｜投影機｜壁掛",
+     "name": "｛ACER PL3510ATV｝雷射LED/1080P/5000 ANSI Im/家庭劇院投影機",
+     "old": 33900,
+     "new": 32900,
+     "diff": -1000,
+     "pct": -2.95,
+     "old_discount": 0,
+     "new_discount": 0
+    },
+    {
+     "catId": 2,
+     "catName": "筆電｜平板｜穿戴配件",
+     "name": "【32G特仕版】技嘉 AERO X16 Ryzen AI 7 350/RTX5070/32G/1T/16吋 太空灰｛1WH93TWC94AH｝",
+     "old": 65999,
+     "new": 64999,
+     "diff": -1000,
+     "pct": -1.52,
+     "old_discount": 0,
+     "new_discount": 0
+    }
+   ],
+   "discount_changed": [],
+   "renamed": []
+  },
+  {
    "quote_date": "2027/1/2 13:53",
    "prev_quote_date": "2027/1/1 17:09",
    "fetched_at": "2027-01-02T13:56:59+08:00",
@@ -13337,125 +13489,6 @@
      "catName": "福利品出清",
      "name": "｛華碩 TUF Gaming VG279Q5A-W｝〈2H1P/IPS/200Hz/含喇叭/HDR10/白色〉【9成新 拆封品】",
      "price": 3190,
-     "discount": 0
-    }
-   ],
-   "price_changed": [],
-   "discount_changed": [],
-   "renamed": []
-  },
-  {
-   "quote_date": "2026/12/24 12:07",
-   "prev_quote_date": "2026/12/24 10:58",
-   "fetched_at": "2026-12-24T12:09:59+08:00",
-   "total_items": 6434,
-   "prev_total_items": 6423,
-   "added": [
-    {
-     "catId": 1,
-     "catName": "品牌小主機、AIO｜VR虛擬",
-     "name": "【組合優惠】｛MSI Infinite S3 14NVNL5 3484TW｝+｛MSI MAG 274QRFW E20｝",
-     "price": 49900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【分析師】U5 250K/B860/32G DDR5/1TB SSD/850W電供/RTX5060",
-     "price": 49900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【分析師】U5 250K/B860/32G DDR5/1TB SSD/850W電供/RTX5070",
-     "price": 64300,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【創作者】U7 270K/Z890/32G DDR5/1TB SSD/850W電供/RTX5060",
-     "price": 57900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【創作者】U7 270K/Z890/32G DDR5/1TB SSD/850W電供/RTX5070",
-     "price": 72400,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【探索者】R7 9800X3D/X870/32G DDR5/1TB SSD/850W電供/RTX5060",
-     "price": 59900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【探索者】R7 9800X3D/X870/32G DDR5/1TB SSD/850W電供/RTX5070",
-     "price": 74400,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【研究院】U7 270K/B860/32G DDR5/1TB SSD/850W電供/RTX5060",
-     "price": 56900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【研究院】U7 270K/B860/32G DDR5/1TB SSD/850W電供/RTX5070TI",
-     "price": 92900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【精算師】R7 7800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5060",
-     "price": 54900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【精算師】R7 7800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5070",
-     "price": 69300,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【設計家】R7 9800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5060",
-     "price": 57900,
-     "discount": 0
-    },
-    {
-     "catId": 3,
-     "catName": "酷！PC 套裝產線",
-     "name": "酷！PC【設計家】R7 9800X3D/B850/32G DDR5/1TB SSD/850W電供/RTX5070TI",
-     "price": 93900,
-     "discount": 0
-    }
-   ],
-   "removed": [
-    {
-     "catId": 4,
-     "catName": "處理器 CPU",
-     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /帶內顯.K版無扇【代理盒裝】",
-     "price": 21500,
-     "discount": 0
-    },
-    {
-     "catId": 13,
-     "catName": "螢幕｜投影機｜壁掛",
-     "name": "｛MSI Modern MD272QXPW｝〈1H1P1C/IPS/100Hz/含喇叭/HDR400/白色〉可升降旋轉",
-     "price": 4990,
      "discount": 0
     }
    ],
